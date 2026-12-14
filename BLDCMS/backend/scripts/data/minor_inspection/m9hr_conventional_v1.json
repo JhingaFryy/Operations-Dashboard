@@ -1,0 +1,597 @@
+{
+ "source": {
+  "document": "M9-HRMinor Checksheet.pdf",
+  "pages_used": "8-11",
+  "title_printed": "CONVENTIONAL LOCO INSPECTION CHECKSHET-TRS/M9HR/BL",
+  "document_number_printed": "M9HR/CS/01-B",
+  "effective_date_printed": "15/07/2026",
+  "pages": 4,
+  "transcription_version": 1,
+  "transcribed_on": "2026-09-22",
+  "technology": "CONVENTIONAL",
+  "schema_version": 2,
+  "standard_column_printed": true,
+  "applicability_mode": "variant_aware",
+  "source_nature": "blank_printed_form",
+  "operational_language": "en",
+  "printed_second_language": "hi",
+  "method": "Printed Hindi-first with an English line under most rows. English is the operational text; the printed Hindi is kept in activity_hi. Earthing Switch row 3 prints English only.",
+  "notes": [
+   "The VCB row 'Maintenance of Earthing system in 3-phase locomotives type WAP5, WAP7 & WAG9' is printed on this CONVENTIONAL sheet and is kept as printed."
+  ]
+ },
+ "equipment": [
+  {
+   "code": "VACUUM_CIRCUIT_BREAKER",
+   "code_is_printed": false,
+   "name": "Vacuum Circuit Breaker",
+   "printed_title": "Vacuum Circuit Breaker",
+   "printed_block_number": "01",
+   "page": 8,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check insulator of VCB, Main bushing, lightening arrestor for cracks, chip off & flash marks. If damaged in service, renew it. Also, ensure tightness of connecting shunts.",
+     "standard": "Normal",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "VCB तथा लाइटनिंग अरेस्टर के इंसुलेटर में दरार, टूट-फूट (चिपिंग) एवं फ्लैश के निशानों की जाँच करें। यदि सेवा के दौरान इनमें कोई क्षति पाई जाए, तो उन्हें बदलें। साथ ही, कनेक्टिंग शंटों की कसावट सुनिश्चित करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Clean the insulator using soap water and a dry cloth.",
+     "standard": "Cleaned",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "साबुन के पानी और सूखे कपड़े का इस्तेमाल करके इंसुलेटर को साफ़ करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check contact spring (Earthing contact)",
+     "standard": "Normal",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "कॉन्टैक्ट स्प्रिंग (अर्थिंग कॉन्टैक्ट) की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check moving contact lever of Auxiliary switch and tension spring & its mounting bolts for breakage.",
+     "standard": "Normal",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "ऑक्सिलियरी स्विच के मूविंग कॉन्टैक्ट लीवर, टेंशन स्प्रिंग तथा उसके माउंटिंग बोल्टों में टूट-फूट की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check the cables & lugs for broken cables, lugs looseness.",
+     "standard": "Normal",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "केबलों एवं लगों में टूट-फूट तथा लगों के ढीलेपन की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Maintenance of Earthing system in 3-phase locomotives type WAP5, WAP7 & WAG9 (As per RDSO/2007/EL/SMI/248 Rev.'0' Dtd. 22.11.2007)",
+     "standard": "Same",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "3-फेज लोकोमोटिव (WAP5, WAP7 एवं WAG9) के अर्थिंग सिस्टम का अनुरक्षण RDSO/2007/EL/SMI/248 Rev. '0', दिनांक 22.11.2007 के अनुसार करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Ensure the tightness of all fasteners of roof equipments and other equipments foundations and also connections.",
+     "standard": "Ensured",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "रूफ उपकरणों तथा अन्य उपकरणों के फाउंडेशन, सभी फास्टनरों एवं विद्युत कनेक्शनों की कसावट सुनिश्चित करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "VCB air dryer to be maintained.",
+     "standard": "AS per SMI 137",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "VCB एयर ड्रायर का अनुरक्षण निर्धारित मानकों के अनुसार करें।"
+    }
+   ]
+  },
+  {
+   "code": "RTIS",
+   "code_is_printed": false,
+   "name": "RTIS",
+   "printed_title": "RTIS",
+   "printed_block_number": "02",
+   "page": 8,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Ensure the antenna, display unit and all associated connectors are in proper condition and securely connected.",
+     "standard": "Ensured",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "एंटीना, डिस्प्ले यूनिट तथा उसके सभी संबंधित कनेक्टरों की उचित स्थिति एवं सुरक्षित कनेक्शन सुनिश्चित करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Ensure that the RTI MCB is in the \"ON\" position.",
+     "standard": "Ensured",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सुनिश्चित करें कि RTI का MCB \"ON\" स्थिति में हो।"
+    }
+   ]
+  },
+  {
+   "code": "EQUIPMENTS_EARTHING",
+   "code_is_printed": false,
+   "name": "Equipments Earthing",
+   "printed_title": "Equipments Earthing",
+   "printed_block_number": "03",
+   "page": 8,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check all Earthing points provided on the equipment for proper condition and tightness.",
+     "standard": "Ensured",
+     "page": 8,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "उपकरणों पर उपलब्ध सभी अर्थिंग बिंदुओं की उचित स्थिति एवं कसाव की जाँच करें।"
+    }
+   ]
+  },
+  {
+   "code": "SURGE_ARRESTOR",
+   "code_is_printed": false,
+   "name": "Surge Arrestor",
+   "printed_title": "Surge Arrestor",
+   "printed_block_number": "04",
+   "page": 9,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check for signs of arcing and verify the gap.",
+     "standard": "Checked",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "आर्किंग के चिन्ह एवं गैप की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Measure the ET gap and adjust it, if required.",
+     "standard": "Measured the Gap",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "ET गैप को मापें और ज़रूरत पड़ने पर उसे एडजस्ट करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Examine and clean the porcelain/polymer insulator using soap water and a dry cloth.",
+     "standard": "Cleaned",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "पोर्सिलेनपॉलिमर इंसुलेटर की जाँच करें तथा साबुन के पानी एवं सूखे कपड़े से / साफ करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check the insulator for cracks, burn marks, or any other damage.",
+     "standard": "Checked",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "इंसुलेटर में दरार, जलने के निशान अथवा किसी अन्य प्रकार की क्षति की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Measure the IR Value of Surge Arrestor (As per TC-0136)",
+     "standard": "Shouldn't be less than 01 GΩ",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सर्ज अरेस्टर का इन्सुलेशन रेजिस्टेंस )IR) मान मापें।"
+    }
+   ]
+  },
+  {
+   "code": "EARTHING_SWITCH_BV_BOX",
+   "code_is_printed": false,
+   "name": "Earthing Switch (BV Box)",
+   "printed_title": "Earthing Switch (BV Box)",
+   "printed_block_number": "05",
+   "page": 9,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the arm of Earthing switch for any sign for any defect, play and crack etc, copper braid is undamaged and properly connected.",
+     "standard": "Checked",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "अर्थिंग स्विच की आर्म में किसी भी प्रकार की खराबी, ढीलापन (प्ले), दरार अथवा अन्य असामान्यता की जाँच करें। साथ ही, कॉपर ब्रेड की क्षति रहित स्थिति एवं उसके उचित कनेक्शन को सुनिश्चित करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Clean and Lubricate the copper braid.",
+     "standard": "Cleaned",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "कॉपर ब्रेड की अच्छी तरह सफाई करें तथा उस पर आवश्यकतानुसार स्नेहक (लुब्रिकेंट) लगाएँ।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Ensure that various foundation bolts, body support bolts and support plates of FB cubicle are intact and tight.",
+     "standard": "Ensured",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the working of ZPT and Key Switch in the RV Box.",
+     "standard": "Checked",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "BV बॉक्स में ZPT एवं Key Switch की कार्यप्रणाली की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the working of the Program Switch of the BV Box.",
+     "standard": "Checked",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "BV बॉक्स के Program Switch की कार्यप्रणाली की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check for air leakage in the BV Box.",
+     "standard": "Checked",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "BV बॉक्स में वायु रिसाव )Air Leakage) की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the continuity of the Auxiliary Interlock.",
+     "standard": "Checked",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "Auxiliary Interlock की Continuity की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Replace the shunt if more than 50% of its strands are found broken.",
+     "standard": "Checked",
+     "page": 9,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "यदि शंट के 50% से अधिक स्ट्रैंड टूटे हुए पाए जाएँ, तो शंट बदलें।"
+    }
+   ]
+  },
+  {
+   "code": "BATTERY_SET",
+   "code_is_printed": false,
+   "name": "Battery Set",
+   "printed_title": "Battery Set",
+   "printed_block_number": "06",
+   "page": 10,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Cleaning /blowing of battery and its surroundings and ventilation cap.",
+     "standard": "Cleaned & Blown",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "बैटरी, उसके आस-पास की जगह और वेंटिलेशन कैप की सफ़ाई / हवा मारकर सफ़ाई करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the battery for electrolyte leakage.",
+     "standard": "Checked",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "बैटरी में इलेक्ट्रोलाइट के रिसाव की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the specific gravity of the electrolyte and the individual cell voltage.",
+     "standard": "Checked",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "इलेक्ट्रोलाइट का विशिष्ट गुरुत्व )Specific Gravity) तथा प्रत्येक सेल का वोल्टेज जाँचें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the electrolyte level and top up with distilled water, whenever required, to maintain the electrolyte level above the specified maximum level.",
+     "standard": "Checked",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "इलेक्ट्रोलाइट स्तर की जाँच करें तथा आवश्यकता होने पर डिस्टिल्ड वाटर भरकर इलेक्ट्रोलाइट स्तर को निर्धारित अधिकतम )MAX) स्तर तक बनाए रखें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of the wooden plates and wedges. Replace them, if found defective or damaged.",
+     "standard": "Checked",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "लकड़ी के प्लेट एवं वेज की स्थिति की जाँच करें। आवश्यकता होने पर उन्हें बदलें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Ensure that the battery box metal plate is in good condition. Replace it if found corroded or damaged.",
+     "standard": "Ensured",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सुनिश्चित करें कि बैटरी बॉक्स की धातु प्लेट अच्छी स्थिति में है। यदि उसमें जंग लग गई हो या वह क्षतिग्रस्त हो, तो उसे बदलें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check tightness of electrical connections and apply white petroleum jelly.",
+     "standard": "Checked",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सभी विद्युत कनेक्शनों के कसाव की जाँच करें तथा टर्मिनलों पर व्हाइट पेट्रोलियम जेली लगाएँ।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition and fitment of the Anti-theft Rod.",
+     "standard": "Checked",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "एंटीथेफ्ट रॉड- की जाँच करें।"
+    }
+   ]
+  },
+  {
+   "code": "BATTERY_CHARGER",
+   "code_is_printed": false,
+   "name": "Battery Charger",
+   "printed_title": "Battery Charger",
+   "printed_block_number": "07",
+   "page": 10,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Clean the charger thoroughly by removing dust and dirt.",
+     "standard": "Cleaned",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "चार्जर की धूल एवं गंदगी की अच्छी तरह सफाई करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Inspect all components of the charger.",
+     "standard": "Inspected",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "चार्जर के सभी पुर्जों की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check each diode and replace it, if required.",
+     "standard": "Checked",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "प्रत्येक डायोड की जाँच करें तथा आवश्यकता होने पर बदलें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Check the tightness of all electrical connections and tighten them, if required.",
+     "standard": "Checked",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सभी विद्युत कनेक्शनों के कसाव की जाँच करें तथा आवश्यकतानुसार कसें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Check all mounting bolts for proper tightness.",
+     "standard": "Checked",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सभी बोल्टों के पूर्ण कसाव की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Open the front and rear covers to inspect the transformer and replace it, if required.",
+     "standard": "Checked",
+     "page": 10,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "आगे एवं पीछे के कवर खोलकर ट्रांसफॉर्मर की जाँच करें तथा आवश्यकता होने पर बदलें।"
+    }
+   ]
+  },
+  {
+   "code": "RSI_RECTIFIER",
+   "code_is_printed": false,
+   "name": "RSI (Rectifier)",
+   "printed_title": "RSI (Rectifier)",
+   "printed_block_number": "08",
+   "page": 11,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Clean the RSI thoroughly by removing dust and dirt.",
+     "standard": "Cleaned",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "आरएसआई (RSI) की धूल एवं गंदगी को पूरी तरह हटाकर अच्छी तरह सफाई करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check all diodes and replace them, if required.",
+     "standard": "Checked",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सभी डायोडों की जाँच करें तथा आवश्यकता होने पर उन्हें बदलें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check all resistors and capacitors for breakage or leakage.",
+     "standard": "Normal",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सभी रेजिस्टर एवं कैपेसिटर में टूट-फूट अथवा लीकेज की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check all fuses for cracks. Replace the fuse if the rivet is found protruding or defective.",
+     "standard": "Checked",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सभी फ्यूज़ में दरार की जाँच करें। यदि रिवेट बाहर निकला हुआ अथवा दोषपूर्ण पाया जाए, तो फ्यूज़ बदलें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check all soldering joints for dry solder.",
+     "standard": "Checked",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सभी सोल्डरिंग बिंदुओं पर ड्राई सोल्डरिंग की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Check the tightness of all RSI electrical connections.",
+     "standard": "Tightened",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सभी RSI इलेक्ट्रिकल कनेक्शन की कसावट की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Check the condition of support insulators and power connections.",
+     "standard": "Checked",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सपोर्ट इंसुलेटर एवं पावर कनेक्शनों की स्थिति की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Check T/T fuses for cracks and ensure proper connection of the main switch.",
+     "standard": "Checked",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "T/T फ्यूज़ में दरार की जाँच करें तथा मेन स्विच के उचित विद्युत कनेक्शन की पुष्टि करें।"
+    }
+   ]
+  },
+  {
+   "code": "MAIN_TRANSFORMER",
+   "code_is_printed": false,
+   "name": "Main Transformer",
+   "printed_title": "Main Transformer",
+   "printed_block_number": "09",
+   "page": 11,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check the Capacitor Panel mounted on A0/A1 Bushing.",
+     "standard": "Checked",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "A0/A1 बुशिंग पर कैपेसिटर पैनल की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check the ET and Damping Panel for any abnormality.",
+     "standard": "Normal",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "ईटी (ET) एवं डैम्पिंग पैनल में किसी भी प्रकार की असामान्यता की जाँच करें।"
+    }
+   ]
+  },
+  {
+   "code": "TK_PANEL",
+   "code_is_printed": false,
+   "name": "TK Panel",
+   "printed_title": "TK Panel",
+   "printed_block_number": "10",
+   "page": 11,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IC",
+     "activity": "Check the tightness of the LT BA.",
+     "standard": "Tightened",
+     "page": 11,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "एल.टी.बी.ए. (LTBA) के कसाव की जाँच करें।"
+    }
+   ]
+  }
+ ],
+ "ambiguities": [
+  {
+   "id": "M9HRC-3PH-ROW-ON-CONV",
+   "equipment": "VACUUM_CIRCUIT_BREAKER",
+   "severity": "info",
+   "text": "VCB row 6 names 3-phase locomotives (WAP5, WAP7 & WAG9) on the CONVENTIONAL sheet; kept as printed."
+  },
+  {
+   "id": "M9HRC-RV-BV",
+   "equipment": "EARTHING_SWITCH_BV_BOX",
+   "severity": "info",
+   "text": "Row 4 English prints 'RV Box' while its Hindi prints 'BV बॉक्स'; both kept as printed."
+  },
+  {
+   "id": "M9HRC-FB-ROW",
+   "equipment": "EARTHING_SWITCH_BV_BOX",
+   "severity": "info",
+   "text": "Row 3 (FB cubicle bolts) is printed in English only (no Hindi line)."
+  },
+  {
+   "id": "M9HRC-MAX-LEVEL",
+   "equipment": "BATTERY_SET",
+   "severity": "info",
+   "text": "Row 4 prints 'above the specified maximum level' (Hindi: निर्धारित अधिकतम स्तर तक); kept as printed."
+  },
+  {
+   "id": "M9HRC-TEXT-AS-PRINTED",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Kept verbatim: 'Same' (VCB Standard), 'Measured the Gap', 'पोर्सिलेनपॉलिमर ... कपड़े से / साफ', the reversed parentheses ')IR)', ')Specific Gravity)', ')MAX)', ')Air Leakage)', 'एंटीथेफ्ट रॉड-'."
+  }
+ ]
+}

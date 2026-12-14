@@ -1,0 +1,691 @@
+{
+  "source": {
+    "document": "Inspection Checksheet Conv M2 HR.pdf",
+    "printed_title": "Inspection performa of M2HR",
+    "title_printed": "Inspection performa of M2HR",
+    "pages": 2,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-21",
+    "technology": "CONVENTIONAL",
+    "technology_assignment_source": "approved_business_mapping",
+    "schema_version": 2,
+    "standard_column_printed": true,
+    "applicability_mode": "variant_aware",
+    "applicability_history": "Migration 045 (2026-09-21) was generated before variant-aware applicability existed and gave every slot all five variants, so I - Air Flow Relays (one row, printed IC) carried empty requirements on IA and IB. Migration 049 deactivated exactly those two applicability rows. This source now declares 'variant_aware' (a slot applies only where at least one of its results applies): generating from it produces the corrected state, and 045 is reproduced byte-identically only with --all-variant-applicability.",
+    "method": "Direct reading of both page images. Printed columns: Sr. No | Sch. | Schedule Activity | Standard | Remarks. Printed content only; Loco No., SCH, Date and the Remarks column are printed on the paper but are owned by the application and are not seeded (no instance fields). Printed wording, spelling and capitalisation are kept as source truth (user decision D6); wide printed gaps are stored as single spaces.",
+    "standard_classification": {
+      "rule": "Review-only classification of the printed Standards for a later UI-control decision (D9). No select control is applied by this source.",
+      "values": {
+        "A_condition": [
+          "Checked ok",
+          "Checked OK",
+          "Intact",
+          "All intact",
+          "Proper",
+          "Good",
+          "No damages",
+          "All checked ok",
+          "Found proper & Tight"
+        ],
+        "B_ensured_or_performed": [
+          "Ensured",
+          "Ensured & sealed",
+          "Cleaned",
+          "Calibrated",
+          "Ensured and setting done"
+        ],
+        "C_measurement_numeric": [],
+        "D_compound_either_or": [
+          "Proper/adjusted",
+          "Ensured/ Calibrated"
+        ],
+        "E_ambiguous": []
+      },
+      "row_counts": {
+        "A_condition": 33,
+        "B_ensured_or_performed": 23,
+        "C_measurement_numeric": 0,
+        "D_compound_either_or": 2,
+        "E_ambiguous": 0
+      }
+    },
+    "notes": [
+      "Technology: the printed page title is only 'Inspection performa of M2HR' - the PDF does not print WAP-4 or Conventional. The CONVENTIONAL assignment is an approved business mapping (user decision D7, 2026-09-21).",
+      "Sixteen equipment slots, one per printed lettered block A-P; the printed letters are the source codes (code_is_printed = true, user decision D1), as in M2-HR 3_PHASE. Codes are unique per section AND technology, so these letters coexist with the 3_PHASE M2-HR A-T codes.",
+      "No printed sub-headings: each lettered block heading is the equipment itself, so no group rows are seeded.",
+      "Schedule cells: 19 rows print their own label; 38 take the label printed at the top of a merged cell on the same page (applicability_source 'printed_on_merged_cell_above'); Gauges row 4 is on page 2 with a blank Sch. cell and inherits the page-1 IA/IB/IC block (applicability_source 'inherited_from_previous_page_schedule', user decision D2). No cell is independently blank, so no blank-cell rule is used.",
+      "All 58 results are free text in this source (D9): no select/dropdown metadata, no numeric control."
+    ]
+  },
+  "equipment": [
+    {
+      "code": "A",
+      "code_is_printed": true,
+      "name": "TK-2 Resistance",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Check & ensure condition of each connection lug",
+          "standard": "Ensured",
+          "page": 1
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Check for overheating of resistance components (RPQOA, RPQOP-1, RPQOP-2, RHOBA, Q20,RSV )",
+          "standard": "Checked ok",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "code_is_printed": true,
+      "name": "PC-8 Relay",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Check all base bolts",
+          "standard": "Checked ok",
+          "page": 1
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Check the condition of the cover gasket",
+          "standard": "Checked ok",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure all PC-8 relays are sealed with sealing tablets",
+          "standard": "Ensured & sealed",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "code_is_printed": true,
+      "name": "DC-DC Converter",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Inspect all components of the DC-DC converter assembly",
+          "standard": "Intact",
+          "page": 1
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Check cables condition",
+          "standard": "Checked ok",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Check tightness and mounting of the converter",
+          "standard": "All intact",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "D",
+      "code_is_printed": true,
+      "name": "Flasher Light",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Inspect flasher light components and ensure all LED's are operational",
+          "standard": "Ensured",
+          "page": 1
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness flasher unit & its hood",
+          "standard": "Checked ok",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure proper working of the flasher unit & its buzzer (main & auto mode)",
+          "standard": "Ensured",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "E",
+      "code_is_printed": true,
+      "name": "CVVRS",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Visually check the all items of CVVRS like CAMS, NVR etc",
+          "standard": "Proper",
+          "page": 1
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the glasses of all cameras & ensure no damages",
+          "standard": "Ensured",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "code_is_printed": true,
+      "name": "Speedometer",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Visually check & clean the SPM units, PG & junction box for any abnormality and send the memory card to section for data retriving",
+          "standard": "Checked ok",
+          "page": 1
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Check condition of display glass and Memory freeze glass",
+          "standard": "Good",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Check for any damages to the pulse generator (PG), cable and coupler",
+          "standard": "No damages",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Turn on the battery; if \"Format OFF Card\" appears on the screen, press and hold the Enter key until \"Memory card being cleared XX%\" is displayed. All parameters (Loco No., GPS time, overspeed limit setting, wheel diameter etc",
+          "standard": "All checked ok",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "sch": "IC",
+          "activity": "Check for proper display of date, time, km. travelled. Adjust the clock time if necessary",
+          "standard": "Proper/adjusted",
+          "page": 1
+        },
+        {
+          "sr": "6",
+          "sch": "IC",
+          "activity": "Open the PG from axle box cover & check intactness of the fork bolt",
+          "standard": "All intact",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "sch": "IC",
+          "activity": "Calibrate Master and Slave unit and PG by speed simulator on test bench",
+          "standard": "Calibrated",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "code_is_printed": true,
+      "name": "TMDDS",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure glowing of LSTM along with the buzzer in the driver cab. (MS-496 REV '0' dt: 01.12.2023)",
+          "standard": "Ensured",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "code": "H",
+      "code_is_printed": true,
+      "name": "Pressure Relays, Pressure Switches",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Check & ensure no air leakage from pressure switches & relays and their connection tightness",
+          "standard": "Ensured",
+          "page": 1
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure proper tightness, working and its correct setting",
+          "standard": "Ensured",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the wire mesh/screen of the Switzer relay. If the SB of the relay is broken or connection threads are stripped, send it to the section",
+          "standard": "Ensured",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Check relay mountings; ensure a gasket condition",
+          "standard": "Intact",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "sch": "IA/IB/IC",
+          "activity": "Inspect RGCP connections",
+          "standard": "Intact",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "I",
+      "code_is_printed": true,
+      "name": "Air Flow Relays",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IC",
+          "activity": "check & ensure intactnes of all relays",
+          "standard": "Ensured",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "code": "J",
+      "code_is_printed": true,
+      "name": "Gauges",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure gauges are properly mounted and secured",
+          "standard": "Ensured",
+          "page": 1
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure there is no variation in readings between both cabs",
+          "standard": "Ensured",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Check & ensure no zero error",
+          "standard": "Ensured",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure no leakage",
+          "standard": "Ensured",
+          "page": 2,
+          "applicability_source": "inherited_from_previous_page_schedule"
+        },
+        {
+          "sr": "5",
+          "sch": "IC",
+          "activity": "Calibrate both BP gauges during",
+          "standard": "Calibrated",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "code": "K",
+      "code_is_printed": true,
+      "name": "Marker Lights",
+      "page": 2,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Inspect the condition of cab marker light",
+          "standard": "Proper",
+          "page": 2
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the glasses of the marker light",
+          "standard": "Cleaned",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure proper illumination and working",
+          "standard": "Ensured",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "L",
+      "code_is_printed": true,
+      "name": "UA ,U Meter & Ammeter",
+      "page": 2,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Check & ensure meter connections",
+          "standard": "Intact",
+          "page": 2
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Check & ensure RUA and RUM connections",
+          "standard": "Intact",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure no zero error, if required to be calibrated on test bench",
+          "standard": "Ensured/ Calibrated",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "M",
+      "code_is_printed": true,
+      "name": "MPCS",
+      "page": 2,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Visually check of Main Unit, SCU, ISCU, Display, CT, Antenna, Buzzer,etc. for any abnormality like vibration, cracks etc",
+          "standard": "Proper",
+          "page": 2
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Cleaning of Main unit cabinet, SCU, ISCU, CT, Display, Antenna, Buzzer, etc. to be cleaned by dry cloth or vacuum cleaner",
+          "standard": "Cleaned",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Check the physical condition of Display unit for any breakage and condition of indication panel and keypad",
+          "standard": "Proper",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Check all cards/ cables/units/ connectors/ couplers/bolts etc. for proper tightness /securing/ fitment",
+          "standard": "Proper",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "sch": "IA/IB/IC",
+          "activity": "Check that equipment (Main Unit, SCU, ISCU, Display Unit etc) earthing is intact",
+          "standard": "Intact",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "6",
+          "sch": "IA/IB/IC",
+          "activity": "Check the condition of lock in front door of main control panel and replace if required",
+          "standard": "Proper",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "sch": "IA/IB/IC",
+          "activity": "Time matching of MPCS digital clock with control office clock during every inspection",
+          "standard": "Ensured and setting done",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "N",
+      "code_is_printed": true,
+      "name": "Signalling Lamp / Panel",
+      "page": 2,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Inspect the condition of signalling lamp",
+          "standard": "Intact",
+          "page": 2
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the glasses of the lamps",
+          "standard": "Cleaned",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure proper illumination and working & no leakage current",
+          "standard": "Ensured",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "O",
+      "code_is_printed": true,
+      "name": "Target Relays",
+      "page": 2,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Check mounting & tightness of the relays",
+          "standard": "Found proper & Tight",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "code": "P",
+      "code_is_printed": true,
+      "name": "SIV",
+      "page": 2,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Visual checking, tightness of fixing bolts and couplers, intactness of earthing shunt and availability of gasket on door and cable entry point/hole is being checked in every schedule",
+          "standard": "Checked OK",
+          "page": 2
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Overall cleaning of converter and Battery Charger",
+          "standard": "Cleaned",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of all mounting/ fixation bolts",
+          "standard": "Intact",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "sch": "IA/IB/IC",
+          "activity": "Checking the status of tightness of cables, bus bars, capacitors, MOVs,PTs, CTs and connectors of cards",
+          "standard": "Intact",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "6",
+          "sch": "IA/IB/IC",
+          "activity": "All OFC coupler connections to be checked. (Only in AAL make SIV)",
+          "standard": "Checked OK",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "sch": "IA/IB/IC",
+          "activity": "Checking of churning fan",
+          "standard": "Checked OK",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "8",
+          "sch": "IA/IB/IC",
+          "activity": "Tightness of cooling fan mounting bolts is being ensured in every schedule",
+          "standard": "Intact",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "9",
+          "sch": "IA/IB/IC",
+          "activity": "Gasket on door and cable entry point/hole is being checked in every schedule and replacement on condition basis",
+          "standard": "Checked OK",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "10",
+          "sch": "IC",
+          "activity": "Visual checking of DC link capacitors for its healthiness to be carried out",
+          "standard": "Checked OK",
+          "page": 2
+        }
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M2HRC-F4-TRUNCATED",
+      "equipment": "F",
+      "severity": "warning",
+      "text": "Speedometer row 4 is printed cut off and its parenthesis is never closed: '...All parameters (Loco No., GPS time, overspeed limit setting, wheel diameter etc'. Kept exactly as printed, as ONE checkpoint; the sentence is not completed by inference (D3). The printed bold on 'Turn on the battery;' is not stored."
+    },
+    {
+      "id": "M2HRC-J5-TRUNCATED",
+      "equipment": "J",
+      "severity": "warning",
+      "text": "Gauges row 5 is printed cut off: 'Calibrate both BP gauges during'. Kept exactly as printed (D4)."
+    },
+    {
+      "id": "M2HRC-J4-PAGE-BREAK",
+      "equipment": "J",
+      "severity": "info",
+      "text": "Gauges row 4 ('Ensure no leakage') starts page 2 with a blank Sch. cell; it continues the page-1 IA/IB/IC block. Page 2 does not print the label (D2). Row 5 prints IC."
+    },
+    {
+      "id": "M2HRC-SIV-NO-SERIAL-2",
+      "equipment": "P",
+      "severity": "info",
+      "text": "SIV prints serials 1, 3, 4, 5, 6, 7, 8, 9, 10 - there is no printed serial 2 and none is synthesised (D5). The SIV heading row is visibly taller than the other headings but holds no row."
+    },
+    {
+      "id": "M2HRC-PRINTED-WORDING",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Printed wording kept as source truth (D6): 'check & ensure intactnes' (I1, lowercase start), 'data retriving' (F1), 'Check the tightness flasher unit' (D2), 'check the all items' (E1), 'Visually check of' (M1), 'Buzzer,etc.', 'MOVs,PTs', 'Q20,RSV )', 'cards/ cables/units/', 'Switzer relay' (H3), heading 'UA ,U Meter & Ammeter'."
+    },
+    {
+      "id": "M2HRC-STANDARD-CAPITALISATION",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Printed Standards are not normalised: 'Checked ok' (A-F) and 'Checked OK' (SIV) both appear; 'Found proper & Tight' (O1). 'Proper/adjusted' is printed wrapped as 'Proper/adjust ed'; 'Ensured/ Calibrated' keeps its printed space."
+    },
+    {
+      "id": "M2HRC-TECHNOLOGY-NOT-PRINTED",
+      "equipment": "*",
+      "severity": "info",
+      "text": "The page title does not name the technology; CONVENTIONAL is an approved business mapping (D7)."
+    },
+    {
+      "id": "M2HRC-TMDDS-OTHER-SECTION",
+      "equipment": "G",
+      "severity": "info",
+      "text": "M1-HR CONVENTIONAL (migration 042) also has a TMDDS slot, with different printed content. Different sections - no shared identity or requirement."
+    },
+    {
+      "id": "M2HRC-NO-TB-TA",
+      "equipment": "*",
+      "severity": "warning",
+      "text": "CONVENTIONAL still has no Test Before / Test After performa and no stage-configuration row. Configuration staging only: no WAP-4 Minor visit is created."
+    }
+  ]
+}

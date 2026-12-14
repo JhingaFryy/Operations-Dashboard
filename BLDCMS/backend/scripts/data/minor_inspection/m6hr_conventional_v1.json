@@ -1,0 +1,362 @@
+{
+ "source": {
+  "document": "M6-HR_Conventional_Minor_Checksheet_English.pdf",
+  "title_printed": "ELECTRIC LOCO SHED, VALSAD / Check Sheet for WAP-4 of M6-HR",
+  "reference_printed": "Ref: RDSO Lt. EL/3.1.35/16 dt. 07/02/12 (Updated: 17-07-26)",
+  "pages": 2,
+  "transcription_version": 1,
+  "transcribed_on": "2026-09-22",
+  "technology": "CONVENTIONAL",
+  "schema_version": 2,
+  "standard_column_printed": false,
+  "applicability_mode": "variant_aware",
+  "source_nature": "english_rendering_of_filled_register_page",
+  "method": "Printed layout: Sr. No. | Equipment for Inspection (with its schedule) | Work to be Done | Remarks. Rows carry no serial of their own; each equipment block prints its schedule under its name. Only the black printed content is transcribed, verbatim.",
+  "notes": [
+   "SOURCE NATURE: an English rendering of a FILLED register page. Excluded as filled-record data: Loco No. 22324, Sch. IC, Date 12-08-26, every blue Remarks value (e.g. 'Checked OK', 'Ensured', 'Tightness OK', 'No damage', 'Working OK', 'Secured', 'Not fused', 'Checked, Ensured, Working, Good condition'), Name of Staff, Supervisor Sign and '(Signed)'. The black header reference '(Updated: 17-07-26)' is document identity and is kept in reference_printed.",
+   "No Standard column is printed (standard_column_printed=false): every row has standard null. Filled Remarks are never used as Standards. All results are free text; no dropdowns.",
+   "Codes are derived (code_is_printed=false, D5); printed_block_number keeps the printed Sr. No. 1-8.",
+   "Schedules: 'IA / IC' -> IA, IA0, IC, IC0 (never IB); 'IC' -> IA0, IC, IC0; 'IA / IB / IC' -> all five. Applicability is variant-aware: a slot exists only on variants where it has an applicable row.",
+   "SB 1, 2 (block 2) is ONE slot: the Equipment column prints 'SB 1, 2 (IA / IC)' over two rows and 'SB 1, 2 (IC)' over the third; the schedules are per row.",
+   "TM DDS (block 6) prints no schedule and is HELD (D1): kept here and in the audit's held_equipment, seeding no equipment, template or applicability until an authoritative schedule is provided.",
+   "CAB WORK (block 8) spans the page break (D4): page 1 prints 'Cab Work IA / IB / IC' over six rows with its Sr./Equipment cells open at the page foot; page 2 repeats the column header and continues with two rows whose Sr./Equipment cells are empty. Those two rows are the same slot and take IA / IB / IC with applicability_source 'inherited_from_previous_page_equipment_block' - page 2 does not print a schedule. Crew Seat stays ONE checkpoint (one printed row, one Remarks cell) including its dash sub-points."
+  ]
+ },
+ "equipment": [
+  {
+   "code": "FUSE",
+   "code_is_printed": false,
+   "name": "Fuse",
+   "printed_title": "Fuse",
+   "printed_block_number": "1",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Ensure that all fuses are in good condition.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "All fuses should be of BL make.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "No fuse should be loose in the holder.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Check the tightness of the fuse board back panel.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Check the working of the air dryer fuse or 'trip switch'.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "SB_1_2",
+   "code_is_printed": false,
+   "name": "SB 1, 2",
+   "printed_title": "SB 1, 2",
+   "printed_block_number": "2",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Check all connection lugs properly.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Replace lugs if broken.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Tighten all SB connections.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "SB_CAB",
+   "code_is_printed": false,
+   "name": "SB Cab",
+   "printed_title": "SB Cab",
+   "printed_block_number": "3",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Check that the lugs are not broken.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Check the tightness of connections.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "HEAD_LIGHT_DC_DC_CONVERTER",
+   "code_is_printed": false,
+   "name": "Head Light (DC-DC Converter)",
+   "printed_title": "Head Light (DC-DC Converter)",
+   "printed_block_number": "4",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Check all components of the headlight assembly and check for water leakage.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Check the cable condition.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Check the tightness of the converter and headlight.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Adjust the focus of the headlight.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Replace the headlight lamp if fused.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "CAB_CORRIDOR_LIGHT",
+   "code_is_printed": false,
+   "name": "Cab Corridor Light",
+   "printed_title": "Cab Corridor Light",
+   "printed_block_number": "5",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Check the working of all lights.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Tighten all connections properly.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "TM_DDS",
+   "code_is_printed": false,
+   "name": "TM DDS",
+   "printed_title": "TM DDS",
+   "printed_block_number": "6",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": null,
+     "activity": "Check cables and connections. (MS-496 Rev '0' dt. 01.12.2023)",
+     "standard": null,
+     "page": 1
+    }
+   ],
+   "held_from_runtime": true,
+   "held_reason": "M6-HR CONVENTIONAL (user decision D1, 2026-09-22): block 6 'TM DDS' prints NO schedule. Its applicability is unverified and is not inferred (not all five variants, not IA / IC, not a neighbouring block's schedule). Kept in source and audit; seeds no equipment, template or applicability until an authoritative schedule is provided."
+  },
+  {
+   "code": "PNEUMATIC_VALVE",
+   "code_is_printed": false,
+   "name": "Pneumatic Valve",
+   "printed_title": "Pneumatic Valve",
+   "printed_block_number": "7",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA / IC",
+     "activity": "Check the connections and wiring of the valves (UEPT, UESA, UEUC, VEF).",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "CAB_WORK",
+   "code_is_printed": false,
+   "name": "Cab Work",
+   "printed_title": "Cab Work",
+   "printed_block_number": "8",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA / IB / IC",
+     "activity": "Check the glass windows and shutter windows of both cabs. Check the condition of their stopper, locking, working and channel. Lubricate with general-purpose oil for smooth operation.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IB / IC",
+     "activity": "Check the condition of the glass, gasket, handle, lock, stopper strip, 03 nos. hinges and latch of the main doors of both cabs and the corridor doors.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IB / IC",
+     "activity": "Check the condition of the HT and TK panel doors, their hinges and latches. Also check the condition of the TK panel glass.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IB / IC",
+     "activity": "Clean the look-out glass with cleaning liquid; replace if broken or if visibility is poor.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IB / IC",
+     "activity": "Clean the side glass & corridor door glass; replace if broken.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IB / IC",
+     "activity": "Check the foot plates of both cabs, the corridor foot plate and the foot plates of all compartments.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IB / IC",
+     "activity": "Crew Seat: Check all components for looseness, cracks etc. Ensure availability of the seat foot-rest, rotation locking mechanism and height adjustment mechanism; repair as needed. – Check the integrity of the seat mounting points and their base bolts, and ensure their tightness. – Check the condition of the seat cover and frame, fully suited to the crew. Repair by fitting a plate on the seat base; replace if defective.",
+     "standard": null,
+     "page": 2,
+     "applicability_source": "inherited_from_previous_page_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IA / IB / IC",
+     "activity": "Ensure that water drainage from the cab is not blocked. During winter, ensure a rubber seal / gasket is fitted on the window water-outlet pocket, and remove it after the winter season.",
+     "standard": null,
+     "page": 2,
+     "applicability_source": "inherited_from_previous_page_equipment_block"
+    }
+   ]
+  }
+ ],
+ "ambiguities": [
+  {
+   "id": "M6HRC-SOURCE-NATURE",
+   "equipment": "*",
+   "severity": "info",
+   "text": "English rendering of a filled register page (loco 22324, IC, 12-08-26); filled entries excluded."
+  },
+  {
+   "id": "M6HRC-TM-DDS-NO-SCHEDULE",
+   "equipment": "*",
+   "severity": "warning",
+   "text": "Block 6 'TM DDS' prints no schedule; held from runtime (D1) until an authoritative schedule is provided. Not merged with M2-HR TMDDS or M35-TM TM_DDS: a different section is a different requirement."
+  },
+  {
+   "id": "M6HRC-SB12-PARENS",
+   "equipment": "SB_1_2",
+   "severity": "info",
+   "text": "Block 2 prints its schedules in parentheses - '(IA / IC)' and '(IC)' - unlike every other block; the parentheses are layout and the labels are stored as 'IA / IC' and 'IC'."
+  },
+  {
+   "id": "M6HRC-CAB-WORK-PAGE-BREAK",
+   "equipment": "CAB_WORK",
+   "severity": "info",
+   "text": "Page 2 rows (Crew Seat; cab water drainage / winter gasket) continue block 8 across the page break and inherit its printed IA / IB / IC (D4); page 2 prints no schedule of its own."
+  },
+  {
+   "id": "M6HRC-CREW-SEAT-ONE-ROW",
+   "equipment": "CAB_WORK",
+   "severity": "info",
+   "text": "Crew Seat prints a bold lead-in and two '–' sub-points in ONE row with ONE Remarks cell; kept as one checkpoint, sub-points not split."
+  },
+  {
+   "id": "M6HRC-TEXT-QUIRKS",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Kept verbatim: 'trip switch' in single quotes, 'BL make', valve list '(UEPT, UESA, UEUC, VEF)', '03 nos. hinges', TM DDS reference \"(MS-496 Rev '0' dt. 01.12.2023)\" (printed bold)."
+  }
+ ]
+}

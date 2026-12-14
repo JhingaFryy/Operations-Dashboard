@@ -1,0 +1,1806 @@
+{
+ "source": {
+  "document": "M1HR Minor Schedule.pdf",
+  "title_printed": "ELS/BL/M1HR Check sheet for WAG9/WAP7/WAP5 for Inspection schedule",
+  "pages": 16,
+  "transcription_version": 1,
+  "transcribed_on": "2026-09-14",
+  "method": "Visual transcription of all 16 rendered scanned pages. Printed content only: equipment heading, S N, Sch., Scheduel Activities / Description, Standard. Handwritten Loco No., Sch, Date, Work done / Work carried out, Remarks, N/A strokes, PT/PCU serial numbers, staff names and signatures, and the scanner watermark are excluded.",
+  "section_hint": "M1-HR",
+  "technology": "3_PHASE",
+  "schema_version": 2,
+  "notes": [
+   "Sch. column uses merged cells: a printed label applies to every following row of the same performa until a new label is printed, including across the page break of a two-page performa.",
+   "Equipment codes are NOT printed on this performa (unlike M2-HR's A-T); codes are stable synthetic identifiers and code_is_printed=false, so they are never shown as labels.",
+   "Rows printed without a serial number keep sr=null (never renumbered). Serial numbers are preserved exactly as printed, including gaps, continuation across equipment and duplicates.",
+   "Pantograph modelling (decided by the user 2026-09-14): two REQUIRED equipment slots, HR Pantograph PT-1 and PT-2; each slot is satisfied by EITHER alternative performa - FTRTIL LX3600 make HRPT (pages 13-14) or Schunk - WBL 85 HR Make HRPT (pages 15-16). Slot names are synthetic (the performa prints 'PT Details: PT-__' for the technician to fill).",
+   "FTRTIL row 13 'Perform the cleaning and Lubrication.' is a group heading (user decision) over rows 14-21; 'Roof & Roof Bar' and 'Pantograph Disconnecting & Earthing Device' are unnumbered group headings in both pantograph performas.",
+   "Pantograph instance metadata (user decision 2026-09-14): the printed prompts 'PT Details: S.N. / Mfg.' (both makes) and 'PCU Details: S.N.' (Schunk only - not printed on the FTRTIL performa) are captured as OPTIONAL per-checksheet metadata fields, not checkpoints. The printed 'PT-__' slot prompt is represented by the equipment slot itself (PT-1 / PT-2)."
+  ]
+ },
+ "performas": {
+  "FTRTIL_LX3600": {
+   "variant": "FTRTIL LX3600 make HRPT",
+   "pages": "13-14",
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Inspection of Collector Head.",
+     "standard": "No crack/No flashing",
+     "page": 13,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "No crack/No flashing",
+       "Crack/Flashing"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Measurement of carbon strip. Replace carbon strips if necessary.",
+     "standard": "Condemn limit: 26 mm",
+     "page": 13
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Perform the visual inspection of flexible connection. Change flexible connection in case more than 5% of wire strains are broken.",
+     "standard": "Not more than 5%",
+     "page": 13
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Functional inspection of ADD.",
+     "standard": "Proper function",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Functional inspection of ORD.",
+     "standard": "Proper function",
+     "page": 13
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Visually inspect the lower arm, Upper Arm and Collector Head End Stops for any crack and wear.",
+     "standard": "No crack/No Wear",
+     "page": 13
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Checking for air leakage from joint & fitting of PCU and its part (PRV, Air filter, Throttle valve, safety valve).",
+     "standard": "No Leakage",
+     "page": 13
+    },
+    {
+     "sr": "7",
+     "sch": "IA/IB/IC",
+     "activity": "Check contact force (70 N). PRV pressure setting.",
+     "standard": "4.8 to 5.2 kg/Cm2",
+     "page": 13
+    },
+    {
+     "sr": "8",
+     "sch": "IA/IB/IC",
+     "activity": "Check the safety valve setting (RDSO letter No. EL/2.2.1/high reach/Faiveley, dtd. 06.06.2026)",
+     "standard": "5.3 to 5.7 Kg/Cm2",
+     "page": 13
+    },
+    {
+     "sr": "9",
+     "sch": "IA/IB/IC",
+     "activity": "Check the Raising time.",
+     "standard": "6-15 Sec",
+     "page": 13
+    },
+    {
+     "sr": "10",
+     "sch": "IA/IB/IC",
+     "activity": "Check Lowering time.",
+     "standard": "Less than 15 Sec",
+     "page": 13
+    },
+    {
+     "sr": "11",
+     "sch": "IC",
+     "activity": "Check the horizontal position of the collector head.",
+     "standard": "Should be in horizontal",
+     "page": 13
+    },
+    {
+     "sr": "12",
+     "sch": "IC",
+     "activity": "Check the pneumatic parts of the pantograph for tightness.",
+     "standard": "Should be tightened.",
+     "page": 13
+    },
+    {
+     "sr": "13",
+     "sch": "IC",
+     "activity": "Perform the cleaning and Lubrication.",
+     "standard": null,
+     "kind": "group",
+     "key": "lubrication",
+     "page": 13
+    },
+    {
+     "sr": "14",
+     "sch": "IC",
+     "activity": "Clean the chain properly.",
+     "standard": "Should be cleaned.",
+     "parent": "lubrication",
+     "page": 13
+    },
+    {
+     "sr": "15",
+     "sch": "IC",
+     "activity": "Seating of two pins of the upper Rod with Grease.",
+     "standard": "Should be done.",
+     "parent": "lubrication",
+     "page": 13
+    },
+    {
+     "sr": "16",
+     "sch": "IC",
+     "activity": "Collector Shoe seating with Grease.",
+     "standard": "Should be done.",
+     "parent": "lubrication",
+     "page": 13
+    },
+    {
+     "sr": "17",
+     "sch": "IC",
+     "activity": "Contact surfaces of the flexible connection with Grease.",
+     "standard": "Should be done.",
+     "parent": "lubrication",
+     "page": 13
+    },
+    {
+     "sr": "18",
+     "sch": "IC",
+     "activity": "Chain housing along with bearings with Grease.",
+     "standard": "Should be done.",
+     "parent": "lubrication",
+     "page": 13
+    },
+    {
+     "sr": "19",
+     "sch": "IC",
+     "activity": "Bearings through the lubricating Nipple.",
+     "standard": "Should be done.",
+     "parent": "lubrication",
+     "page": 14
+    },
+    {
+     "sr": "20",
+     "sch": "IC",
+     "activity": "Damper Joints with Grease.",
+     "standard": "Should be done.",
+     "parent": "lubrication",
+     "page": 14
+    },
+    {
+     "sr": "21",
+     "sch": "IC",
+     "activity": "Two pins of connection of suspension unit and support of collector head with Grease.",
+     "standard": "Should be done.",
+     "parent": "lubrication",
+     "page": 14
+    },
+    {
+     "sr": "22",
+     "sch": "IC",
+     "activity": "Replacement of Air filter Insert. (Must change).",
+     "standard": "Must Change",
+     "page": 14,
+     "ambiguity": "FTRTIL-22-STRIKE"
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "activity": "Roof & Roof Bar",
+     "standard": null,
+     "kind": "group",
+     "key": "roof",
+     "page": 14
+    },
+    {
+     "sr": "23",
+     "sch": "IA/IB/IC",
+     "activity": "Check the insulator (Pantograph insulator, Line insulator) for crack & flashing.",
+     "standard": "No crack/No flashing",
+     "parent": "roof",
+     "page": 14
+    },
+    {
+     "sr": "24",
+     "sch": "IA/IB/IC",
+     "activity": "Check the roof line insulator for looseness & any abnormality.",
+     "standard": "No loose",
+     "parent": "roof",
+     "page": 14
+    },
+    {
+     "sr": "25",
+     "sch": "IA/IB/IC",
+     "activity": "Clean the Porcelain insulator with Vim powder & water. Wipe the same with clean cloth.",
+     "standard": "Should be Cleaned",
+     "parent": "roof",
+     "page": 14
+    },
+    {
+     "sr": "26",
+     "sch": "IA/IB/IC",
+     "activity": "Apply Silicone compund spray on Porcelain insulator. ELRS/TC/0034 (rev. 4), dated 21.07.2008.",
+     "standard": "Should be applied.",
+     "parent": "roof",
+     "page": 14
+    },
+    {
+     "sr": "27",
+     "sch": "IA/IB/IC",
+     "activity": "Check the roof for any foreign material such as wires, pieces of cloth, etc.",
+     "standard": "No foreign material",
+     "parent": "roof",
+     "page": 14
+    },
+    {
+     "sr": "28",
+     "sch": "IA/IB/IC",
+     "activity": "Check the tightness of the roof bolts and the support clamps at the roof joints.",
+     "standard": "Should be tightened.",
+     "parent": "roof",
+     "page": 14
+    },
+    {
+     "sr": "29",
+     "sch": "IA/IB/IC",
+     "activity": "Apply graphite grease to the roof bar clamp and HPT switch clamp.",
+     "standard": "Should be applied.",
+     "parent": "roof",
+     "page": 14
+    },
+    {
+     "sr": "30",
+     "sch": "IA/IB/IC",
+     "activity": "During inspection, ensure that appropriate safety gloves are worn and the prescribed line isolation and charging procedures are strictly followed. The time of isolation/charging shall be recorded and duly authenticated in the register.",
+     "standard": "Should be followed.",
+     "parent": "roof",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "activity": "Pantograph Disconnecting & Earthing Device",
+     "standard": null,
+     "kind": "group",
+     "key": "pded",
+     "page": 14
+    },
+    {
+     "sr": "31",
+     "sch": "IA/IB/IC",
+     "activity": "Check the proper condition of pantograph disconnecting & earthing device.",
+     "standard": "Should be in Proper condition",
+     "parent": "pded",
+     "page": 14
+    },
+    {
+     "sr": "32",
+     "sch": "IA/IB/IC",
+     "activity": "Pantograph disconnecting & earthing device should be connected.",
+     "standard": "Should be connected.",
+     "parent": "pded",
+     "page": 14
+    }
+   ],
+   "instance_fields": [
+    {
+     "key": "PT_SERIAL_NO",
+     "group": "PT Details",
+     "prompt": "S.N.",
+     "label": "PT S.N.",
+     "help": "Printed prompt 'PT Details: S.N.' - serial number of the pantograph inspected on this checksheet.",
+     "page": 13
+    },
+    {
+     "key": "PT_MFG",
+     "group": "PT Details",
+     "prompt": "Mfg.",
+     "label": "PT Mfg.",
+     "help": "Printed prompt 'PT Details: Mfg.' - record as marked on the pantograph.",
+     "page": 13
+    }
+   ]
+  },
+  "SCHUNK_WBL85HR": {
+   "variant": "Schunk - WBL 85 HR Make HRPT",
+   "pages": "15-16",
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Visual inspection of carbon strips for break.",
+     "standard": "No crack/wear",
+     "page": 15
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Measurement of carbon strip. Replace carbon strips if necessary.",
+     "standard": "Condemn limit 26 mm",
+     "page": 15
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Visual inspection of damages/cuttings of shunt strains. Change shunts in case more than 5% of wire strains are broken. Whenever shunts are require to replace, clean contact area and apply copper content contact grease Molygraf TC -55.",
+     "standard": "Not more than 5%",
+     "page": 15
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Visual inspection of pan Head springs/support spring in base frame condition for deformation, rusting, cracks. Exchange if necessary.",
+     "standard": "No deformation/Rusting/cracks",
+     "page": 15
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Inspection of the parallel guide bar for free movement of the pan Head.",
+     "standard": "Free movement",
+     "page": 15
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Visual inspection of steel wire cable with terminal of raising mechanism for any damage. Exchange if more than ten single wires or one single braid broken/damaged.",
+     "standard": "No damage.",
+     "page": 15
+    },
+    {
+     "sr": "7",
+     "sch": "IA/IB/IC",
+     "activity": "Functional check of Pneumatic parts, pressure Regulator, Safety Valve, Throttle Valves (Raising & Lowering). Exchange if necessary.",
+     "standard": "Proper function",
+     "page": 15
+    },
+    {
+     "sr": "8",
+     "sch": "IA/IB/IC",
+     "activity": "Inspection of all pneumatic valves for any leakages.",
+     "standard": "No leakage",
+     "page": 15
+    },
+    {
+     "sr": "9",
+     "sch": "IA/IB/IC",
+     "activity": "Inspection of the pneumatic components for tightness.",
+     "standard": "Should be tightened.",
+     "page": 15
+    },
+    {
+     "sr": "10",
+     "sch": "IA/IB/IC",
+     "activity": "Inspection of ADD valve for any leakage, if any leakage open the valve and clean diapharm and re-assemble.",
+     "standard": "No leakage",
+     "page": 15
+    },
+    {
+     "sr": "11",
+     "sch": "IA/IB/IC",
+     "activity": "Functional check of Air Filter. Replace the element & 'O' ring when one of the following occurs: a). Element operates for 1.5 years. b). When the filter element become brownish colour.",
+     "standard": "Proper function",
+     "page": 15
+    },
+    {
+     "sr": "12",
+     "sch": "IA/IB/IC",
+     "activity": "Functional check of Pressure regulator for any leakages. If any leakage replace with seal kit.",
+     "standard": "No leakage",
+     "page": 15
+    },
+    {
+     "sr": "13",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure that the modified Pneumatic Control Unit (PCU) is installed (RDSO MS 511,.dtd. 19.09.2025)",
+     "standard": "Modified",
+     "page": 15
+    },
+    {
+     "sr": "14",
+     "sch": "IA/IB/IC",
+     "activity": "Functional inspection of ADD.",
+     "standard": "Proper function",
+     "page": 15
+    },
+    {
+     "sr": "15",
+     "sch": "IA/IB/IC",
+     "activity": "Functional inspection of ORD.",
+     "standard": "Proper function",
+     "page": 15
+    },
+    {
+     "sr": "16",
+     "sch": "IA/IB/IC",
+     "activity": "Check contact force (70 N). PRV pressure setting.",
+     "standard": "3.8 to 4.2 Kg/cm2",
+     "page": 15
+    },
+    {
+     "sr": "17",
+     "sch": "IA/IB/IC",
+     "activity": "Check the safety valve setting.",
+     "standard": "4.3 to 4.7 Kg/cm2",
+     "page": 15
+    },
+    {
+     "sr": "18",
+     "sch": "IA/IB/IC",
+     "activity": "Check the Raising time.",
+     "standard": "Equal or Less than 10 sec.",
+     "page": 15
+    },
+    {
+     "sr": "19",
+     "sch": "IA/IB/IC",
+     "activity": "Check Lowering time.",
+     "standard": "Equal or Less than 10 sec.",
+     "page": 15
+    },
+    {
+     "sr": "20",
+     "sch": "IC",
+     "activity": "Visual inspection of cable with terminals of raising mechanism. Grease cable if with Atul Top 2000.",
+     "standard": "Should be proper",
+     "page": 16
+    },
+    {
+     "sr": "21",
+     "sch": "IC",
+     "activity": "Apply ATUL TOP 2000 Grease on cable and cam groove for cable.",
+     "standard": "Should be applied.",
+     "page": 16
+    },
+    {
+     "sr": "22",
+     "sch": "IC",
+     "activity": "Ensure tightness of all screws connection as per Torque list.",
+     "standard": "Should be tightened.",
+     "page": 16
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "activity": "Roof & Roof Bar",
+     "standard": null,
+     "kind": "group",
+     "key": "roof",
+     "page": 16
+    },
+    {
+     "sr": "22",
+     "sch": "IA/IB/IC",
+     "activity": "Check the insulator (Pantograph insulator, Line insulator) for crack & flashing.",
+     "standard": "No crack/No flashing",
+     "parent": "roof",
+     "page": 16,
+     "ambiguity": "SCHUNK-22-DUPLICATE"
+    },
+    {
+     "sr": "23",
+     "sch": "IA/IB/IC",
+     "activity": "Check the roof line insulator for looseness & any abnormality.",
+     "standard": "No loose",
+     "parent": "roof",
+     "page": 16
+    },
+    {
+     "sr": "24",
+     "sch": "IA/IB/IC",
+     "activity": "Clean the Porcelain insulator with Vim powder & water. Wipe the same with clean cloth.",
+     "standard": "Should be Cleaned",
+     "parent": "roof",
+     "page": 16
+    },
+    {
+     "sr": "25",
+     "sch": "IA/IB/IC",
+     "activity": "Apply Silicone compund spray on Porcelain insulator. ELRS/TC/0034 (rev. 4), dated 21.07.2008.",
+     "standard": "Should be applied.",
+     "parent": "roof",
+     "page": 16
+    },
+    {
+     "sr": "26",
+     "sch": "IA/IB/IC",
+     "activity": "Check the roof for any foreign material such as wires, pieces of cloth, etc.",
+     "standard": "No foreign material",
+     "parent": "roof",
+     "page": 16
+    },
+    {
+     "sr": "27",
+     "sch": "IA/IB/IC",
+     "activity": "Check the tightness of the roof bolts and the support clamps at the roof joints.",
+     "standard": "Should be tightened.",
+     "parent": "roof",
+     "page": 16
+    },
+    {
+     "sr": "28",
+     "sch": "IA/IB/IC",
+     "activity": "Apply graphite grease to the roof bar clamp and HPT switch clamp.",
+     "standard": "Should be applied.",
+     "parent": "roof",
+     "page": 16
+    },
+    {
+     "sr": "29",
+     "sch": "IA/IB/IC",
+     "activity": "During inspection, ensure that appropriate safety gloves are worn and the prescribed line isolation and charging procedures are strictly followed. The time of isolation/charging shall be recorded and duly authenticated in the register.",
+     "standard": "Should be followed.",
+     "parent": "roof",
+     "page": 16
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "activity": "Pantograph Disconnecting & earthing Device",
+     "standard": null,
+     "kind": "group",
+     "key": "pded",
+     "page": 16
+    },
+    {
+     "sr": "30",
+     "sch": "IA/IB/IC",
+     "activity": "Check the proper condition of pantograph disconnecting & earthing device.",
+     "standard": "Should be in Proper condition",
+     "parent": "pded",
+     "page": 16
+    },
+    {
+     "sr": "31",
+     "sch": "IA/IB/IC",
+     "activity": "Pantograph disconnecting & earthing device should be connected.",
+     "standard": "Should be connected.",
+     "parent": "pded",
+     "page": 16
+    }
+   ],
+   "instance_fields": [
+    {
+     "key": "PT_SERIAL_NO",
+     "group": "PT Details",
+     "prompt": "S.N.",
+     "label": "PT S.N.",
+     "help": "Printed prompt 'PT Details: S.N.' - serial number of the pantograph inspected on this checksheet.",
+     "page": 15
+    },
+    {
+     "key": "PT_MFG",
+     "group": "PT Details",
+     "prompt": "Mfg.",
+     "label": "PT Mfg.",
+     "help": "Printed prompt 'PT Details: Mfg.' - record as marked on the pantograph.",
+     "page": 15
+    },
+    {
+     "key": "PCU_SERIAL_NO",
+     "group": "PCU Details",
+     "prompt": "S.N.",
+     "label": "PCU S.N.",
+     "help": "Printed prompt 'PCU Details: S.N.' - serial number of the Pneumatic Control Unit.",
+     "page": 15
+    }
+   ]
+  }
+ },
+ "equipment": [
+  {
+   "code": "FB_PANEL_CUBICLE",
+   "code_is_printed": false,
+   "name": "FB PANEL/ CUBICLE",
+   "page": 1,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Visual examination of various EPCs & EMCs fitted inside FB cubicle and ensures that there is no crack in cover of cylinder and no air leakage and manual operation.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check the mounting blocks of 8.1 & 8.2 contactors by opening side windows and check the main contactor, Pre charging contactor foundation bolt tips for looseness and overheating by removing arc-chutes from front side.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Takeout the arc-chutes of Pre-charging contactors for losseness of strips and ensure tightness of its armature locking nut by hand.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IC",
+     "activity": "Perform functional checks ensuring the main & Aux. contacts operate correctly.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "HB_CUBICLE_1",
+   "code_is_printed": false,
+   "name": "HB CUBICLE-1",
+   "page": 2,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Cleaning of all equipments and ensure its fittment intactness of base foundation bolts & body support.",
+     "standard": "Cleaned Tight",
+     "ambiguity": "HB1-SERIAL-START",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned Tight",
+       "Not Cleaned Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure availability and its proper connection of earthing shunts of HB-1 panels.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check tighhtness of 80 A & 150 A contactors connection and condition of tips.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check the tighhtness of MCB & Contactors.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Check the OCB cable (1121A, 1122A, 1123A) in HB1 for overheating (As per TI WAG9/07/10/107, dated 22.07.2010).",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "7",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure proper tightness of battery box MCB 112, its connection and cover.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "8",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "HB_CUBICLE_2",
+   "code_is_printed": false,
+   "name": "HB CUBICLE-2",
+   "page": 3,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Cleaning of all equipments and ensure its fittment intactness of base foundation bolts & body support.",
+     "standard": "Cleaned Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned Tight",
+       "Not Cleaned Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure availability and its proper connection of earthing shunts of HB-2 panels.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check tighhtness of 80 A & 150 A contactors connection and condition of tips.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check tighhtness of MCB & Contactors.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the OCB cable (1121B, 1122B, 1123B) in HB2 for overheating (As per TI WAG9/07/10/107, dated 22.07.2010).",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "SB_CUBICLE_1",
+   "code_is_printed": false,
+   "name": "SB CUBICLE-1",
+   "page": 4,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check fasten lug connected on various equipments, fitment tightness.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check intactness of base foundation bolts & body support.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check all EMC contactor lug position/layout. It should not be touched with plunger.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Visually check the tightness of all MCB, contactors & its connection.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure the healthiness/proper functioning of rotating switch 152, 154, 160 & 237.1 on its various locations.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "In SB-1 bogie isolation switch 154 stopper knob to be removed (MS 426).",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "7",
+     "sch": "IC",
+     "activity": "Ensure Tightness of all fastners of connections and foundation.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "SB_CUBICLE_2",
+   "code_is_printed": false,
+   "name": "SB CUBICLE-2",
+   "page": 5,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check fasten lug connected on various equipments, fitment tightness.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check intactness of base foundation bolts & body support.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check all EMC contactor lug position/layout. It should not be touched with plunger.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Visually check the tightness of all MCB, contactors & its connection.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IC",
+     "activity": "Ensure Tightness of all fastners of connections and foundation.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "DRIVER_DESK_PANELS_CAB_1",
+   "code_is_printed": false,
+   "name": "DRIVER DESK PANELS: CAB-1",
+   "page": 6,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure proper conditions & working of al switches and its interlocks.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Visualy check all Wago connections in driver desk for overheating & losseness.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check tightness/operation/cable rubbing of connector earthing of Angle transmitter, all rubber gaskets and all equipments located on BL and its box frame inside the panel. Clean contacts, check Gap & its fitment tightness.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check the tightness of Sub D located on BL.",
+     "standard": "Ensured & Cleaned",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured & Cleaned",
+       "Not Ensured & Not Cleaned"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing shunts located on equipments.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Check all foot switches operation, connections & connection terminal not to touching with cover.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "7",
+     "sch": "IA/IB/IC",
+     "activity": "Check the operation of corridor tube light switch.",
+     "standard": "Working",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Working",
+       "Not Working"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "DRIVER_DESK_PANELS_CAB_2",
+   "code_is_printed": false,
+   "name": "DRIVER DESK PANELS: CAB-2",
+   "page": 7,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure proper conditions & working of al switches and its interlocks.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Visualy check all Wago connections in driver desk for overheating & losseness.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check tightness/operation/cable rubbing of connector earthing of Angle transmitter, all rubber gaskets and all equipments located on BL and its box frame inside the panel. Clean contacts, check Gap & its fitment tightness.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check the tightness of Sub D located on BL.",
+     "standard": "Ensured & Cleaned",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured & Cleaned",
+       "Not Ensured & Not Cleaned"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing shunts located on equipments.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Check all foot switches operation, connections & connection terminal not to touching with cover.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "7",
+     "sch": "IA/IB/IC",
+     "activity": "Check the operation of corridor tube light switch.",
+     "standard": "Working",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Working",
+       "Not Working"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "SIGNAL_LIGHT_FOR_EXCHANGE_SYSTEM",
+   "code_is_printed": false,
+   "name": "SIGNAL LIGHT FOR EXCHANGE SYSTEM",
+   "page": 8,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Chec the tightness of foundation bolt of Signal Exchange unit & its cable connection.",
+     "standard": "Checked",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure working of both cab LED.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "CAB_HEATER_CREW_FAN_CAB_1",
+   "code_is_printed": false,
+   "name": "CAB HEATER & CREW FAN: CAB-1",
+   "page": 9,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check fitmenttightness, cable connection & operation of cab (crew) fan, Heater, blowers & its switches.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Replace cab Heater/blower and crew fan if found not working.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check fuse of heater & blower fan, if melted to be changed.",
+     "standard": "Checked",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "CAB_HEATER_CREW_FAN_CAB_2",
+   "code_is_printed": false,
+   "name": "CAB HEATER & CREW FAN: CAB-2",
+   "page": 9,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check fitmenttightness, cable connection & operation of cab (crew) fan, Heater, blowers & its switches.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Replace cab Heater/blower and crew fan if found not working.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check fuse of heater & blower fan, if melted to be changed.",
+     "standard": "Checked",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "HLC_1",
+   "code_is_printed": false,
+   "name": "HLC-1",
+   "page": 10,
+   "required": false,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check the main contactor, pre-charging contactor foundation bolt & tips for looseness and overheating. Check and ensure tightness of pe-charging contactor armature locking nut & strips.",
+     "standard": "Found Proper & ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Found Proper & ensured",
+       "Not Proper & Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check the O/P contactor foundation bolt & tips for looseness and overheating.",
+     "standard": "Found Proper & ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Found Proper & ensured",
+       "Not Proper & Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "HLC_2",
+   "code_is_printed": false,
+   "name": "HLC-2",
+   "page": 10,
+   "required": false,
+   "checkpoints": [
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check the main contactor, pre-charging contactor foundation bolt & tips for looseness and overheating. Check and ensure tightness of pe-charging contactor armature locking nut & strips.",
+     "standard": "Found Proper & ensured",
+     "ambiguity": "HLC-SERIAL-CONTINUES",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Found Proper & ensured",
+       "Not Proper & Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check the O/P contactor foundation bolt & tips for looseness and overheating.",
+     "standard": "Found Proper & ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Found Proper & ensured",
+       "Not Proper & Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "TRACTION_CONVERTER",
+   "code_is_printed": false,
+   "name": "TRACTION CONVERTER",
+   "page": 11,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check the main contactor, pre-charging contactor foundation bolt & tips for looseness and overheating. Check and ensure tightness of pe-charging contactor armature locking nut & strips.",
+     "standard": "Found Proper & ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Found Proper & ensured",
+       "Not Proper & Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "AUXILIARY_CONVERTER",
+   "code_is_printed": false,
+   "name": "Auxiliary Converter",
+   "page": 12,
+   "required": true,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check the 52/1, 52/2 & 52/3 contactor foundation bolt & tips for looseness and overheating.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check the auxilairy contactor of (52/1, 52/2 & 52/3 contactor) foundation bolt & tips for looseness and overheating.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check fasten lug connected on 52/1, 52/2 & 52/3 and its aux. contactor fitment tightness.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "HRPT_PT_1",
+   "code_is_printed": false,
+   "name": "HR Pantograph PT-1",
+   "page": "13-16",
+   "required": true,
+   "performa_refs": [
+    "FTRTIL_LX3600",
+    "SCHUNK_WBL85HR"
+   ]
+  },
+  {
+   "code": "HRPT_PT_2",
+   "code_is_printed": false,
+   "name": "HR Pantograph PT-2",
+   "page": "13-16",
+   "required": true,
+   "performa_refs": [
+    "FTRTIL_LX3600",
+    "SCHUNK_WBL85HR"
+   ]
+  }
+ ],
+ "ambiguities": [
+  {
+   "id": "HB1-SERIAL-START",
+   "equipment": "HB_CUBICLE_1",
+   "severity": "info",
+   "text": "Page 2 prints S N '1' and 'IA/IB/IC' on the HB CUBICLE-1 heading row; the checkpoints are numbered 2-8. Preserved as printed (no checkpoint '1')."
+  },
+  {
+   "id": "UNNUMBERED-ROWS",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Rows printed without an S N are kept with sr=null, never renumbered: HB CUBICLE-2 OCB cable (between 4 and 5), SB CUBICLE-1 'In SB-1 bogie isolation switch 154...' (between 5 and 6), CAB HEATER & CREW FAN CAB-1/CAB-2 'Replace cab Heater/blower...' (between 1 and 2), FTRTIL 'Functional inspection of ORD.' (between 4 and 5)."
+  },
+  {
+   "id": "HLC-SERIAL-CONTINUES",
+   "equipment": "HLC_2",
+   "severity": "info",
+   "text": "Page 10 numbers HLC-1 as 1-2 and HLC-2 as 3-4 (numbering continues across the two equipment, each with its own 'SN Sch. HLC-x' heading row). Preserved as printed."
+  },
+  {
+   "id": "PAGE9-TWO-EQUIPMENT",
+   "equipment": "CAB_HEATER_CREW_FAN_CAB_1",
+   "severity": "info",
+   "text": "Page 9 holds two independently headed and independently labelled blocks, CAB HEATER & CREW FAN: CAB-1 and CAB-2 (each restarts S N at 1 and prints its own IA/IB/IC); modelled as two equipment."
+  },
+  {
+   "id": "SCHUNK-22-DUPLICATE",
+   "equipment": "HRPT_PT_1",
+   "severity": "review",
+   "text": "Schunk WBL 85 HR performa (page 16) prints S N 22 twice: the last IC row 'Ensure tightness of all screws...' and the first Roof & Roof Bar row. Both preserved as '22'; display order stays unique."
+  },
+  {
+   "id": "FTRTIL-22-STRIKE",
+   "equipment": "HRPT_PT_1",
+   "severity": "review",
+   "text": "FTRTIL page 14 row 22 'Replacement of Air filter Insert. (Must change).' has a dark horizontal scan artefact through it; text and Standard 'Must Change' are still legible. Its Sch. is blank and inherits IC from row 11's merged label; it is outside the row-13 lubrication group (not a lubrication task)."
+  },
+  {
+   "id": "PANTO-TITLE-MISMATCH",
+   "equipment": "HRPT_PT_1",
+   "severity": "review",
+   "text": "Both pantograph performas print the same title 'Check sheet for Schunk make HRPT and loco roof Inspection schedule'; the make is identified by the sub-heading ('FTRTIL LX3600 make HRPT' on page 13, 'Schunk - WBL 85 HR Make HRPT' on page 15). The sub-heading is used as the performa variant."
+  },
+  {
+   "id": "PANTO-HEADER-FIELDS",
+   "equipment": "HRPT_PT_1",
+   "severity": "resolved",
+   "text": "Printed prompts 'PT Details: PT-__ S.N.-__ Mfg.__' (both makes) and 'PCU Details: S.N.__' (Schunk only) are captured as optional instance metadata fields on the pantograph checksheet (not checkpoints; no schedule applicability; not counted; not required). PT-__ is the equipment slot. 'Mfg.' is stored under its printed label without interpretation (the historical scan shows a month-year such as 'AUG-22', i.e. likely manufacture date; the make itself is already identified by the chosen performa)."
+  },
+  {
+   "id": "PANTO-ROOF-REPEATED",
+   "equipment": "HRPT_PT_1",
+   "severity": "review",
+   "text": "Roof & Roof Bar and Pantograph Disconnecting & Earthing Device checks are printed inside each pantograph performa, so with PT-1 and PT-2 both required they are recorded once per pantograph slot (source-faithful)."
+  },
+  {
+   "id": "SPELLING",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Source spellings preserved verbatim, e.g. 'losseness', 'tighhtness', 'fittment', 'fitmenttightness', 'al switches', 'Visualy', 'Chec', 'fastners', 'auxilairy', 'pe-charging', 'compund', 'diapharm', 'RDSO MS 511,.dtd.'. Not corrected."
+  },
+  {
+   "id": "SCH-MERGE-BASIS",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Every performa prints IA/IB/IC once at its first row and IC once at its first IC row; unlabelled rows inherit the most recent printed label within the same performa, including across the page 13->14 and 15->16 breaks. Roof & Roof Bar and Earthing Device rows reprint IA/IB/IC. Group headings without a printed Sch. take the union of their rows' schedules."
+  }
+ ]
+}

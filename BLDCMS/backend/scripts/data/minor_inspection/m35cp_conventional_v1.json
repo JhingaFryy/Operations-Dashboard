@@ -1,0 +1,240 @@
+{
+  "source": {
+    "document": "M35_CP_Conventional_Minor_Checksheet_English.pdf",
+    "title_printed": "Conventional Loco Minor Checksheet — Compressor (M3 CP)",
+    "page_label_printed": "Page 59",
+    "pages": 1,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-21",
+    "technology": "CONVENTIONAL",
+    "schema_version": 2,
+    "standard_column_printed": false,
+    "source_nature": "english_rendering_of_filled_register_page",
+    "method": "Printed layout: section row '1. Compressor' | Remarks, rows 1.1-1.12. No Sch. column and no Standard column. Limits printed inside the activity text (e.g. '(120 sec)') are kept there. The printed bold on key words and the italic reference on 1.12 are not stored as formatting.",
+    "notes": [
+      "SOURCE NATURE (user decision D9): this PDF is an English rendering / re-typeset of a FILLED register page (loco 22324, Sch. IC, 12.8.26), not a blank printed performa.",
+      "Only the black printed content is transcribed. Every blue filled entry - Remarks values, loco number, schedule, date, technician and signature names - is excluded and nothing filled in is seeded.",
+      "NO SCHEDULE COLUMN (user decision D2): printed_schedule is null on every row. Rows 1.1-1.10 and the 1.12 readings take the approved rule 'no printed schedule = all five Minor variants' (applicability_source 'approved_no_schedule_column_rule', sch_derived 'IA/IB/IC'); the paper does NOT print IA/IB/IC.",
+      "Row 1.11 prints '(IC)' in its own text and is IC-only (applicability_source 'printed_in_activity_text').",
+      "Row 1.12 stays ONE printed instruction - including 'Change the oil of each compressor during every IC inspection.' - as a non-editable heading with four editable readings CPA, CP-1, CP-2, CP-3 (the printed unit labels, D6), available on all five variants. The printed table has no value heading; none is invented, and the filled values ('N', '2 Ltr', '2 Ltr', blank) are not seeded.",
+      "Rows 1.6 and 1.9 stay single text checkpoints exactly as printed (D7): the paper prints no per-compressor timing table.",
+      "The filled Remarks of 1.6 carry '(?)' marks ('CP1 - T/B - 82 sec (?)'), the renderer's own uncertainty about the handwriting. They are filled data and are not seeded; recorded here as source uncertainty.",
+      "The header prints 'Loco Type:'; the value 'WAP-4' is a filled entry.",
+      "No dropdowns in this source (D10)."
+    ]
+  },
+  "equipment": [
+    {
+      "code": "COMPRESSOR",
+      "code_is_printed": false,
+      "name": "Compressor",
+      "printed_block_number": "1",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1.1",
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "Check the safety valve for correct setting; overhaul and seal it if required.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": "1.2",
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "Check the compressor delivery pipe and pipe connections. Replace the wire-mesh flexible pipe or delivery pipe if leaking.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": "1.3",
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "Check the coupling; rectify if defective. Replace the coupling spring if broken. Check the alignment.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": "1.4",
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "Check for slackness of the fan fitted on the shaft; replace the compressor if broken.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": "1.5",
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "Check for abnormal noise while the compressor is running.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": "1.6",
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "Record the time taken by each compressor to build pressure from 8.0 kg/cm² to 9.5 kg/cm² (120 sec), otherwise overhaul the LP & HP disc valves.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": "1.7",
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "Check the pipeline up to the aftercooler of all compressors for leakage.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": "1.8",
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "Adjust the safety valve of each CP; overhaul if leaking.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": "1.9",
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "Check the baby compressor for abnormal noise. Note the time taken by the baby compressor from 0.0 kg/cm² to 8.0 kg/cm².",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": "1.10",
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "Clean the choke hole and tray of each compressor and check the tightness of the foundation bolts of each compressor. Open both drain cocks of each compressor.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": "1.11",
+          "sch": "IC",
+          "activity": "Overhaul the non-return valves of all compressors. (IC)",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_in_activity_text"
+        },
+        {
+          "sr": "1.12",
+          "sch": null,
+          "kind": "group",
+          "key": "OIL",
+          "standard": null,
+          "activity": "Check the oil condition (for whitishness, blackness and low viscosity) and level in the compressor and top-up as required. Change the oil of each compressor during every IC inspection. (Servo Press 150). (ELRS/TC/0034 (Rev.4) dated 21-7-2008)",
+          "page": 1
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "CPA",
+          "standard": null,
+          "page": 1,
+          "parent": "OIL",
+          "reading_of_serial": "1.12",
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "CP-1",
+          "standard": null,
+          "page": 1,
+          "parent": "OIL",
+          "reading_of_serial": "1.12",
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "CP-2",
+          "standard": null,
+          "page": 1,
+          "parent": "OIL",
+          "reading_of_serial": "1.12",
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "sch_derived": "IA/IB/IC",
+          "activity": "CP-3",
+          "standard": null,
+          "page": 1,
+          "parent": "OIL",
+          "reading_of_serial": "1.12",
+          "applicability_source": "approved_no_schedule_column_rule",
+          "derived_rule": "M35-CP CONVENTIONAL (user decision D2, 2026-09-21): the sheet prints no Sch. column; a row with no schedule in its own text applies to all five Minor variants."
+        }
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M35CPC-SOURCE-NATURE",
+      "equipment": "*",
+      "severity": "info",
+      "text": "English rendering of a filled register page (loco 22324, IC, 12/8/26); filled entries excluded."
+    },
+    {
+      "id": "M35CPC-NO-SCHEDULE-COLUMN",
+      "equipment": "COMPRESSOR",
+      "severity": "warning",
+      "text": "The sheet prints no Sch. column. Rows without a schedule in their own text use the approved rule 'no printed schedule = all five variants' (D2); the paper does not print IA/IB/IC."
+    },
+    {
+      "id": "M35CPC-1-12-EVERY-IC",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "Row 1.12 prints both a general oil-condition check and 'Change the oil of each compressor during every IC inspection.'. Kept as one instruction on all five variants; no separate IC checkpoint is invented (D2)."
+    },
+    {
+      "id": "M35CPC-1-12-NO-VALUE-HEADING",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "The printed 1.12 table lists CPA, CP-1, CP-2, CP-3 but prints no heading for its value column; the readings are labelled with the unit names only (D6)."
+    },
+    {
+      "id": "M35CPC-TRANSCRIPTION-QUERIES",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "The rendering shows '(?)' after the filled 1.6 timings - the transcriber's uncertainty about the handwriting. Filled data; not seeded."
+    },
+    {
+      "id": "M35CPC-DUPLICATE-PAGE-LABEL",
+      "equipment": "*",
+      "severity": "info",
+      "text": "The page prints 'Page 59', as does the M35-Aux rendering. Preserved as printed."
+    }
+  ]
+}

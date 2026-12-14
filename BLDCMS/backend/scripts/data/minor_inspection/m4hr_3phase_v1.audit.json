@@ -1,0 +1,3135 @@
+{
+  "source": {
+    "document": "M4 HR Inspection Checksheet in English.pdf",
+    "title_printed": "WAG-9 & WAP-7",
+    "pages": 14,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-19",
+    "technology": "3_PHASE",
+    "schema_version": 2,
+    "standard_column_printed": false,
+    "method": "Visual transcription of the attached 14-page English performa. Printed content only; handwritten loco no., schedule, dates, observations/remarks, names and signatures are excluded. Printed spelling is preserved exactly (e.g. 'buffer lenth', 'Pround Metal', 'BREAK RIGGING', 'HAND BREAK', 'Vulkollon', 'Servo plex'); corrections are recorded in ambiguities[] and never written into the checkpoint text.",
+    "notes": [
+      "The document prints S.No. / Description / Schedule / Remarks and NO Standard column: every checkpoint carries standard null (standard_column_printed=false). No Standard is invented.",
+      "No block letters or codes are printed; every source_code is derived from the printed heading (code_is_printed=false), user-approved 2026-09-19 (D9).",
+      "BOGIE CLEARANCE (page 14) is NOT a separate equipment: its 48 readings are the structured reading group of WHEEL PROFILE MEASUREMENT's printed checkpoint 1.4, whose text is the same sentence (user decision 2026-09-19, D6). Its children inherit 1.4's printed IA/IB/IC.",
+      "DAMPERS AND SPHERI BLOCK (page 1) and DAMPER AND SPHERIBLOCKS (page 8) are two independent equipment slots (user decision 2026-09-19, D5): their row 2 schedules differ (IC vs IA/IB/IC) and page 8 row 3 carries crack limits and an RDSO reference page 1 does not.",
+      "PLATE THICKNESS (page 5) belongs to CBC, not SCREW COUPLING (user decision 2026-09-19, D1): it is printed above the SCREW COUPLING heading, references the G-76 manual for CBC and measures CBC parts. It prints no Schedule, so it is held from runtime.",
+      "APPROVED BUSINESS RULE (user decision 2026-09-19): for this performa a BLANK Schedule cell means the row is required for ALL Minor schedules (IA, IA0, IB, IC, IC0). Such rows keep sch=null - the source printed nothing and is never rewritten - and carry sch_derived + applicability_source='approved_blank_cell_rule' + derived_rule. The database stores source_schedule_label NULL for them, so a derived applicability can never be read back as one the document printed. Rows covered: CBC 2-11, the CBC PLATE THICKNESS table (6 readings) and SCREW COUPLING row 5 (6 readings).",
+      "Held rows are preserved here and in the audit but seed nothing, because the blank-cell rule does NOT override explicit source applicability: the CBC row 12 H-type AAR 'H' block (printed WAP7-only, and Minor applicability has no locomotive-model dimension) and the three AXLE BOX (UST) rows printed 'WAG9 IC / WAP7- 6 Month' ('6 Month' is not a Minor variant and is never approximated by one).",
+      "A reading table is seeded only when the printed document gives it applicability: either its own caption prints the Sch. (buffer length, brake cylinder stroke, gear case oil level) or the numbered row that owns it does (rail guard height row 6, axle box rows 10 and 11, wheel profile 1.2 and 1.4). Every such row records applicability_source so a derived applicability is never read back as one printed on that row itself.",
+      "Printed serial numbers are preserved exactly, including the gaps: SANDER 1, 2, 4, 5; TRACTION BAR 1, 2, 5, 6, 7; WHEEL SET 1.1, 1.2, 1.4; and the unnumbered AXLE BOX grease-metal-content row printed between 4 and 5."
+    ]
+  },
+  "totals": {
+    "equipment": 17,
+    "optional_equipment": 0,
+    "templates": 17,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 238,
+    "template_common": 229,
+    "template_ic_specific": 9,
+    "held_checkpoints": 3,
+    "held_reading_fields": 11,
+    "held_groups": 1,
+    "derived_blank_cell_rows": 24,
+    "ui_select_controls": 0
+  },
+  "equipment": [
+    {
+      "source_code": "HELICAL_SPRING",
+      "code_is_printed": false,
+      "name": "HELICAL SPRING",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "DAMPERS_AND_SPHERI_BLOCK",
+      "code_is_printed": false,
+      "name": "DAMPERS AND SPHERI BLOCK",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 3,
+            "IB": 2,
+            "IC": 3,
+            "IC0": 3
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "TM_BOGIE",
+      "code_is_printed": false,
+      "name": "TM (BOGIE)",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 5,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 5,
+            "IB": 3,
+            "IC": 5,
+            "IC0": 5
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "BUFFERS",
+      "code_is_printed": false,
+      "name": "BUFFERS",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 9,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_caption",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "To measure buffer lenth (IA/IB/IC) (615 to 635mm) (RDSO/TC/0142, Rev. ‘1’ dt.-18.09.23)"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 9,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 9,
+            "IA0": 9,
+            "IB": 9,
+            "IC": 9,
+            "IC0": 9
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED",
+        "M4HR-BUFFER-MPT-PARENS"
+      ]
+    },
+    {
+      "source_code": "BOGIE_FRAME",
+      "code_is_printed": false,
+      "name": "BOGIE FRAME",
+      "display_order": 5,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 7,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 7,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 7,
+            "IA0": 7,
+            "IB": 7,
+            "IC": 7,
+            "IC0": 7
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED",
+        "M4HR-BOGIE-FRAME-REF"
+      ]
+    },
+    {
+      "source_code": "CBC",
+      "code_is_printed": false,
+      "name": "CBC",
+      "display_order": 6,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 17,
+          "held_from_runtime": [
+            {
+              "source_serial_no": "12",
+              "kind": "group",
+              "activity": "For H type CBC Coupler AAR type “H” (WAP7) Maintain CBC as per below schedule: - CBC Schedule",
+              "printed_sch": null,
+              "reading_of_serial": null,
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "1",
+              "kind": "reading",
+              "activity": "Visual inspection of coupler head & knuckle for damage",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "2",
+              "kind": "reading",
+              "activity": "Check coupler operating mechanism for damage, loose bolts etc.",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "3",
+              "kind": "reading",
+              "activity": "Greasing of glide rod of coupler operating mechanism.",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "4",
+              "kind": "reading",
+              "activity": "Checking of tell-tale recess for ensuring proper coupling.",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "5",
+              "kind": "reading",
+              "activity": "Inspection of coupler carrier/ supporting device and its springs for cracks and breakage.",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "6",
+              "kind": "reading",
+              "activity": "Inspection of loose/ broke/ missing nuts and bolts of coupler pin support plate and draft gear support plate.",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "7",
+              "kind": "reading",
+              "activity": "Inspect coupler assembly by Gauges-> I. Checking of knuckle contour by ‘CONTOUR MAINTENANCE GAUGE/ KNUCKLE PROFILE GAUGE’. II. Checking of free slack in the contour or wear of knuckle by ‘CONTOUR CONDEMNING LIMIT GAUGE’. III. Checking of distortion of aligning wing pocket and guard arm by and ‘ALIGNING WING LIMIT GAUGE GUARD ARM DISTORTION GAUGE’. IV. Checking of vertical height of aligning wing pocket ad guard arm by ‘VERTICAL HEIGHT ALIGNING WING POCKET AND GUARD ARM GAUGE (GO)’. V. Wear of aligning wing pocket and guard arm to be checked by ‘VERTICAL HEIGHT CONDEMNING LIMIT ALIGNING WING POCKET AND GUARD ARM GAUGE (NO-GO)’. VI. Checking of knuckle nose wear and stretch limit by ‘KNUCKLE NOSE WEAR AND STRETCH LIMIT GAUGE’.",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "8",
+              "kind": "reading",
+              "activity": "Inspect of anti-creep protection.",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "9",
+              "kind": "reading",
+              "activity": "Checking of proper locking.",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "10",
+              "kind": "reading",
+              "activity": "Clean & Check functional operation of CBC coupler.",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "11",
+              "kind": "reading",
+              "activity": "Checking of operation of coupler operating mechanism.",
+              "printed_sch": null,
+              "reading_of_serial": "12",
+              "page": 4,
+              "reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+            }
+          ],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 11,
+          "held_group_count": 1,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "approved_blank_cell_rule",
+            "printed_on_row"
+          ],
+          "derived_applicability": [
+            {
+              "source_serial_no": "2",
+              "activity": "Check the knuckles, Knuckle pin hole, & clevis pin hole against crack by MPT",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "checkpoint"
+            },
+            {
+              "source_serial_no": "3",
+              "activity": "Check the intactness of the CBC bottom support plate bolts. Ensure yoke pin support for any crack and bolt tightness. (RDSO/2017/EL/TC/0142(Rev. ‘1’) Dt.18.09.23).",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "checkpoint"
+            },
+            {
+              "source_serial_no": "4",
+              "activity": "Check for working of CBC, Lock and unlock it, locking arrangement. Working of CBC locking key to be ensured during every inspection schedule",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "checkpoint"
+            },
+            {
+              "source_serial_no": "5",
+              "activity": "Check gap between striker and coupler horn for Draft gear slackness. It shouldn’t be more than 25mm (G76 Manual). Also Check gap between Draft gear and loco body.",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "checkpoint"
+            },
+            {
+              "source_serial_no": "6",
+              "activity": "Check working of lock lifter not to obstruct locking pin. Check Locking pin diameter and its condition.",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "checkpoint"
+            },
+            {
+              "source_serial_no": "7",
+              "activity": "Provide Locking arrangement on top of Knuckle pin and clevis pin. Check availability of strap lock below knuckle pin. Also provide guide plate in front of lock lifter assembly and weld lock lift plate with hook below. (Local Modification)",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "checkpoint"
+            },
+            {
+              "source_serial_no": "8",
+              "activity": "Check knuckle and guard arm distance by Gauge No. 2 & 1 (130-135 mm, GO- NO GO gauge). And check Knuckle stretch and nose wear by Gauge No. 3 (GO-NO GO Gauge).",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "checkpoint"
+            },
+            {
+              "source_serial_no": "9",
+              "activity": "To test the effectiveness of the anti-creep mechanism, insert a bar between the lock and the knuckle tail, pull the lock leg backward, and simultaneously insert a screwdriver to force the lock lever upward; the coupler should not open.",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "checkpoint"
+            },
+            {
+              "source_serial_no": "10",
+              "activity": "Ensure No grease or oil used in the surface of coupler. Strictly Do not apply grease on parts like lock, lock lift assembly, and knuckle",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "checkpoint"
+            },
+            {
+              "source_serial_no": "11",
+              "activity": "Ensure availability of Knuckle pin bottom safety pin and split pin with washer.",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "checkpoint"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "PLATE THICKNESS (Ref: - As per G-76 manual for CBC)",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "group"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "SHANK WEAR PLATE (New 6mm, Condemn- 1mm) - CAB 1",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "SHANK WEAR PLATE (New 6mm, Condemn- 1mm) - CAB 2",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "STRIKER WEAR PLATE (New 8mm, Condemn- 2mm) - CAB 1",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "STRIKER WEAR PLATE (New 8mm, Condemn- 2mm) - CAB 2",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "LOCKING PIN DIAMETER (New 16mm) - CAB 1",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "LOCKING PIN DIAMETER (New 16mm) - CAB 2",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            }
+          ],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "PLATE THICKNESS (Ref: - As per G-76 manual for CBC)"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 17,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 17,
+            "IA0": 17,
+            "IB": 17,
+            "IC": 17,
+            "IC0": 17
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED",
+        "M4HR-CBC-HTYPE-PAGEBREAK"
+      ]
+    },
+    {
+      "source_code": "SCREW_COUPLING",
+      "code_is_printed": false,
+      "name": "SCREW COUPLING",
+      "display_order": 7,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 10,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "approved_blank_cell_rule",
+            "printed_on_row"
+          ],
+          "derived_applicability": [
+            {
+              "source_serial_no": "5.",
+              "activity": "Measure D Shackle & Note Coupling Number: - (Condemn-39.5)mm",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "group"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-1 - D Shackle",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-1 - Coupling Number",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-2 - D Shackle",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-2 - Coupling Number",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Spare Coupling - D Shackle",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Spare Coupling - Coupling Number",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            }
+          ],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "Measure D Shackle & Note Coupling Number: - (Condemn-39.5)mm"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 10,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 10,
+            "IA0": 10,
+            "IB": 10,
+            "IC": 10,
+            "IC0": 10
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5.",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED",
+        "M4HR-SCREW-CONDEMN"
+      ]
+    },
+    {
+      "source_code": "DRAFT_GEAR",
+      "code_is_printed": false,
+      "name": "DRAFT GEAR",
+      "display_order": 8,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 3,
+            "IB": 3,
+            "IC": 3,
+            "IC0": 3
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "RAIL_GUARD_AND_CATTLE_GUARD",
+      "code_is_printed": false,
+      "name": "RAIL GUARD AND CATTLE GUARD",
+      "display_order": 9,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 9,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": null,
+              "activity": "CAB-1 - LP Side",
+              "reading_of_serial": "6",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-1 - ALP Side",
+              "reading_of_serial": "6",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-2 - LP Side",
+              "reading_of_serial": "6",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-2 - ALP Side",
+              "reading_of_serial": "6",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "Check, measure & adjust, the Rail Guard height, if necessary. (102- 119 mm) (RDSO EL/3.1.35/2 Dt. 25.02.2005) for WAG9 & WAP7"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 9,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 9,
+            "IA0": 9,
+            "IB": 9,
+            "IC": 9,
+            "IC0": 9
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "BREAK_RIGGING",
+      "code_is_printed": false,
+      "name": "BREAK RIGGING",
+      "display_order": 10,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 16,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_caption",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "Maintain Brake Cylinder Piston stroke (107 -117 mm): IA/IB/IC"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 16,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 16,
+            "IA0": 16,
+            "IB": 16,
+            "IC": 16,
+            "IC0": 16
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "HAND_BREAK",
+      "code_is_printed": false,
+      "name": "HAND BREAK",
+      "display_order": 11,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 3,
+            "IB": 3,
+            "IC": 3,
+            "IC0": 3
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "DAMPER_AND_SPHERIBLOCKS",
+      "code_is_printed": false,
+      "name": "DAMPER AND SPHERIBLOCKS",
+      "display_order": 12,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 3,
+            "IB": 3,
+            "IC": 3,
+            "IC0": 3
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "SANDER",
+      "code_is_printed": false,
+      "name": "SANDER",
+      "display_order": 13,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 4,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 4,
+            "IA0": 4,
+            "IB": 4,
+            "IC": 4,
+            "IC0": 4
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "4",
+            "5"
+          ],
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "TRACTION_BAR",
+      "code_is_printed": false,
+      "name": "TRACTION BAR",
+      "display_order": 14,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 5,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 5,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 5,
+            "IA0": 5,
+            "IB": 5,
+            "IC": 5,
+            "IC0": 5
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "5",
+            "6",
+            "7"
+          ],
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "GEAR_CASE_OILING",
+      "code_is_printed": false,
+      "name": "GEAR CASE (OILING)",
+      "display_order": 15,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 17,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_caption",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "Check the oil level in the gauge glass and top up if required. Each TM gear case required to maintain with 6 LTR OIL level. (IA/IB/IC)"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 17,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 17,
+            "IA0": 17,
+            "IB": 17,
+            "IC": 17,
+            "IC0": 17
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED"
+      ]
+    },
+    {
+      "source_code": "AXLE_BOX_UST",
+      "code_is_printed": false,
+      "name": "AXLE BOX (UST)",
+      "display_order": 16,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 17,
+          "held_from_runtime": [
+            {
+              "source_serial_no": null,
+              "kind": "checkpoint",
+              "activity": "Checking of grease metal content during schedules whenever grease available",
+              "printed_sch": "WAG9 IC / WAP7- 6 Month",
+              "reading_of_serial": null,
+              "page": 12,
+              "reason": "Printed applicability is model- and frequency-specific (WAG9 IC / WAP7 6 Month). '6 Month' is not a Minor schedule variant and must not be approximated by IC or any other variant. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "5",
+              "kind": "checkpoint",
+              "activity": "Check the axle for any cracks with the help of an ultrasonic flaw detector (UST). At the same time visual inspection should be done. (For Coaching loco WAP7 ensure UST after every 6 Month Ref.:- ELRS/TC/0047(2000) Rev-02) Dt.19.10.2015).",
+              "printed_sch": "WAG9 IC / WAP7- 6 Month",
+              "reading_of_serial": null,
+              "page": 12,
+              "reason": "Printed applicability is model- and frequency-specific (WAG9 IC / WAP7 6 Month). '6 Month' is not a Minor schedule variant and must not be approximated by IC or any other variant. User decision 2026-09-19."
+            },
+            {
+              "source_serial_no": "6",
+              "kind": "checkpoint",
+              "activity": "Axle box greasing to be done, Grease quantity-> 80-100 gm. (In IC/ 150000 KMs whichever earlier. As per SMI 246 / TC 129) During UST.",
+              "printed_sch": "WAG9 IC / WAP7- 6 Month",
+              "reading_of_serial": null,
+              "page": 12,
+              "reason": "Printed applicability is model- and frequency-specific (WAG9 IC / WAP7 6 Month). '6 Month' is not a Minor schedule variant and must not be approximated by IC or any other variant. User decision 2026-09-19."
+            }
+          ],
+          "held_checkpoint_count": 3,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": null,
+              "activity": "Axle Box No. 1",
+              "reading_of_serial": "10",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Axle Box No. 6",
+              "reading_of_serial": "10",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Axle Box No. 7",
+              "reading_of_serial": "10",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Axle Box No. 12",
+              "reading_of_serial": "10",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Axle Box No. 2",
+              "reading_of_serial": "11",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Axle Box No. 4",
+              "reading_of_serial": "11",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Axle Box No. 5",
+              "reading_of_serial": "11",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Axle Box No. 8",
+              "reading_of_serial": "11",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Axle Box No. 9",
+              "reading_of_serial": "11",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Axle Box No. 11",
+              "reading_of_serial": "11",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "Ensure the availability of earth return shunt on axle box to body. Check the earthing connection tightening torque 70Nm. (As per RDSO/2007/EL/SMI/248 Rev.’0’ dtd. 22.11.2007)",
+            "Ensure the availability of earth shunt on axle box to bogie."
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 11,
+          "ic_specific": 6,
+          "resolved_checkpoints_by_variant": {
+            "IA": 11,
+            "IA0": 17,
+            "IB": 11,
+            "IC": 17,
+            "IC0": 17
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "7",
+            "8",
+            "9",
+            "10",
+            null,
+            null,
+            null,
+            null,
+            "11",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED",
+        "M4HR-AXLEBOX-PLACEHOLDERS",
+        "M4HR-AXLEBOX-ROW-ORDER"
+      ]
+    },
+    {
+      "source_code": "WHEEL_PROFILE_MEASUREMENT",
+      "code_is_printed": false,
+      "name": "WHEEL PROFILE MEASUREMENT",
+      "display_order": 17,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 109,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 1 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 1 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 1 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 1 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 1 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 2 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 2 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 2 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 2 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 2 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 3 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 3 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 3 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 3 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 3 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 4 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 4 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 4 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 4 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 4 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 5 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 5 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 5 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 5 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 5 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 6 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 6 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 6 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 6 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 6 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 7 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 7 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 7 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 7 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 7 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 8 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 8 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 8 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 8 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 8 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 9 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 9 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 9 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 9 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 9 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 10 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 10 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 10 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 10 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 10 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 11 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 11 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 11 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 11 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 11 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 12 - Root wear (Max. 6 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 12 - Flange Wear (Max. 3 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 12 - Tread (Max. 6.5 mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 12 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 12 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+              "reading_of_serial": "1.2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 1 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 1 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 1 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 1 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 2 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 2 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 2 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 2 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 3 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 3 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 3 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 3 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 4 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 4 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 4 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 4 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 5 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 5 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 5 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 5 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 6 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 6 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 6 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-1 - Wheel No. 6 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 7 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 7 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 7 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 7 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 8 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 8 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 8 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 8 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 9 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 9 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 9 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 9 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 10 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 10 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 10 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 10 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 11 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 11 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 11 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 11 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 12 - Primary Clearance Vertical (27 to 45)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 12 - Primary Clearance Lateral (15 to 22)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 12 - Secondary Clearance Vertical (32 to 60)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Bogie-2 - Wheel No. 12 - Secondary Clearance Lateral (45 to 55)",
+              "reading_of_serial": "1.4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "Measure and record the wheel diameters and tread profile. Take any corrective action if required. (Wheel Dia- MP.IB.BD.02.16.01 (Rev.01) Dt. 31.12.2009). Ref.: WAG9-> RDSO’s Tech. Circular no. ELRS/TC/0083 (Rev.”0”). WAP7-> RDSO Lt. No. SV.WAP7 Dt. 05.01.2012.",
+            "Maintaining the vertical & Lateral clearances (Primary & Secondary). As per RDSO/TC/0082 Rev-1 dt. 17.09.15. [Printed on page 14 under the heading BOGIE CLEARANCE - PRIMARY & SECONDARY SUSPENSION LATERAL & VERTICAL CLEARANCE]"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 109,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 109,
+            "IA0": 109,
+            "IB": 109,
+            "IC": 109,
+            "IC0": 109
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1.1",
+            "1.2",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "1.4",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            13,
+            14
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HR-SPELLING-PRESERVED",
+        "M4HR-WHEEL-DIA-HEADER",
+        "M4HR-WHEEL-DIST-REF",
+        "M4HR-WHEEL-SET-SUBHEADING"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M4HR-SPELLING-PRESERVED",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Printed spellings kept verbatim: 'To measure buffer lenth' (p2, length), 'VI. Pround Metal' (p13, Proud), headings 'BREAK RIGGING' and 'HAND BREAK' (brake), 'Vulkollon' (p10, Vulkollan), 'Servo plex SHC-120' (p1, Servoplex), 'Spheriblock' (p1) vs 'Spheri-block' (p8)."
+    },
+    {
+      "id": "M4HR-BUFFER-MPT-PARENS",
+      "equipment": "BUFFERS",
+      "severity": "info",
+      "text": "Row 4 prints unbalanced parentheses: '(MP.IB.LD.01.01.23 Rev.-01) Dt. 25.06.26)'. Kept as printed."
+    },
+    {
+      "id": "M4HR-BOGIE-FRAME-REF",
+      "equipment": "BOGIE_FRAME",
+      "severity": "info",
+      "text": "Row 7 prints 'RDSO/2009/EL/M S/0381' with an internal space, and a trailing asterisk on 'dated 20-10-11*' with no footnote printed anywhere on the page. Kept as printed."
+    },
+    {
+      "id": "M4HR-WHEEL-DIA-HEADER",
+      "equipment": "WHEEL_PROFILE_MEASUREMENT",
+      "severity": "info",
+      "text": "The wheel table header prints '(New-1092 +5/-0mm) (Serv. Limit1016mm' - no space before 1016mm and no closing parenthesis. Reading-field labels use 'Serv. Limit 1016mm)'; the exact printed header is recorded here."
+    },
+    {
+      "id": "M4HR-WHEEL-DIST-REF",
+      "equipment": "WHEEL_PROFILE_MEASUREMENT",
+      "severity": "info",
+      "text": "The same drawing is printed two ways in one document: 'MP.IB.BD.02.16.01 (Rev.01) Dt. 31.12.2009' in checkpoint 1.2 and 'MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09' in the Wheel Dist column header (IB vs MI). Both are kept where printed; neither is normalised."
+    },
+    {
+      "id": "M4HR-WHEEL-SET-SUBHEADING",
+      "equipment": "WHEEL_PROFILE_MEASUREMENT",
+      "severity": "info",
+      "text": "Page 13 prints the sub-heading 'D. WHEEL SET' above 1.1/1.2/1.4. The bare letter 'D' is not a source code and is not seeded as one; the equipment keeps the printed block heading 'WHEEL PROFILE MEASUREMENT'."
+    },
+    {
+      "id": "M4HR-AXLEBOX-PLACEHOLDERS",
+      "equipment": "AXLE_BOX_UST",
+      "severity": "info",
+      "text": "Rows 10/11 print the axle box positions with trailing hyphens ('Axle Box No. 2-') as value placeholders; the hyphens are layout, not part of the label."
+    },
+    {
+      "id": "M4HR-AXLEBOX-ROW-ORDER",
+      "equipment": "AXLE_BOX_UST",
+      "severity": "info",
+      "text": "The page 12 PDF text layer emits rows 10 and 11 before rows 1-9; the page image shows rows 1-9 in the main table and 10-11 in a second table beneath it. The image order is used."
+    },
+    {
+      "id": "M4HR-SCREW-CONDEMN",
+      "equipment": "SCREW_COUPLING",
+      "severity": "info",
+      "text": "Row 5 reads '(Condemn-39.5)mm' on the page image; the PDF text layer renders it '(Condemn39.5)mm' without the hyphen. The image reading is used."
+    },
+    {
+      "id": "M4HR-CBC-HTYPE-PAGEBREAK",
+      "equipment": "CBC",
+      "severity": "info",
+      "text": "The row 12 H-type sub-list runs across the page break: printed items 1-7 (with 7's gauge list starting) on page 4, the gauge items I-VI and items 8-11 on page 5."
+    }
+  ]
+}

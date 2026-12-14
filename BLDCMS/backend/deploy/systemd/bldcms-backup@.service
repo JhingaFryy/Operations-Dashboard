@@ -1,0 +1,22 @@
+# BL-DCMS scheduled backup, one instance per schedule: bldcms-backup@daily / @weekly / @monthly.
+# Replaces the elsbl crontab entries, which had NO DATABASE_URL in their environment and silently
+# relied on a hardcoded (and stale) fallback in app/database/database.py - every scheduled database
+# backup after 2026-09-12 failed authentication. systemd injects the same root-only EnvironmentFile
+# the service uses, so the backup always authenticates exactly as the running application does.
+[Unit]
+Description=BL-DCMS %i backup
+After=postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=oneshot
+User=elsbl
+Group=elsbl
+WorkingDirectory=/home/elsbl/Checksheet/backend
+EnvironmentFile=/etc/bldcms/bldcms-backend.env
+Environment="BLDCMS_BACKUP_ROOT=/mnt/storage/BL-DCMS"
+ExecStart=/home/elsbl/Checksheet/backend/venv/bin/python -m app.backup_system.run %i
+StandardOutput=append:/home/elsbl/Checksheet/backend/logs/backup_cron.log
+StandardError=append:/home/elsbl/Checksheet/backend/logs/backup_cron.log
+NoNewPrivileges=true
+PrivateTmp=true

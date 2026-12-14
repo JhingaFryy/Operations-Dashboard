@@ -1,0 +1,2463 @@
+{
+  "source": {
+    "document": "WAP-4 Checksheet M4 HR.pdf",
+    "title_printed": "INSPECTION CHECKSHEET WAP-4",
+    "pages": 9,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-21",
+    "technology": "CONVENTIONAL",
+    "schema_version": 2,
+    "standard_column_printed": false,
+    "applicability_mode": "variant_aware",
+    "method": "Visual transcription of the attached 9-page WAP-4 performa, checked against the PDF text layer. Printed content only; nothing handwritten or filled is seeded. Printed spelling is preserved exactly ('HAND BREAK', 'BC = Break Cylinder', 'buffer lenth', 'Happy pad'); corrections are recorded in ambiguities[] and never written into the checkpoint text.",
+    "reference_text": [
+      {
+        "equipment": "WHEEL_PROFILE_MEASUREMENT",
+        "page": 9,
+        "text": "WAP-4 (Ref.: - MP.IB.BD.02.16.01, Rev.-01 dt. 31.12.2009)"
+      },
+      {
+        "equipment": "WHEEL_PROFILE_MEASUREMENT",
+        "page": 9,
+        "text": "Longitudinal clearance – All Axle Box – 4.0 mm"
+      },
+      {
+        "equipment": "WHEEL_PROFILE_MEASUREMENT",
+        "page": 9,
+        "text": "Lateral clearance – Middle Axle Box –12.0 mm, End Axle Box – 24.0 mm"
+      }
+    ],
+    "notes": [
+      "The document prints S.No. / Description / Schedule / Remarks and NO Standard column: every row carries standard null (standard_column_printed=false). No Standard is invented.",
+      "No block codes are printed. Every source_code is derived from the printed heading (code_is_printed=false, D1); name and printed_title keep the exact printed heading, including 'HAND BREAK', 'GEAR CASE - (CCF)' and 'Wheel Profile Measurement'.",
+      "APPROVED RULE 'approved_no_schedule_printed_rule' (D2): three standalone reading tables print no schedule anywhere - Brake Rigging '1.17' (BC-1..BC-12), CBC PLATE THICKNESS (6 readings) and the Screw Coupling D Shackle table (3 readings). They keep sch=null (printed_schedule null) with sch_derived 'IA/IB/IC' and apply to all five Minor variants. This is an approved rule for tables with no printed schedule; it is NOT schedule inheritance from the surrounding block.",
+      "Reading tables attached to a printed row (D3): the row becomes a non-editable heading with its full printed text and its readings inherit the row's printed schedule - TM (BOGIE) row 4 (6 Gap readings), RAIL GUARD row 6 (4 height readings), GEAR CASE row 3 (12 CCF readings) and Wheel Profile rows 2 (36 wear readings) and 4 (6 Lateral + 12 Longitudinal readings). The buffer length table prints its own schedule on its caption.",
+      "SCREW COUPLING (D4): the D Shackle table is exactly 3 text readings - CAB-1, CAB-2, Spare Coupling - under the full printed caption. It is not split into D Shackle / Coupling Number fields.",
+      "WHEEL DISTANCE CONFLICT (D5): Wheel Profile row 3 prints IA/IB/IC, but the only column it fills prints 'Wheel Distance (IC)'. The 6 readings are IC-only (IA0/IC/IC0, provenance printed_on_column_heading). The row-3 heading keeps its printed IA/IB/IC as source_schedule_label and renders only where its readings do (runtime_variants_from_readings), so no empty heading appears on IA or IB.",
+      "Wheel Profile row 2 (D6): the 36 Root/Flange/Tread readings inherit row 2's IA/IB/IC. The printed limits are kept in the reading labels as reference text; no numeric validation is applied.",
+      "Merged cells (D7): Wheel Distance and Lateral Clearance are each one merged cell per wheel pair (1-2 ... 11-12) = 6 readings each; Longitudinal clearance is one cell per wheel = 12 readings. No middle / end axle mapping is inferred. The page-9 footer lines are kept in reference_text only and seed nothing.",
+      "BUFFERS (D8): the two unlabelled columns printed beside rows 1-5 are ignored.",
+      "Apparent duplicates are kept as printed (D9): CBC row 5 vs DRAFT GEAR AND YOKE row 5, and the unnumbered AXLE BOX (UST) row 'Grease the PE & CE sides of the MSU.' (IC) vs MSU row 2 (IC).",
+      "Every editable result is free text (D10): no numeric fields and no dropdowns.",
+      "Printed numbering is preserved exactly (D11): Brake table '1.17'; TM (BOGIE) 1, 2, 4; AXLE BOX (UST) 1, 3, the unnumbered row (no serial invented), 4, 5; SANDER 1, 2, 4, 5."
+    ]
+  },
+  "totals": {
+    "equipment": 16,
+    "optional_equipment": 0,
+    "templates": 16,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 171,
+    "template_common": 140,
+    "template_ic_specific": 31,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 24,
+    "ui_select_controls": 0
+  },
+  "equipment": [
+    {
+      "source_code": "BOGIE_FRAME",
+      "code_is_printed": false,
+      "name": "BOGIE FRAME",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 4,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 4,
+            "IA0": 4,
+            "IB": 4,
+            "IC": 4,
+            "IC0": 4
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "BRAKE_RIGGING",
+      "code_is_printed": false,
+      "name": "BRAKE RIGGING",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 19,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "approved_no_schedule_printed_rule",
+            "printed_on_row"
+          ],
+          "derived_applicability": [
+            {
+              "source_serial_no": "1.17",
+              "activity": "Adjust the brake rigging or Piston stroke (68 - 78 mm), BC = Break Cylinder",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "group"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-1",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-2",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-3",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-4",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-5",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-6",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-7",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-8",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-9",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-10",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-11",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BC-12",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            }
+          ],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "Adjust the brake rigging or Piston stroke (68 - 78 mm), BC = Break Cylinder"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 19,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 19,
+            "IA0": 19,
+            "IB": 19,
+            "IC": 19,
+            "IC0": 19
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "1.17",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-BRAKE-TABLE-SERIAL",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "TM_BOGIE",
+      "code_is_printed": false,
+      "name": "TM (BOGIE)",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 8,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": null,
+              "activity": "TM 1 - Gap",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 2 - Gap",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 3 - Gap",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 4 - Gap",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 5 - Gap",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 6 - Gap",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "Nose pad gap at top and bottom side to be checked by filler gauge (GO- 4mm, NO-GO- 6mm) gauge."
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 8,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 8,
+            "IA0": 8,
+            "IB": 8,
+            "IC": 8,
+            "IC0": 8
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "4",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "HORN_STAY",
+      "code_is_printed": false,
+      "name": "HORN STAY",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2"
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "HELICAL_SPRING",
+      "code_is_printed": false,
+      "name": "HELICAL SPRING",
+      "display_order": 5,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "BUFFERS",
+      "code_is_printed": false,
+      "name": "BUFFERS",
+      "display_order": 6,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 9,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_caption",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "To measure buffer lenth (IA/IB/IC) (615 to 635mm) (RDSO/TC/0142, Rev. ‘1’ dt.-18.09.23)"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 9,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 9,
+            "IA0": 9,
+            "IB": 9,
+            "IC": 9,
+            "IC0": 9
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-BUFFER-MPT-PARENS",
+        "M4HRC-BUFFER-UNLABELLED-COLUMNS",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "RAIL_GUARD_AND_CATTLE_GUARD",
+      "code_is_printed": false,
+      "name": "RAIL GUARD AND CATTLE GUARD",
+      "display_order": 7,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 9,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": null,
+              "activity": "CAB-1 - LP Side",
+              "reading_of_serial": "6",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-1 - ALP Side",
+              "reading_of_serial": "6",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-2 - LP Side",
+              "reading_of_serial": "6",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-2 - ALP Side",
+              "reading_of_serial": "6",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "Check, measure & adjust, the Rail Guard height, if necessary. (115-118 mm) (RDSO EL/TRO/TRS -59/2009 (Rev.01) Dt.30.03.2009"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 9,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 9,
+            "IA0": 9,
+            "IB": 9,
+            "IC": 9,
+            "IC0": 9
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-RAIL-GUARD-REF-PARENS",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "HAND_BREAK",
+      "code_is_printed": false,
+      "name": "HAND BREAK",
+      "display_order": 8,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 3,
+            "IB": 3,
+            "IC": 3,
+            "IC0": 3
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "CBC",
+      "code_is_printed": false,
+      "name": "CBC",
+      "display_order": 9,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 17,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "approved_no_schedule_printed_rule",
+            "printed_on_row"
+          ],
+          "derived_applicability": [
+            {
+              "source_serial_no": null,
+              "activity": "PLATE THICKNESS (Ref: - As per G-76 manual for CBC)",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "group"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "SHANK WEAR PLATE (New 6mm, Condemn- 1mm) - CAB 1",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "SHANK WEAR PLATE (New 6mm, Condemn- 1mm) - CAB 2",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "STRIKER WEAR PLATE (New 8mm, Condemn- 2mm) - CAB 1",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "STRIKER WEAR PLATE (New 8mm, Condemn- 2mm) - CAB 2",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "LOCKING PIN DIAMETER (New 16mm) - CAB 1",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "LOCKING PIN DIAMETER (New 16mm) - CAB 2",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            }
+          ],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "PLATE THICKNESS (Ref: - As per G-76 manual for CBC)"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 17,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 17,
+            "IA0": 17,
+            "IB": 17,
+            "IC": 17,
+            "IC0": 17
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "SCREW_COUPLING",
+      "code_is_printed": false,
+      "name": "SCREW COUPLING",
+      "display_order": 10,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 8,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "approved_no_schedule_printed_rule",
+            "printed_on_row"
+          ],
+          "derived_applicability": [
+            {
+              "source_serial_no": null,
+              "activity": "Measure D Shackle & Note Coupling Number: - (Condemn- 39.5)mm",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "group"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-1",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "CAB-2",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Spare Coupling",
+              "printed_sch": null,
+              "derived_sch": "IA/IB/IC",
+              "rule": "M4-HR CONVENTIONAL (user decision D2, 2026-09-21): this standalone reading table prints no schedule anywhere - not on its caption, not on a row of its own. By the approved rule a table with no printed schedule applies to all five Minor variants. The paper does NOT print IA/IB/IC here, and the variants are NOT inherited from the surrounding block.",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ],
+              "kind": "reading"
+            }
+          ],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "Measure D Shackle & Note Coupling Number: - (Condemn- 39.5)mm"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 7,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 7,
+            "IA0": 8,
+            "IB": 7,
+            "IC": 8,
+            "IC0": 8
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT",
+        "M4HRC-SCREW-COUPLING-TABLE"
+      ]
+    },
+    {
+      "source_code": "DRAFT_GEAR_AND_YOKE",
+      "code_is_printed": false,
+      "name": "DRAFT GEAR AND YOKE",
+      "display_order": 11,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 5,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 5,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 5,
+            "IA0": 5,
+            "IB": 5,
+            "IC": 5,
+            "IC0": 5
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "AXLE_BOX_UST",
+      "code_is_printed": false,
+      "name": "AXLE BOX (UST)",
+      "display_order": 12,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 5,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 5,
+          "resolved_checkpoints_by_variant": {
+            "IA": 0,
+            "IA0": 5,
+            "IB": 0,
+            "IC": 5,
+            "IC0": 5
+          },
+          "applicable_variants": [
+            "IA0",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "3",
+            null,
+            "4",
+            "5"
+          ],
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-AXLEBOX-REF-PARENS",
+        "M4HRC-AXLEBOX-UNNUMBERED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "MSU",
+      "code_is_printed": false,
+      "name": "MSU",
+      "display_order": 13,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 2,
+            "IB": 1,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2"
+          ],
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "SANDER",
+      "code_is_printed": false,
+      "name": "SANDER",
+      "display_order": 14,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 4,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 4,
+            "IA0": 4,
+            "IB": 4,
+            "IC": 4,
+            "IC0": 4
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "4",
+            "5"
+          ],
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "GEAR_CASE_CCF",
+      "code_is_printed": false,
+      "name": "GEAR CASE - (CCF)",
+      "display_order": 15,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 14,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": null,
+              "activity": "TM 1 - CCF FOUND",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 1 - CCF TOP UP",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 2 - CCF FOUND",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 2 - CCF TOP UP",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 3 - CCF FOUND",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 3 - CCF TOP UP",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 4 - CCF FOUND",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 4 - CCF TOP UP",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 5 - CCF FOUND",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 5 - CCF TOP UP",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 6 - CCF FOUND",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "TM 6 - CCF TOP UP",
+              "reading_of_serial": "3",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "Check the CCF level and top up if required. Ensure proper tightness of cover After fill up. (8 KG)."
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 14,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 14,
+            "IA0": 14,
+            "IB": 14,
+            "IC": 14,
+            "IC0": 14
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-DUPLICATES-KEPT"
+      ]
+    },
+    {
+      "source_code": "WHEEL_PROFILE_MEASUREMENT",
+      "code_is_printed": false,
+      "name": "Wheel Profile Measurement",
+      "display_order": 16,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 61,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_column_heading",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 1 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 1 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 1 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 2 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 2 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 2 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 3 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 3 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 3 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 4 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 4 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 4 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 5 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 5 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 5 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 6 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 6 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 6 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 7 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 7 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 7 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 8 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 8 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 8 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 9 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 9 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 9 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 10 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 10 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 10 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 11 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 11 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 11 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 12 - Root Wear (6mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 12 - Flange wear (3mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 12 - Tread Wear (6.5mm) Max.",
+              "reading_of_serial": "2",
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 1-2 - Lateral Clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 1 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 2 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 3-4 - Lateral Clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 3 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 4 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 5-6 - Lateral Clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 5 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 6 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 7-8 - Lateral Clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 7 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 8 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 9-10 - Lateral Clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 9 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 10 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 11-12 - Lateral Clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 11 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Wheel No. 12 - Longitudinal clearance (IC)",
+              "reading_of_serial": "4",
+              "variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "Measure and record flange wear, root wear, tread wear. Re-profile, if necessary",
+            "Measure and record the wheel distance.",
+            "Measure and record Lateral and Longitudinal Clearance"
+          ],
+          "headings_rendered_from_readings": [
+            {
+              "source_serial_no": "3",
+              "printed_sch": "IA/IB/IC",
+              "runtime_variants": [
+                "IA0",
+                "IC",
+                "IC0"
+              ],
+              "activity": "Measure and record the wheel distance."
+            }
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 37,
+          "ic_specific": 24,
+          "resolved_checkpoints_by_variant": {
+            "IA": 37,
+            "IA0": 61,
+            "IB": 37,
+            "IC": 61,
+            "IC0": 61
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "3",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "4",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M4HRC-SPELLING-PRESERVED",
+        "M4HRC-WHEEL-DIST-SCHEDULE-CONFLICT",
+        "M4HRC-DUPLICATES-KEPT",
+        "M4HRC-WHEEL-MERGED-CELLS"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M4HRC-SPELLING-PRESERVED",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Printed spellings kept verbatim: heading 'HAND BREAK' (brake), 'BC = Break Cylinder' (Brake), 'To measure buffer lenth' (length), 'Happy pad' (HELICAL SPRING row 1)."
+    },
+    {
+      "id": "M4HRC-WHEEL-DIST-SCHEDULE-CONFLICT",
+      "equipment": "WHEEL_PROFILE_MEASUREMENT",
+      "severity": "warning",
+      "text": "Row 3 'Measure and record the wheel distance.' prints IA/IB/IC, while its reading column prints 'Wheel Distance (IC)'. Resolved by D5: the 6 readings are IC-only; the heading keeps the printed IA/IB/IC as provenance and renders only on IA0/IC/IC0."
+    },
+    {
+      "id": "M4HRC-BRAKE-TABLE-SERIAL",
+      "equipment": "BRAKE_RIGGING",
+      "severity": "info",
+      "text": "The brake stroke table prints serial '1.17' after rows 1-7 and no schedule. The serial is kept exactly; the table uses approved_no_schedule_printed_rule (D2)."
+    },
+    {
+      "id": "M4HRC-BUFFER-MPT-PARENS",
+      "equipment": "BUFFERS",
+      "severity": "info",
+      "text": "Row 4 prints unbalanced parentheses: '(MP.IB.LD.01.01.23 Rev.-01) Dt. 25.06.26)'. Kept as printed."
+    },
+    {
+      "id": "M4HRC-BUFFER-UNLABELLED-COLUMNS",
+      "equipment": "BUFFERS",
+      "severity": "info",
+      "text": "Two unlabelled columns are printed beside rows 1-5; they are ignored (D8)."
+    },
+    {
+      "id": "M4HRC-RAIL-GUARD-REF-PARENS",
+      "equipment": "RAIL_GUARD_AND_CATTLE_GUARD",
+      "severity": "info",
+      "text": "Row 6 prints '(RDSO EL/TRO/TRS -59/2009 (Rev.01) Dt.30.03.2009' with no closing parenthesis. Kept as printed."
+    },
+    {
+      "id": "M4HRC-AXLEBOX-REF-PARENS",
+      "equipment": "AXLE_BOX_UST",
+      "severity": "info",
+      "text": "Row 4 prints 'Ref .:- ELRS/TC/0047(2000) Rev.-02 dt.-19.10.15)' with an unmatched ')'. Kept as printed."
+    },
+    {
+      "id": "M4HRC-AXLEBOX-UNNUMBERED",
+      "equipment": "AXLE_BOX_UST",
+      "severity": "info",
+      "text": "An unnumbered row 'Grease the PE & CE sides of the MSU.' is printed between rows 3 and 4; row 2 is not printed. No serial is invented (D11)."
+    },
+    {
+      "id": "M4HRC-DUPLICATES-KEPT",
+      "equipment": "*",
+      "severity": "info",
+      "text": "CBC row 5 and DRAFT GEAR AND YOKE row 5 describe the same striker / coupler horn gap check; the AXLE BOX unnumbered MSU-greasing row overlaps MSU row 2. Both pairs are kept as printed (D9)."
+    },
+    {
+      "id": "M4HRC-SCREW-COUPLING-TABLE",
+      "equipment": "SCREW_COUPLING",
+      "severity": "info",
+      "text": "The D Shackle caption 'Measure D Shackle & Note Coupling Number: - (Condemn- 39.5)mm' is printed without a serial number or schedule; its 3 cells CAB-1 / CAB-2 / Spare Coupling are 3 text readings (D4)."
+    },
+    {
+      "id": "M4HRC-WHEEL-MERGED-CELLS",
+      "equipment": "WHEEL_PROFILE_MEASUREMENT",
+      "severity": "info",
+      "text": "Wheel Distance and Lateral Clearance cells are merged across wheel pairs (1-2 ... 11-12); Longitudinal clearance is per wheel. The footer's middle / end axle box lateral limits are not mapped onto wheel pairs (D7)."
+    }
+  ]
+}

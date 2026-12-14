@@ -1,0 +1,1132 @@
+{
+  "source": {
+    "document": "M9-HRMinor Checksheet.pdf",
+    "pages_used": "1-7",
+    "title_printed": "3-PHASE LOCO (WAP-5 & WAP-7) INSPECTION CHECKSHET-TRS/M9HR/BL (pages 1-4); 3-PHASE LOCO (WAG-9) INSPECTION CHECKSHET-TRS/M9HR/BL (pages 5-7)",
+    "document_number_printed": "M9HR/CS/01-A",
+    "effective_date_printed": "15/07/2026",
+    "pages": 7,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-22",
+    "technology": "3_PHASE",
+    "schema_version": 2,
+    "standard_column_printed": true,
+    "applicability_mode": "variant_aware",
+    "source_nature": "blank_printed_form",
+    "operational_language": "en",
+    "printed_second_language": "hi",
+    "model_scope": {
+      "printed_scope_passenger": "WAP-5 & WAP-7",
+      "printed_scope_goods": "WAG-9",
+      "approved_runtime_scope": {
+        "shared_core": "every 3_PHASE model (loco_models NULL)",
+        "HOTEL_LOAD_CONVERTER": [
+          "WAP7"
+        ]
+      },
+      "WAP5": "held/unassigned pending explicit business confirmation: WAP-5 does NOT receive the WAP-7-only HLC (fail closed). It is 3_PHASE, so it resolves the shared core like every 3_PHASE model.",
+      "decision": "user decisions 2, 16 (2026-09-22): HLC WAP-7 only; WAP-5 not silently included"
+    },
+    "method": "The WAP-5 & WAP-7 copy (pages 1-4) and the WAG-9 copy (pages 5-7) were compared row by row at full resolution: blocks 01-11 are identical in English text, Hindi text, order, schedules and Standards (line wrapping aside) - one shared transcription. Block 12 Hotel Load Converter exists only on the passenger copy. English is the operational text; the printed Hindi is kept in activity_hi.",
+    "notes": [
+      "Traction Converter: the WAP-7 copy's 'Only IC' is a handwritten annotation striking the printed IA/IB/IC; the printed IA/IB/IC is used (decision 4). The WAG-9 copy prints IA/IB/IC unannotated.",
+      "Harmonic Filter Capacitor: the activity prints 380 µF to 420 µf and the Standard prints 'Standard 399 µF (±5%)' - both kept as printed, not reconciled; no numeric validation (decision 15).",
+      "No filled data: the form is blank apart from a sticky note, the struck-through Traction Converter schedule with 'Only IC', and a hand-circled 'IC' on Harmonic Filter Capacitor (printed IC underneath)."
+    ]
+  },
+  "totals": {
+    "equipment": 12,
+    "optional_equipment": 0,
+    "templates": 12,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 49,
+    "template_common": 42,
+    "template_ic_specific": 7,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 0
+  },
+  "equipment": [
+    {
+      "source_code": "VACUUM_CIRCUIT_BREAKER",
+      "code_is_printed": false,
+      "name": "Vacuum Circuit Breaker",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 7,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 5,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 5,
+            "IA0": 7,
+            "IB": 5,
+            "IC": 7,
+            "IC0": 7
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "AS per SMI 137",
+            "Ensured",
+            "Normal",
+            "Same"
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "01",
+      "ambiguity_flags": [
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    },
+    {
+      "source_code": "TRACTION_CONVERTER",
+      "code_is_printed": false,
+      "name": "Traction Converter",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Cleaned",
+            "Cleaned & Lubricated"
+          ],
+          "source_serial_numbers": [
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "02",
+      "ambiguity_flags": [
+        "M9HR3-TEXT-AS-PRINTED",
+        "M9HR3-TC-ANNOTATION"
+      ]
+    },
+    {
+      "source_code": "HB_CUBICLE",
+      "code_is_printed": false,
+      "name": "HB Cubicle",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Normal"
+          ],
+          "source_serial_numbers": [
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "03",
+      "ambiguity_flags": [
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    },
+    {
+      "source_code": "SURGE_ARRESTOR",
+      "code_is_printed": false,
+      "name": "Surge Arrestor",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Shouldn't be less than 01 GΩ"
+          ],
+          "source_serial_numbers": [
+            null,
+            null
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "printed_block_number": "04",
+      "ambiguity_flags": [
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    },
+    {
+      "source_code": "KEY_INTER_LOCKING",
+      "code_is_printed": false,
+      "name": "Key Inter locking",
+      "display_order": 5,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Ensured"
+          ],
+          "source_serial_numbers": [
+            null
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "printed_block_number": "05",
+      "ambiguity_flags": [
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    },
+    {
+      "source_code": "EQUIPMENTS_EARTHING",
+      "code_is_printed": false,
+      "name": "Equipments Earthing",
+      "display_order": 6,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Ensured"
+          ],
+          "source_serial_numbers": [
+            null
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "printed_block_number": "06",
+      "ambiguity_flags": [
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    },
+    {
+      "source_code": "EARTHING_SWITCH_BV_BOX",
+      "code_is_printed": false,
+      "name": "Earthing Switch (BV BOX)",
+      "display_order": 7,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Cleaned & Greased",
+            "Ensured"
+          ],
+          "source_serial_numbers": [
+            null,
+            null
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "printed_block_number": "07",
+      "ambiguity_flags": [
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    },
+    {
+      "source_code": "HARMONIC_FILTER_CAPACITOR",
+      "code_is_printed": false,
+      "name": "Harmonic Filter Capacitor",
+      "display_order": 8,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 6,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 3,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 6,
+            "IB": 3,
+            "IC": 6,
+            "IC0": 6
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Ensured",
+            "Inspected",
+            "Standard 399 µF (±5%)"
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "printed_block_number": "08",
+      "ambiguity_flags": [
+        "M9HR3-CAPACITOR",
+        "M9HR3-FB-HINDI-DUPLICATE",
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    },
+    {
+      "source_code": "RTIS",
+      "code_is_printed": false,
+      "name": "RTIS",
+      "display_order": 9,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Ensured"
+          ],
+          "source_serial_numbers": [
+            null,
+            null
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "printed_block_number": "09",
+      "ambiguity_flags": [
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    },
+    {
+      "source_code": "BATTERY_BOX",
+      "code_is_printed": false,
+      "name": "Battery Box",
+      "display_order": 10,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 8,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 8,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 8,
+            "IA0": 8,
+            "IB": 8,
+            "IC": 8,
+            "IC0": 8
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Cleaned",
+            "Ensured",
+            "Found Properly",
+            "No Cracks",
+            "Proper & Lubricated",
+            "Properly fitted"
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "printed_block_number": "10",
+      "ambiguity_flags": [
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    },
+    {
+      "source_code": "BATTERY_SET",
+      "code_is_printed": false,
+      "name": "Battery Set",
+      "display_order": 11,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 5,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 5,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 5,
+            "IA0": 5,
+            "IB": 5,
+            "IC": 5,
+            "IC0": 5
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Cleaned & Blown",
+            "Ensured & Applied",
+            "No Leakage"
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "printed_block_number": "11",
+      "ambiguity_flags": [
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    },
+    {
+      "source_code": "HOTEL_LOAD_CONVERTER",
+      "code_is_printed": false,
+      "name": "Hotel Load Converter",
+      "display_order": 12,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 12,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 10,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 10,
+            "IA0": 12,
+            "IB": 10,
+            "IC": 12,
+            "IC0": 12
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Cheked",
+            "Cleaned",
+            "Inspected"
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "printed_block_number": "12",
+      "ambiguity_flags": [
+        "M9HR3-WAP5-SCOPE",
+        "M9HR3-TEXT-AS-PRINTED"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M9HR3-WAP5-SCOPE",
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "severity": "warning",
+      "text": "Printed passenger scope is 'WAP-5 & WAP-7'; the approved runtime scope is WAP-7 only. WAP-5 is held/unassigned for the HLC pending business confirmation."
+    },
+    {
+      "id": "M9HR3-CAPACITOR",
+      "equipment": "HARMONIC_FILTER_CAPACITOR",
+      "severity": "warning",
+      "text": "Activity 380-420 µF vs Standard 399 µF (±5%) = 379.05-418.95 µF: printed values disagree; both kept."
+    },
+    {
+      "id": "M9HR3-FB-HINDI-DUPLICATE",
+      "equipment": "HARMONIC_FILTER_CAPACITOR",
+      "severity": "info",
+      "text": "Row 5 ('Ensure tightness of various electrical connections in FB Cubicles.') prints the same Hindi as row 4 (FB cable junction). Kept as printed on both copies."
+    },
+    {
+      "id": "M9HR3-TEXT-AS-PRINTED",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Kept verbatim: 'lightening arrestor', 'Same' (VCB Standard), 'µf', 'cracknesss', 'Churing fans', 'Changed the same', 'Cheked', 'RLC प्लेट,,' and the malformed first glyph of 'gaskets' (HLC row 1)."
+    },
+    {
+      "id": "M9HR3-TC-ANNOTATION",
+      "equipment": "TRACTION_CONVERTER",
+      "severity": "info",
+      "text": "Handwritten 'Only IC' (WAP-7 copy) is an annotation, not source; printed IA/IB/IC used."
+    }
+  ],
+  "model_scope": {
+    "source": {
+      "printed_scope_passenger": "WAP-5 & WAP-7",
+      "printed_scope_goods": "WAG-9",
+      "approved_runtime_scope": {
+        "shared_core": "every 3_PHASE model (loco_models NULL)",
+        "HOTEL_LOAD_CONVERTER": [
+          "WAP7"
+        ]
+      },
+      "WAP5": "held/unassigned pending explicit business confirmation: WAP-5 does NOT receive the WAP-7-only HLC (fail closed). It is 3_PHASE, so it resolves the shared core like every 3_PHASE model.",
+      "decision": "user decisions 2, 16 (2026-09-22): HLC WAP-7 only; WAP-5 not silently included"
+    },
+    "equipment": {
+      "VACUUM_CIRCUIT_BREAKER": null,
+      "TRACTION_CONVERTER": null,
+      "HB_CUBICLE": null,
+      "SURGE_ARRESTOR": null,
+      "KEY_INTER_LOCKING": null,
+      "EQUIPMENTS_EARTHING": null,
+      "EARTHING_SWITCH_BV_BOX": null,
+      "HARMONIC_FILTER_CAPACITOR": null,
+      "RTIS": null,
+      "BATTERY_BOX": null,
+      "BATTERY_SET": null,
+      "HOTEL_LOAD_CONVERTER": [
+        "WAP7"
+      ]
+    }
+  },
+  "printed_hindi": [
+    {
+      "equipment": "VACUUM_CIRCUIT_BREAKER",
+      "display_order": 1,
+      "activity": "Check insulator of VCB, Main bushing, lightening arrestor for cracks, chip off & flash marks. If damaged in service, renew it. Also, ensure tightness of connecting shunts.",
+      "activity_hi": "VCB तथा लाइटनिंग अरेस्टर के इंसुलेटर में दरार, टूट-फूट (चिपिंग) एवं फ्लैश के निशानों की जाँच करें। यदि सेवा के दौरान इनमें कोई क्षति पाई जाए, तो उन्हें बदलें। साथ ही, कनेक्टिंग शंटों की कसावट सुनिश्चित करें।"
+    },
+    {
+      "equipment": "VACUUM_CIRCUIT_BREAKER",
+      "display_order": 2,
+      "activity": "Check contact spring (Earthing contact)",
+      "activity_hi": "कॉन्टैक्ट स्प्रिंग (अर्थिंग कॉन्टैक्ट) की जाँच करें।"
+    },
+    {
+      "equipment": "VACUUM_CIRCUIT_BREAKER",
+      "display_order": 3,
+      "activity": "Check moving contact lever of Auxiliary switch and tension spring & its mounting bolts for breakage.",
+      "activity_hi": "ऑक्सिलियरी स्विच के मूविंग कॉन्टैक्ट लीवर, टेंशन स्प्रिंग तथा उसके माउंटिंग बोल्टों में टूट-फूट की जाँच करें।"
+    },
+    {
+      "equipment": "VACUUM_CIRCUIT_BREAKER",
+      "display_order": 4,
+      "activity": "Check the cables & lugs for broken cables, lugs looseness",
+      "activity_hi": "केबलों एवं लगों में टूट-फूट तथा लगों के ढीलेपन की जाँच करें।"
+    },
+    {
+      "equipment": "VACUUM_CIRCUIT_BREAKER",
+      "display_order": 5,
+      "activity": "Maintenance of Earthing system in 3-phase locomotives type WAP5, WAP7 & WAG9 (As per RDSO/2007/EL/SMI/248 Rev.'0' Dtd. 22.11.2007)",
+      "activity_hi": "3-फेज लोकोमोटिव (WAP5, WAP7 एवं WAG9) के अर्थिंग सिस्टम का अनुरक्षण RDSO/2007/EL/SMI/248 Rev. '0', दिनांक 22.11.2007 के अनुसार करें।"
+    },
+    {
+      "equipment": "VACUUM_CIRCUIT_BREAKER",
+      "display_order": 6,
+      "activity": "Ensure the tightness of all fasteners of roof equipments and other equipments foundations and also connections.",
+      "activity_hi": "रूफ उपकरणों तथा अन्य उपकरणों के फाउंडेशन, सभी फास्टनरों एवं विद्युत कनेक्शनों की कसावट सुनिश्चित करें।"
+    },
+    {
+      "equipment": "VACUUM_CIRCUIT_BREAKER",
+      "display_order": 7,
+      "activity": "VCB air dryer to be maintained.",
+      "activity_hi": "VCB एयर ड्रायर का अनुरक्षण निर्धारित मानकों के अनुसार करें।"
+    },
+    {
+      "equipment": "TRACTION_CONVERTER",
+      "display_order": 1,
+      "activity": "Clean the isolating blade and spring contact of Earthing switch. Lightly lubricate with the specified grease.",
+      "activity_hi": "अर्थिंग स्विच के आइसोलेटिंग ब्लेड तथा स्प्रिंग कॉन्टैक्ट को साफ करें। उन पर निर्धारित ग्रीस की हल्की मात्रा लगाएँ।"
+    },
+    {
+      "equipment": "TRACTION_CONVERTER",
+      "display_order": 2,
+      "activity": "Clean resonance circuit capacitor.",
+      "activity_hi": "रेज़ोनेंस सर्किट कैपेसिटर को साफ करें।"
+    },
+    {
+      "equipment": "HB_CUBICLE",
+      "display_order": 1,
+      "activity": "Check the tightness and condition of capacitor, RLC plate and all diode boxes.",
+      "activity_hi": "कैपेसिटर, HB पैनल के नीचे स्थित RLC प्लेट,, सभी डायोड बॉक्स, आदि की स्थिति तथा कसावट की जाँच करें।"
+    },
+    {
+      "equipment": "SURGE_ARRESTOR",
+      "display_order": 1,
+      "activity": "Examine and clean the Porcelain/Polymer insulator and with soap water and dry cloth. Check for cracks, burnt and damage.",
+      "activity_hi": "पोर्सिलेन/पॉलिमर इंसुलेटर का निरीक्षण करें तथा उसे साबुन के पानी और सूखे कपड़े से साफ करें। उसमें दरार, जलने के निशान एवं अन्य किसी प्रकार की क्षति की जाँच करें।"
+    },
+    {
+      "equipment": "SURGE_ARRESTOR",
+      "display_order": 2,
+      "activity": "Measure the IR Value of Both Surge Arrestors. (As per TC-0136)",
+      "activity_hi": "दोनों सर्ज अरेस्टरों का IR मान मापें।"
+    },
+    {
+      "equipment": "KEY_INTER_LOCKING",
+      "display_order": 1,
+      "activity": "Check all keys are present & the complete system is operational.",
+      "activity_hi": "सुनिश्चित करें कि सभी चाबियाँ उपलब्ध हैं तथा संपूर्ण प्रणाली कार्यशील है।"
+    },
+    {
+      "equipment": "EQUIPMENTS_EARTHING",
+      "display_order": 1,
+      "activity": "Check all Earthing points located on equipments are proper.",
+      "activity_hi": "उपकरणों पर स्थित सभी अर्थिंग पॉइंट्स की जाँच करें तथा सुनिश्चित करें कि वे सही स्थिति में हैं।"
+    },
+    {
+      "equipment": "EARTHING_SWITCH_BV_BOX",
+      "display_order": 1,
+      "activity": "Check the arm of Earthing switch for any sign for any defect, play and crack etc, copper braid is undamaged and properly connected.",
+      "activity_hi": "अर्थिंग स्विच की भुजा में किसी भी प्रकार की खराबी, ढीलापन तथा दरार आदि के लक्षणों की जाँच करें। साथ ही, सुनिश्चित करें कि कॉपर ब्रेड क्षतिग्रस्त न हो तथा सही प्रकार से जुड़ी हुई हो।"
+    },
+    {
+      "equipment": "EARTHING_SWITCH_BV_BOX",
+      "display_order": 2,
+      "activity": "Clean and Lubricate the copper braid.",
+      "activity_hi": "कॉपर ब्रेड को साफ करें तथा उस पर निर्धारित ग्रीस लगाएँ।"
+    },
+    {
+      "equipment": "HARMONIC_FILTER_CAPACITOR",
+      "display_order": 1,
+      "activity": "Check the condition of capacitors for leakages and Check resistance and discharging resistors, for overheating.",
+      "activity_hi": "कैपेसिटरों में किसी भी प्रकार के रिसाव (लीकेज) की जाँच करें तथा रेजिस्टेंस, डिस्चार्जिंग रेजिस्टर्स, आदि में अत्यधिक गर्म होने (ओवरहीटिंग) के लक्षणों की जाँच करें।"
+    },
+    {
+      "equipment": "HARMONIC_FILTER_CAPACITOR",
+      "display_order": 2,
+      "activity": "Value of Capacitor bank should be in between 380 µF to 420 µf.",
+      "activity_hi": "कैपेसिटर बैंक का धारिता मान 380 µF से 420 µF के बीच होना चाहिए।"
+    },
+    {
+      "equipment": "HARMONIC_FILTER_CAPACITOR",
+      "display_order": 3,
+      "activity": "Visually inspect the capacitor elements inside the cubicle, checking for signs of damage.",
+      "activity_hi": "क्यूबिकल के अंदर स्थित कैपेसिटर एलिमेंट्स का दृश्य निरीक्षण करें तथा उनमें किसी भी प्रकार की क्षति के संकेतों की जाँच करें।"
+    },
+    {
+      "equipment": "HARMONIC_FILTER_CAPACITOR",
+      "display_order": 4,
+      "activity": "Check the FB cable junction for tightness cable rubbing and overheating.",
+      "activity_hi": "FB केबल जंक्शन की कसावट, केबल के रगड़ाव तथा अत्यधिक गर्म होने (ओवरहीटिंग) के लक्षणों की जाँच करें।"
+    },
+    {
+      "equipment": "HARMONIC_FILTER_CAPACITOR",
+      "display_order": 5,
+      "activity": "Ensure tightness of various electrical connections in FB Cubicles.",
+      "activity_hi": "FB केबल जंक्शन की कसावट, केबल के रगड़ाव तथा अत्यधिक गर्म होने (ओवरहीटिंग) के लक्षणों की जाँच करें।"
+    },
+    {
+      "equipment": "HARMONIC_FILTER_CAPACITOR",
+      "display_order": 6,
+      "activity": "Ensure that various foundation bolts, body support bolts and support plates of FB cubicle are intact and tight.",
+      "activity_hi": "FB क्यूबिकल के सभी फाउंडेशन बोल्ट, बॉडी सपोर्ट बोल्ट तथा सपोर्ट प्लेटों की सही स्थिति एवं कसावट सुनिश्चित करें।"
+    },
+    {
+      "equipment": "RTIS",
+      "display_order": 1,
+      "activity": "Ensure the antenna, display unit and all associated connectors are in proper condition and securely connected.",
+      "activity_hi": "एंटीना, डिस्प्ले यूनिट तथा उसके सभी संबंधित कनेक्टरों की उचित स्थिति एवं सुरक्षित कनेक्शन सुनिश्चित करें।"
+    },
+    {
+      "equipment": "RTIS",
+      "display_order": 2,
+      "activity": "Ensure that the RTI MCB is in the \"ON\" position.",
+      "activity_hi": "सुनिश्चित करें कि RTI का MCB \"ON\" स्थिति में हो।"
+    },
+    {
+      "equipment": "BATTERY_BOX",
+      "display_order": 1,
+      "activity": "Visually inspect the battery box for any external hits and damages. Repair, if required. Check tightness of safety locks.",
+      "activity_hi": "बैटरी बॉक्स का बाहरी आघात (डेंट), टूट-फूट एवं अन्य क्षति के लिए दृश्य निरीक्षण करें। आवश्यकता होने पर मरम्मत करें। सेफ्टी लॉक की कसावट की जाँच करें।"
+    },
+    {
+      "equipment": "BATTERY_BOX",
+      "display_order": 2,
+      "activity": "Clean the dust and electrolyte from the battery, battery box and tray.",
+      "activity_hi": "बैटरी, बैटरी बॉक्स तथा ट्रे पर जमी धूल एवं इलेक्ट्रोलाइट को साफ करें।"
+    },
+    {
+      "equipment": "BATTERY_BOX",
+      "display_order": 3,
+      "activity": "Check the condition of the door seal, door lock and replace if any damaged or faulty. Apply a small amount of a suitable lubricant to the locking handle pivots and Greasing to be done in bearing of battery box trolley.",
+      "activity_hi": "डोर सील एवं डोर लॉक की स्थिति की जाँच करें। यदि कोई क्षतिग्रस्त या दोषपूर्ण हो तो उसे बदलें। लॉकिंग हैंडल के पिवट पर उपयुक्त स्नेहक की थोड़ी मात्रा लगाएँ तथा बैटरी बॉक्स ट्रॉली के बेयरिंग में ग्रीसिंग करें।"
+    },
+    {
+      "equipment": "BATTERY_BOX",
+      "display_order": 4,
+      "activity": "Ensure proper provisioning of inter battery packing spacers.",
+      "activity_hi": "इंटर-बैटरी पैकिंग स्पेसरों की उचित उपलब्धता एवं सही फिटमेंट सुनिश्चित करें।"
+    },
+    {
+      "equipment": "BATTERY_BOX",
+      "display_order": 5,
+      "activity": "Visually inspect RDPT of the battery box hanging support for cracknesss",
+      "activity_hi": "बैटरी बॉक्स हैंगिंग सपोर्ट का RDPT द्वारा दरारों के लिए निरीक्षण करें।"
+    },
+    {
+      "equipment": "BATTERY_BOX",
+      "display_order": 6,
+      "activity": "Ensure tightness of fixing bolts between battery box support and its fixtures.",
+      "activity_hi": "बैटरी बॉक्स सपोर्ट एवं उसके फिक्स्चर के बीच लगे फिक्सिंग बोल्टों की कसावट सुनिश्चित करें।"
+    },
+    {
+      "equipment": "BATTERY_BOX",
+      "display_order": 7,
+      "activity": "Check cable layout, hose fittings and no cable rubbing inside & outside",
+      "activity_hi": "केबल लेआउट एवं होज़ फिटिंग की जाँच करें तथा सुनिश्चित करें कि अंदर या बाहर कहीं भी केबल का रगड़ाव न हो।"
+    },
+    {
+      "equipment": "BATTERY_BOX",
+      "display_order": 8,
+      "activity": "Check breather provided on battery box & ensure Earthing cable of BA box.",
+      "activity_hi": "बैटरी बॉक्स पर लगे ब्रीदर की जाँच करें तथा BA बॉक्स की अर्थिंग केबल सही एवं सुरक्षित रूप से जुड़ी होने की पुष्टि करें।"
+    },
+    {
+      "equipment": "BATTERY_SET",
+      "display_order": 1,
+      "activity": "Cleaning /blowing of battery and its surroundings and ventilation cap.",
+      "activity_hi": "बैटरी, उसके आसपास के भाग तथा वेंटिलेशन कैप की सफाई एवं एयर ब्लोइंग करें।"
+    },
+    {
+      "equipment": "BATTERY_SET",
+      "display_order": 2,
+      "activity": "Check tightness of electrical connections and apply white petroleum jelly.",
+      "activity_hi": "विद्युत कनेक्शनों की कसावट की जाँच करें तथा उन पर सफेद पेट्रोलियम जेली लगाएँ।"
+    },
+    {
+      "equipment": "BATTERY_SET",
+      "display_order": 3,
+      "activity": "Check leakage in battery.",
+      "activity_hi": "बैटरी में किसी प्रकार के रिसाव (लीकेज) की जाँच करें।"
+    },
+    {
+      "equipment": "BATTERY_SET",
+      "display_order": 4,
+      "activity": "Check specific gravity of electrolyte & Individual cell voltage.",
+      "activity_hi": "इलेक्ट्रोलाइट का विशिष्ट गुरुत्व (Specific Gravity) तथा प्रत्येक सेल का वोल्टेज जाँचें।"
+    },
+    {
+      "equipment": "BATTERY_SET",
+      "display_order": 5,
+      "activity": "Check electrolyte and top up when necessary to prevent level dropping below specified level.",
+      "activity_hi": "इलेक्ट्रोलाइट स्तर की जाँच करें तथा आवश्यकता होने पर निर्धारित स्तर बनाए रखने के लिए इलेक्ट्रोलाइट/डिस्टिल्ड वाटर का टॉप-अप करें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 1,
+      "activity": "Check door gaskets for damages. If found damaged, Changed the same.",
+      "activity_hi": "दरवाजे के गैस्केट में किसी भी प्रकार की क्षति की जाँच करें। यदि क्षतिग्रस्त पाए जाएँ, तो उन्हें बदलें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 2,
+      "activity": "Check the sealing of the cable entry into the panel (To stop the dust entry).",
+      "activity_hi": "पैनल में केबल प्रवेश (केबल एंट्री) की सीलिंग की जाँच करें, ताकि धूल का प्रवेश रोका जा सके।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 3,
+      "activity": "Check the dust ingress into the HLC. Use a vacuum cleaner to clean.",
+      "activity_hi": "HLC के अंदर धूल के प्रवेश की जाँच करें। सफाई के लिए वैक्यूम क्लीनर का उपयोग करें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 4,
+      "activity": "Check tightness of connections at input, output and Control cable.",
+      "activity_hi": "इनपुट, आउटपुट तथा कंट्रोल केबल के सभी कनेक्शनों की कसावट की जाँच करें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 5,
+      "activity": "Check functioning Churing fans and replace in case of any abnormality.",
+      "activity_hi": "चर्निंग फैनों के कार्यनिष्पादन की जाँच करें तथा किसी भी असामान्यता पाए जाने पर उन्हें बदलें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 6,
+      "activity": "Check the connectors of the panel.",
+      "activity_hi": "पैनल के कनेक्टरों की जाँच करें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 7,
+      "activity": "Check the door locks of the panel.",
+      "activity_hi": "पैनल के दरवाजों के लॉक की जाँच करें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 8,
+      "activity": "Visual inspection of HLC pre-charge resistor, Replace if damaged/ overheated.",
+      "activity_hi": "HLC प्री-चार्ज रेजिस्टर का दृश्य निरीक्षण करें। यदि वह क्षतिग्रस्त हो या अत्यधिक गर्म होने के लक्षण पाए जाएँ, तो उसे बदलें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 9,
+      "activity": "Visually inspect the Hotel Load Converter RC Filter and discharge resistors for signs of overheating.",
+      "activity_hi": "होटल लोड कन्वर्टर (HLC) के RC फ़िल्टर तथा डिस्चार्ज रेजिस्टरों का दृश्य निरीक्षण करें और उनमें अत्यधिक गर्म होने (ओवरहीटिंग) के लक्षणों की जाँच करें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 10,
+      "activity": "Cleaning of doors filters (Siemens make).",
+      "activity_hi": "सीमेंस निर्मित डोर फ़िल्टरों की सफाई करें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 11,
+      "activity": "Replace Door filter in Siemens make HLC.",
+      "activity_hi": "सीमेंस निर्मित HLC में डोर फ़िल्टर बदलें।"
+    },
+    {
+      "equipment": "HOTEL_LOAD_CONVERTER",
+      "display_order": 12,
+      "activity": "Check the earth connections of the panel",
+      "activity_hi": "पैनल के अर्थ कनेक्शनों की जाँच करें।"
+    }
+  ]
+}

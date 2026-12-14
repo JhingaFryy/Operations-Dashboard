@@ -1,0 +1,1268 @@
+{
+ "source": {
+  "document": "M6HR_3Phase Minor Schedule.pdf",
+  "pages_used": "1-4",
+  "pages": 4,
+  "title_printed": "ELECTRIC LOCOSHED VALSAD - Check sheet for WAG9/WAP7/WAP5 of M6-HR",
+  "reference_printed": "Ref :- RDSO Lt.- EL/3.1.35/16 dt- 07/02/12 (Updated- 17-07-26)",
+  "transcription_version": 1,
+  "transcribed_on": "2026-09-25",
+  "technology": "3_PHASE",
+  "schema_version": 2,
+  "standard_column_printed": true,
+  "applicability_mode": "variant_aware",
+  "source_nature": "filled_register_page",
+  "method": "Visual transcription of the four scanned pages (Sr No | Sch. | Schedule Activity | Standard | Remarks). Block letters A-S are printed in the Sr No column and are used as the equipment source codes. The page images are the authority, not OCR.",
+  "notes": [
+   "NINETEEN separate checksheets, one per printed block A-S. They are never merged: each block prints its own heading and its own serial sequence restarting at 1.",
+   "Block S prints the letter and a single unnumbered row, so its one checkpoint carries sr null rather than a serial the sheet does not print. Its name 'Cab Floor' is descriptive - the sheet prints no heading text for S - and source_code_is_printed stays true for the letter.",
+   "Schedule: every row prints 'IA/IB/IC' except M/3, N/3 and Q/2, which print 'IC' (-> IA0, IC, IC0), and K/14 and L/7, which print 'IA0/IC0/P/M' - see runtime_schedule on those two rows.",
+   "P/M is not a schedule this application models. MINOR_RUNTIME_VARIANTS is IA, IA0, IB, IC, IC0 and nothing in the codebase interprets 'P/M'. User decision 2026-09-25: K/14 and L/7 run on IA0 and IC0; the printed label 'IA0/IC0/P/M' is stored verbatim as the source label so the P/M part stays in provenance, and no P/M occasion is scheduled.",
+   "Every row prints a Standard, so every select's first option is that Standard exactly and the second is its negation - the vocabulary already used by every other Minor Inspection source (Ensured / Not Ensured, Tight / Not Tight, Normal / Abnormal ...). No technician-answer field is a boolean, and no Standard is paraphrased.",
+   "One printed result cell = one field throughout. P/1 prints several bulleted clauses inside a single result cell and stays ONE field, every clause preserved in the activity text. No reading grids and no measurements are printed anywhere on this sheet.",
+   "loco_models is deliberately unset on every block: the header reads 'WAG9/WAP7/WAP5', which is the entire 3-phase fleet this shed works on (WAG9HC/WAG9H, WAP-7, WAP-5/WAP5AB), so the documented default - absent = every model of the technology - is exactly right.",
+   "Filled-record data excluded: Loco No. 41688, Sch. IB, Date 12-8-26, every handwritten Remark, the staff names (Raju, Bharesh, Vinod, Ravindra) and the Supervisor signature."
+  ]
+ },
+ "equipment": [
+  {
+   "code": "A",
+   "code_is_printed": true,
+   "name": "HB Cubicle",
+   "printed_title": "HB CUBICLE",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check 1000 V /415V /110 V transformer connections for overheating and tightness of foundation bolts and checking of fuses for healthy condition.",
+     "standard": "Normal",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "B",
+   "code_is_printed": true,
+   "name": "SB Cubicle",
+   "printed_title": "SB CUBICLE",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensuring of PT circuit fuse (2Amp.) & check available of 2 No's spare PT fuse. (By MS-377)",
+     "standard": "Ensured",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "C",
+   "code_is_printed": true,
+   "name": "Driver Desk Panels",
+   "printed_title": "DRIVER DESK PANELS",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Clean the surfaces of the driver's desk with a soap solution and cloth, taking care not to allow water to enter electrical cubicles.",
+     "standard": "Cleaned and checked",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned and checked",
+       "Not Cleaned and checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "D",
+   "code_is_printed": true,
+   "name": "VCB & Main Bushing",
+   "printed_title": "VCB & MAIN BUSHING",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Maintenance of earthing system in 3-phase locomotives type WAP5, WAP7 & WAG9 (As per RDSO/2007/EL/SMI/248 Rev.'0' dtd. 22.11.2007)",
+     "standard": "Same",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Same",
+       "Not Same"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "E",
+   "code_is_printed": true,
+   "name": "Lighting Unit",
+   "printed_title": "LIGHTING UNIT",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check UIC socket near head light bulb.",
+     "standard": "Proper",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Proper",
+       "Not Proper"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check fitment and operation of spot light bulb and holder.",
+     "standard": "Ensured",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check fitment, tightness and assembly fitment of flasher unit, head light bulb connection and cable rubbing.",
+     "standard": "Ensured & secured",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured & secured",
+       "Not Ensured & Not Secured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check proper connection & tightness of Cab light and no cable rubbing.",
+     "standard": "Ensured",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Clean the glasses of the headlight lamp and Ensure working.",
+     "standard": "Cleaned",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned",
+       "Not Cleaned"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "7",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure that there is no entry of water through head light lamps",
+     "standard": "Ensured",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "8",
+     "sch": "IA/IB/IC",
+     "activity": "Check for crack or breakage of the aluminium casing of headlight beams.",
+     "standard": "Checked",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "9",
+     "sch": "IA/IB/IC",
+     "activity": "Check proper connection & working of machine room light and no cable rubbing.",
+     "standard": "Ensured",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "F",
+   "code_is_printed": true,
+   "name": "Water-less Urinal",
+   "printed_title": "WATER-LESS URINAL",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure the working of all LED, Light, Exhaust Fan and Emergency Push Button.",
+     "standard": "Ensured",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Checked the connection of Control Box and its MCB.",
+     "standard": "Checked",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "In BHEL Propulsion SA-9 release condition door may be locked, SA-9 apply condition door may be open.",
+     "standard": "Ensured",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "In BT propulsion in loco stand condition door may be open, in 596 node door must be closed.",
+     "standard": "Ensured",
+     "page": 1,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "G",
+   "code_is_printed": true,
+   "name": "Main Transformer",
+   "printed_title": "MAIN TRANSFORMER",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Examine the flange joints of the pipe couplings and flexible hose that link the transformer and conservator.",
+     "standard": "Intact",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Intact",
+       "Not Intact"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Visually inspect for oil leakage, damage, burning/overheat signs and all fixing clamps condition of oil cooling metallic pipes, Prismatic level gauge, TFP bushing, HV Bushing, Hosepipe etc.",
+     "standard": "No leakage & Proper",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "No leakage & Proper",
+       "Leakage & Not Proper"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check the availability of hosepipe over the oil pipe compensator and Check stoochi coupling pipes for proper layout/fitment.",
+     "standard": "Ensured",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Coolant and transformer oil Top-up. Check the deformity of TFP drain cock cover guard, if deformed, replace it.",
+     "standard": "Proper",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Proper",
+       "Not Proper"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "H",
+   "code_is_printed": true,
+   "name": "Traction Converter (SR)",
+   "printed_title": "TRACTION CONVERTER (SR)",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check for any leakage from Oil pipe joints, two flange joints, wire breaded pipe, valve set vent plug, stoochi coupling, top-Bottom oil pipe, back body of valve set, etc.",
+     "standard": "No Leakage",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "No Leakage",
+       "Leakage Found"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "I",
+   "code_is_printed": true,
+   "name": "Battery Box & Battery Box MCB",
+   "printed_title": "BATTERY BOX & BATTERY BOX MCB",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check cable layout, hose fittings and no cable rubbing inside & outside",
+     "standard": "Proper",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Proper",
+       "Not Proper"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Both Battery Box airduct hosepipe for any damage / Uncoupled.",
+     "standard": "Ensured",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "J",
+   "code_is_printed": true,
+   "name": "Cleaning of Machine Room",
+   "printed_title": "CLEANING OF MACHINE ROOM",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Clean the complete machine room with vacuum cleaner to remove all the dust particles.",
+     "standard": "Cleaned",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned",
+       "Not Cleaned"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "K",
+   "code_is_printed": true,
+   "name": "HOG IV Coupler",
+   "printed_title": "HOG IV COUPLER",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check properly both cab side HOG IV coupler's cover's spring tension and body, ensure to replace it, if it is damaged.",
+     "standard": "Ensured",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "After cleaning each coupler, lubricate it's moveable part.",
+     "standard": "Lubricate",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Lubricate",
+       "Not Lubricated"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure in each inspection that locking and unlocking of IV coupler's ratchet assembly is working properly.",
+     "standard": "Ensured",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure that both small Hexa bolt (Bearing Screw) are intact.",
+     "standard": "Intact",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Intact",
+       "Not Intact"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure that all coupler's Hex Big bolt (Bearing pivot screw) are intact.",
+     "standard": "Intact",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Intact",
+       "Not Intact"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure that locking and unlocking bolt are working properly.",
+     "standard": "Ensured",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "7",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure that Allen screw in all IV coupler are in place.",
+     "standard": "Ensured",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "8",
+     "sch": "IA/IB/IC",
+     "activity": "Check all the foundation bolts of the base of the coupler and it's tightness.",
+     "standard": "Checked",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "9",
+     "sch": "IA/IB/IC",
+     "activity": "Check lever tie bow assembly properly and it's gap with 'No Go Guage'.",
+     "standard": "Checked",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "10",
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of 'O' ring Type gasket in all coupler, & replace it if needed.",
+     "standard": "Checked",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "11",
+     "sch": "IA/IB/IC",
+     "activity": "Push all the IV coupler & mobile contact pin (Phase and Control) & check the spring tension & replace it in case of any damage & Mark, Pin Flat etc)",
+     "standard": "Normal",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "12",
+     "sch": "IA/IB/IC",
+     "activity": "Clean IV coupler mobile tips only with ORION 77.",
+     "standard": "Cleaned",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned",
+       "Not Cleaned"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "13",
+     "sch": "IA/IB/IC",
+     "activity": "Always keep the cover of the IV coupler closed when it is not in use so that there is no accumulation of water, dust or foreign objects inside the coupler.",
+     "standard": "Ensured",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "14",
+     "sch": "IA0/IC0/P/M",
+     "activity": "During Inspection, open all HOG IV coupler and carefully check the condition of all cables, connection, tightness and Lug, Ensure colour code of the cable.",
+     "standard": "Checked",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     },
+     "runtime_schedule": "IA0/IC0",
+     "schedule_rule": "literal_runtime_variant",
+     "schedule_rule_note": "The cell prints 'IA0/IC0/P/M'. IA0 and IC0 are Minor runtime variants; 'P/M' names no variant this application models (MINOR_RUNTIME_VARIANTS is IA, IA0, IB, IC, IC0) and nothing in the codebase interprets it. User decision 2026-09-25: run the row on IA0 and IC0, and carry the printed label through unchanged so the P/M part is never lost from provenance. The row is NOT scheduled for any P/M occasion."
+    }
+   ]
+  },
+  {
+   "code": "L",
+   "code_is_printed": true,
+   "name": "HOG UIC Coupler",
+   "printed_title": "HOG UIC COUPLER",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check the tension of the cover of both cab side HOG UIC Coupler, if the tension is less then replace it.",
+     "standard": "Normal",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure Intactness of all foundation bolt of each inspection HOG UIC Coupler & proper locking/unlocking.",
+     "standard": "Ensured",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check the connection of all HOG UIC Coupler female contact pin and oxidation/ Flashing should be checked.",
+     "standard": "Checked",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Always keep the cover of HOG UIC Coupler closed when not in use so that water and dust do not get inside.",
+     "standard": "Ensured",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Must ensure continuity coupler to coupler of all PIN of HOG UIC Coupler.",
+     "standard": "Ensured",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of the Red colour gasket fitted in the HOG UIC Coupler.",
+     "standard": "Normal",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "7",
+     "sch": "IA0/IC0/P/M",
+     "activity": "During Inspection open all HOG UIC Coupler and carefully check the condition of all cable's connection tightness and Lug.",
+     "standard": "Checked",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     },
+     "runtime_schedule": "IA0/IC0",
+     "schedule_rule": "literal_runtime_variant",
+     "schedule_rule_note": "The cell prints 'IA0/IC0/P/M'. IA0 and IC0 are Minor runtime variants; 'P/M' names no variant this application models (MINOR_RUNTIME_VARIANTS is IA, IA0, IB, IC, IC0) and nothing in the codebase interprets it. User decision 2026-09-25: run the row on IA0 and IC0, and carry the printed label through unchanged so the P/M part is never lost from provenance. The row is NOT scheduled for any P/M occasion."
+    }
+   ]
+  },
+  {
+   "code": "M",
+   "code_is_printed": true,
+   "name": "Loco Body / Cab - Body Structure",
+   "printed_title": "LOCO BODY / CAB - BODY STRUCTURE",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Body structure, door handles, lookout glass mesh, front railing rod, front footrest Check for damage and evidence of rust.",
+     "standard": "Checked",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Roof hatches, doors, and areas around windows Check for leaks and rectify.",
+     "standard": "Checked",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IC",
+     "activity": "Locomotive and bogie inspection Inspect to check if there are any paint chips, scratches, or other damages. Repair paint as required.",
+     "standard": "Ensured",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "N",
+   "code_is_printed": true,
+   "name": "Doors and Steps",
+   "printed_title": "DOORS AND STEPS",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Main doors and machine room door locks, hinges, stoppers, locking patty bolts Check them and inspect for damage to their seals and gaskets. Check proper operation of interior doors (HB, SB, FB) latches/locks. Repair the latch if necessary.",
+     "standard": "Checked",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Outer door hinges Apply general oil. Apply a small amount of general-purpose grease on locks. Lubricate machine room door hinges with general oil and wipe off excess oil.",
+     "standard": "Lubricate",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Lubricate",
+       "Not Lubricated"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IC",
+     "activity": "Tread plate Remove the tread plate and clean the water drainage channels. If necessary, check and adjust the door-operating rod.",
+     "standard": "Ensured",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "O",
+   "code_is_printed": true,
+   "name": "Lookout Glass and Side Window",
+   "printed_title": "LOOKOUT GLASS AND SIDE WINDOW",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Lookout glass Ensure proper visibility through the lookout glass. Also, check the availability of sheet glass for sun protection.",
+     "standard": "Ensured",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Cab-sliding window Clean the dirt/debris accumulated in the channel below the window. Clean the sliding window drain hole in the opening section of the door.",
+     "standard": "Cleaned",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned",
+       "Not Cleaned"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Windscreen and side window Check for cracks and leaks. Ensure availability of stoppers and latch. Check the condition of the sliding window seal. Check the condition of the windscreen grill and tighten the retaining bolts.",
+     "standard": "Ensured",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Blinds (BLINDS): Clean the blind material. Check the condition of rollers on the blinds for smooth operation.",
+     "standard": "Cleaned",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned",
+       "Not Cleaned"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "OCB Bellow and Scavenger Blower Duct Check the structural integrity of the foundation plate.",
+     "standard": "Checked",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Roof stand Check the strength of the stand and tightness of bolts.",
+     "standard": "Tight",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "P",
+   "code_is_printed": true,
+   "name": "Crew Seat",
+   "printed_title": "CREW SEAT",
+   "page": 4,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Seat components Check all components, inspect for wear, looseness, cracks, etc. Ensure the availability and repair of seat footrest, rotation locking mechanism, and height adjustment mechanism. • Check the integrity of seat-mounting points and their base bolts and ensure they are fully tightened. • Check the condition of the seat cover & foam, ensuring they are fully comfortable for the crew. Repair by placing a plate on the seat base or replace if defective.",
+     "standard": "Checked & Ensured",
+     "page": 4,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked & Ensured",
+       "Not Checked & Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Tools for crew Ensure the availability of tools in the toolbox for the crew. T-Spanner with Box Head-1, Insulated Screwdriver-1, Combination Pliers-1, Multi-Purpose Spanner-1, Hammer-1, Pin Punch-5 (Qty-7 No.)",
+     "standard": "Ensured",
+     "page": 4,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Machine room foot plate Ensure the condition of the plate and tightness of the bolts.",
+     "standard": "Tight",
+     "page": 4,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "Q",
+   "code_is_printed": true,
+   "name": "External Finish",
+   "printed_title": "EXTERNAL FINISH",
+   "page": 4,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Wash the exterior part of the loco. Remove all dirt and debris. Clean the lookout glass and other glasses using Colin liquid.",
+     "standard": "Cleaned",
+     "page": 4,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned",
+       "Not Cleaned"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IC",
+     "activity": "Check all louvre panels to ensure they are clean and free of debris. To remove dirt, wash the vent with a detergent and water solution, and scrub it thoroughly with a stiff, non-metallic brush.",
+     "standard": "Cleaned",
+     "page": 4,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned",
+       "Not Cleaned"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "R",
+   "code_is_printed": true,
+   "name": "Roof and Side Body Filter",
+   "printed_title": "ROOF AND SIDE BODY FILTER",
+   "page": 4,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Clean all roof and side body filters (OCB, TMB, MRB, HLC) with a water jet. (RDSO/2009/EL/SMI/0255 Rev.0 Dt. 06.05.09)",
+     "standard": "Cleaned",
+     "page": 4,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned",
+       "Not Cleaned"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "S",
+   "code_is_printed": true,
+   "name": "Cab Floor",
+   "printed_title": "CAB FLOOR",
+   "page": 4,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Ensure cleaning and vacuuming of the cab floor.",
+     "standard": "Ensured",
+     "page": 4,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-25",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  }
+ ],
+ "held_tables": [],
+ "ambiguities": [
+  {
+   "id": "M6HR3-PM-SCHEDULE",
+   "equipment": "K,L",
+   "severity": "blocking-resolved",
+   "text": "The cell prints 'IA0/IC0/P/M'. IA0 and IC0 are Minor runtime variants; 'P/M' names no variant this application models (MINOR_RUNTIME_VARIANTS is IA, IA0, IB, IC, IC0) and nothing in the codebase interprets it. User decision 2026-09-25: run the row on IA0 and IC0, and carry the printed label through unchanged so the P/M part is never lost from provenance. The row is NOT scheduled for any P/M occasion."
+  },
+  {
+   "id": "M6HR3-BLOCK-SPAN-SCH",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Most blocks print the Sch. cell once, vertically spanning every row of the block. Each row is transcribed with that spanned value as its own printed schedule, which is what the cell asserts; applicability_source stays the default printed_on_row."
+  },
+  {
+   "id": "M6HR3-S-NO-HEADING",
+   "equipment": "S",
+   "severity": "info",
+   "text": "Block S prints no heading text, only the letter S and one row. The name 'Cab Floor' is taken from that row's own activity and is descriptive, not a printed title."
+  }
+ ],
+ "standards_printed_in_activity_text": false
+}

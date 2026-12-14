@@ -1,0 +1,2525 @@
+{
+ "source": {
+  "document": "M4 HR Inspection Checksheet in English.pdf",
+  "title_printed": "WAG-9 & WAP-7",
+  "pages": 14,
+  "transcription_version": 1,
+  "transcribed_on": "2026-09-19",
+  "technology": "3_PHASE",
+  "schema_version": 2,
+  "standard_column_printed": false,
+  "method": "Visual transcription of the attached 14-page English performa. Printed content only; handwritten loco no., schedule, dates, observations/remarks, names and signatures are excluded. Printed spelling is preserved exactly (e.g. 'buffer lenth', 'Pround Metal', 'BREAK RIGGING', 'HAND BREAK', 'Vulkollon', 'Servo plex'); corrections are recorded in ambiguities[] and never written into the checkpoint text.",
+  "notes": [
+   "The document prints S.No. / Description / Schedule / Remarks and NO Standard column: every checkpoint carries standard null (standard_column_printed=false). No Standard is invented.",
+   "No block letters or codes are printed; every source_code is derived from the printed heading (code_is_printed=false), user-approved 2026-09-19 (D9).",
+   "BOGIE CLEARANCE (page 14) is NOT a separate equipment: its 48 readings are the structured reading group of WHEEL PROFILE MEASUREMENT's printed checkpoint 1.4, whose text is the same sentence (user decision 2026-09-19, D6). Its children inherit 1.4's printed IA/IB/IC.",
+   "DAMPERS AND SPHERI BLOCK (page 1) and DAMPER AND SPHERIBLOCKS (page 8) are two independent equipment slots (user decision 2026-09-19, D5): their row 2 schedules differ (IC vs IA/IB/IC) and page 8 row 3 carries crack limits and an RDSO reference page 1 does not.",
+   "PLATE THICKNESS (page 5) belongs to CBC, not SCREW COUPLING (user decision 2026-09-19, D1): it is printed above the SCREW COUPLING heading, references the G-76 manual for CBC and measures CBC parts. It prints no Schedule, so it is held from runtime.",
+   "APPROVED BUSINESS RULE (user decision 2026-09-19): for this performa a BLANK Schedule cell means the row is required for ALL Minor schedules (IA, IA0, IB, IC, IC0). Such rows keep sch=null - the source printed nothing and is never rewritten - and carry sch_derived + applicability_source='approved_blank_cell_rule' + derived_rule. The database stores source_schedule_label NULL for them, so a derived applicability can never be read back as one the document printed. Rows covered: CBC 2-11, the CBC PLATE THICKNESS table (6 readings) and SCREW COUPLING row 5 (6 readings).",
+   "Held rows are preserved here and in the audit but seed nothing, because the blank-cell rule does NOT override explicit source applicability: the CBC row 12 H-type AAR 'H' block (printed WAP7-only, and Minor applicability has no locomotive-model dimension) and the three AXLE BOX (UST) rows printed 'WAG9 IC / WAP7- 6 Month' ('6 Month' is not a Minor variant and is never approximated by one).",
+   "A reading table is seeded only when the printed document gives it applicability: either its own caption prints the Sch. (buffer length, brake cylinder stroke, gear case oil level) or the numbered row that owns it does (rail guard height row 6, axle box rows 10 and 11, wheel profile 1.2 and 1.4). Every such row records applicability_source so a derived applicability is never read back as one printed on that row itself.",
+   "Printed serial numbers are preserved exactly, including the gaps: SANDER 1, 2, 4, 5; TRACTION BAR 1, 2, 5, 6, 7; WHEEL SET 1.1, 1.2, 1.4; and the unnumbered AXLE BOX grease-metal-content row printed between 4 and 5."
+  ]
+ },
+ "equipment": [
+  {
+   "code": "HELICAL_SPRING",
+   "code_is_printed": false,
+   "name": "HELICAL SPRING",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Examine the primary and secondary springs for signs of damage, cracks and broken end visually with torch light and tapping by a hammer & replace, if necessary.",
+     "standard": null
+    }
+   ]
+  },
+  {
+   "code": "DAMPERS_AND_SPHERI_BLOCK",
+   "code_is_printed": false,
+   "name": "DAMPERS AND SPHERI BLOCK",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Examine different types of dampers for oil leakage and intactness of fasteners and end fittings.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IC",
+     "activity": "Proper torque of all fasteners related to suspension arrangement and mounting of equipment’s in underframe.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of various Spheriblock in the primary and secondary suspension arrangement and of various equipment’s mounted in the underframe like axle guide link, traction motor and its support arm, gear case support arm for their healthiness and replace, if necessary",
+     "standard": null
+    }
+   ]
+  },
+  {
+   "code": "TM_BOGIE",
+   "code_is_printed": false,
+   "name": "TM (BOGIE)",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Examine all TM for signs of damage, dents or other defects caused by ballast. Check the condition of TM bellows and ask to replace if required.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Intensive visual inspection of TM mounting plate, Motor Support and Torque arm for any crack, condition of safety sling to be inspected if strands found to be cut, the sling should be replaced",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Crack/ breakage due to sharp edges at the lug hole portion to be checked. (SMI 269).",
+     "standard": null
+    },
+    {
+     "sr": "4",
+     "sch": "IC",
+     "activity": "Ensure MPT & RDPT of TM suspension holder support and motor support. (RDSO/SMI/311 (REV ‘0’))",
+     "standard": null
+    },
+    {
+     "sr": "5",
+     "sch": "IC",
+     "activity": "Perform greasing in the suspension tube at the NDE side of the TM and ensure the quantity of grease is verified. (Grease: Servo plex SHC-120) (ELRS/TC/0034(Rev.4) dt. 21.7.08.)",
+     "standard": null
+    }
+   ]
+  },
+  {
+   "code": "BUFFERS",
+   "code_is_printed": false,
+   "name": "BUFFERS",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check buffers for any crack visually of the flange and intactness of foundation bolts, check nuts and split pins (4 nos. each).",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Liberally apply general purpose grease to the face of the buffers at the ends of the Locomotive. Also smear grease on the buffer head plunger.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Also Check Side Buffer Rotation around its axis. Ask to change if found defective",
+     "standard": null
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure MPT of buffers for any cracks. (MP.IB.LD.01.01.23 Rev.-01) Dt. 25.06.26)",
+     "standard": null
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "To measure buffer height. (1100 +05/-70)mm Ref: G76 Manual for CBC",
+     "standard": null
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "kind": "group",
+     "key": "BUF_LEN",
+     "activity": "To measure buffer lenth (IA/IB/IC) (615 to 635mm) (RDSO/TC/0142, Rev. ‘1’ dt.-18.09.23)",
+     "standard": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "CAB -1 - LP Side",
+     "standard": null,
+     "parent": "BUF_LEN",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "CAB -1 - ALP Side",
+     "standard": null,
+     "parent": "BUF_LEN",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "CAB-2 - LP Side",
+     "standard": null,
+     "parent": "BUF_LEN",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "CAB-2 - ALP Side",
+     "standard": null,
+     "parent": "BUF_LEN",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    }
+   ]
+  },
+  {
+   "code": "BOGIE_FRAME",
+   "code_is_printed": false,
+   "name": "BOGIE FRAME",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Examine the bogie frame, transom beam & yaw damper base for signs of crack/damage.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Examine all bogies mounted equipment’s (Including earthing straps) for signs of damage and security of fastening, Use magnifying glass wherever necessary.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Inspect the rubber bumps for damage deterioration. Replace if required.",
+     "standard": null
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Inspect the brake rigging rotation points and component contact surfaces. Rectify any faults found.",
+     "standard": null
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure availability & condition of double safety sling in crosswise position of 8mm Dia, 1100mm long, to be present on brake lever.",
+     "standard": null
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Inspect the bogie body safety pin eyehole at the bogie frame for wear or cracks.",
+     "standard": null
+    },
+    {
+     "sr": "7",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure availability & condition of safety sling on middle wheel brake hanger levers & on all tie bars. (RDSO/2009/EL/M S/0381 dated 7-9-09 and RDSO letter EL/3.1.35/2(3 phase) dated 20-10-11*)",
+     "standard": null
+    }
+   ]
+  },
+  {
+   "code": "CBC",
+   "code_is_printed": false,
+   "name": "CBC",
+   "page": 4,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check intactness and functioning of CBC operating handle. Check availability of operating handle feather key. Check visually the striker casting of CBC assembly for any cracks and damage.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Check the knuckles, Knuckle pin hole, & clevis pin hole against crack by MPT",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Check the intactness of the CBC bottom support plate bolts. Ensure yoke pin support for any crack and bolt tightness. (RDSO/2017/EL/TC/0142(Rev. ‘1’) Dt.18.09.23).",
+     "standard": null
+    },
+    {
+     "sr": "4",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Check for working of CBC, Lock and unlock it, locking arrangement. Working of CBC locking key to be ensured during every inspection schedule",
+     "standard": null
+    },
+    {
+     "sr": "5",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Check gap between striker and coupler horn for Draft gear slackness. It shouldn’t be more than 25mm (G76 Manual). Also Check gap between Draft gear and loco body.",
+     "standard": null
+    },
+    {
+     "sr": "6",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Check working of lock lifter not to obstruct locking pin. Check Locking pin diameter and its condition.",
+     "standard": null
+    },
+    {
+     "sr": "7",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Provide Locking arrangement on top of Knuckle pin and clevis pin. Check availability of strap lock below knuckle pin. Also provide guide plate in front of lock lifter assembly and weld lock lift plate with hook below. (Local Modification)",
+     "standard": null
+    },
+    {
+     "sr": "8",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Check knuckle and guard arm distance by Gauge No. 2 & 1 (130-135 mm, GO- NO GO gauge). And check Knuckle stretch and nose wear by Gauge No. 3 (GO-NO GO Gauge).",
+     "standard": null
+    },
+    {
+     "sr": "9",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "To test the effectiveness of the anti-creep mechanism, insert a bar between the lock and the knuckle tail, pull the lock leg backward, and simultaneously insert a screwdriver to force the lock lever upward; the coupler should not open.",
+     "standard": null
+    },
+    {
+     "sr": "10",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Ensure No grease or oil used in the surface of coupler. Strictly Do not apply grease on parts like lock, lock lift assembly, and knuckle",
+     "standard": null
+    },
+    {
+     "sr": "11",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Ensure availability of Knuckle pin bottom safety pin and split pin with washer.",
+     "standard": null
+    },
+    {
+     "sr": "12",
+     "sch": null,
+     "kind": "group",
+     "key": "CBC_HTYPE",
+     "activity": "For H type CBC Coupler AAR type “H” (WAP7) Maintain CBC as per below schedule: - CBC Schedule",
+     "standard": null,
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "1",
+     "sch": null,
+     "activity": "Visual inspection of coupler head & knuckle for damage",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "2",
+     "sch": null,
+     "activity": "Check coupler operating mechanism for damage, loose bolts etc.",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "3",
+     "sch": null,
+     "activity": "Greasing of glide rod of coupler operating mechanism.",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "4",
+     "sch": null,
+     "activity": "Checking of tell-tale recess for ensuring proper coupling.",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "5",
+     "sch": null,
+     "activity": "Inspection of coupler carrier/ supporting device and its springs for cracks and breakage.",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "6",
+     "sch": null,
+     "activity": "Inspection of loose/ broke/ missing nuts and bolts of coupler pin support plate and draft gear support plate.",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "7",
+     "sch": null,
+     "activity": "Inspect coupler assembly by Gauges-> I. Checking of knuckle contour by ‘CONTOUR MAINTENANCE GAUGE/ KNUCKLE PROFILE GAUGE’. II. Checking of free slack in the contour or wear of knuckle by ‘CONTOUR CONDEMNING LIMIT GAUGE’. III. Checking of distortion of aligning wing pocket and guard arm by and ‘ALIGNING WING LIMIT GAUGE GUARD ARM DISTORTION GAUGE’. IV. Checking of vertical height of aligning wing pocket ad guard arm by ‘VERTICAL HEIGHT ALIGNING WING POCKET AND GUARD ARM GAUGE (GO)’. V. Wear of aligning wing pocket and guard arm to be checked by ‘VERTICAL HEIGHT CONDEMNING LIMIT ALIGNING WING POCKET AND GUARD ARM GAUGE (NO-GO)’. VI. Checking of knuckle nose wear and stretch limit by ‘KNUCKLE NOSE WEAR AND STRETCH LIMIT GAUGE’.",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "8",
+     "sch": null,
+     "activity": "Inspect of anti-creep protection.",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "9",
+     "sch": null,
+     "activity": "Checking of proper locking.",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "10",
+     "sch": null,
+     "activity": "Clean & Check functional operation of CBC coupler.",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": "11",
+     "sch": null,
+     "activity": "Checking of operation of coupler operating mechanism.",
+     "parent": "CBC_HTYPE",
+     "reading_of_serial": "12",
+     "held_from_runtime": true,
+     "held_reason": "WAP7-only content (printed heading: 'For H type CBC Coupler AAR type “H” (WAP7)'). Minor Inspection applicability is technology-level and has no locomotive-model dimension, so seeding it would show WAP7 work to WAG-9. User decision 2026-09-19."
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "kind": "group",
+     "key": "CBC_PLATE",
+     "activity": "PLATE THICKNESS (Ref: - As per G-76 manual for CBC)",
+     "standard": null,
+     "page": 5
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "SHANK WEAR PLATE (New 6mm, Condemn- 1mm) - CAB 1",
+     "standard": null,
+     "parent": "CBC_PLATE",
+     "reading_of_serial": null,
+     "page": 5
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "SHANK WEAR PLATE (New 6mm, Condemn- 1mm) - CAB 2",
+     "standard": null,
+     "parent": "CBC_PLATE",
+     "reading_of_serial": null,
+     "page": 5
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "STRIKER WEAR PLATE (New 8mm, Condemn- 2mm) - CAB 1",
+     "standard": null,
+     "parent": "CBC_PLATE",
+     "reading_of_serial": null,
+     "page": 5
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "STRIKER WEAR PLATE (New 8mm, Condemn- 2mm) - CAB 2",
+     "standard": null,
+     "parent": "CBC_PLATE",
+     "reading_of_serial": null,
+     "page": 5
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "LOCKING PIN DIAMETER (New 16mm) - CAB 1",
+     "standard": null,
+     "parent": "CBC_PLATE",
+     "reading_of_serial": null,
+     "page": 5
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "LOCKING PIN DIAMETER (New 16mm) - CAB 2",
+     "standard": null,
+     "parent": "CBC_PLATE",
+     "reading_of_serial": null,
+     "page": 5
+    }
+   ]
+  },
+  {
+   "code": "SCREW_COUPLING",
+   "code_is_printed": false,
+   "name": "SCREW COUPLING",
+   "page": 5,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check and visual inspection of transition screw coupling for any crack and damage.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure working of Transition Coupling. Also Ensure Screw coupling hook availability in both cab cattle guard, if not available provide.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure Screw coupling thread condition by Thread/ Pitch wear Gauge, and condition of shackle by Short & Long Shackle Gauge (GO- NOGO).",
+     "standard": null
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure MPT of screw coupling.",
+     "standard": null
+    },
+    {
+     "sr": "5.",
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "kind": "group",
+     "key": "SC_DSHACKLE",
+     "activity": "Measure D Shackle & Note Coupling Number: - (Condemn-39.5)mm",
+     "standard": null
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "CAB-1 - D Shackle",
+     "standard": null,
+     "parent": "SC_DSHACKLE",
+     "reading_of_serial": "5."
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "CAB-1 - Coupling Number",
+     "standard": null,
+     "parent": "SC_DSHACKLE",
+     "reading_of_serial": "5."
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "CAB-2 - D Shackle",
+     "standard": null,
+     "parent": "SC_DSHACKLE",
+     "reading_of_serial": "5."
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "CAB-2 - Coupling Number",
+     "standard": null,
+     "parent": "SC_DSHACKLE",
+     "reading_of_serial": "5."
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Spare Coupling - D Shackle",
+     "standard": null,
+     "parent": "SC_DSHACKLE",
+     "reading_of_serial": "5."
+    },
+    {
+     "sr": null,
+     "sch": null,
+     "sch_derived": "IA/IB/IC",
+     "applicability_source": "approved_blank_cell_rule",
+     "derived_rule": "Blank Schedule cell = all Minor schedules (approved business rule for the M4-HR performa, user decision 2026-09-19). The document prints no Sch. for this row; the runtime variants come from this rule, not from the source.",
+     "activity": "Spare Coupling - Coupling Number",
+     "standard": null,
+     "parent": "SC_DSHACKLE",
+     "reading_of_serial": "5."
+    }
+   ]
+  },
+  {
+   "code": "DRAFT_GEAR",
+   "code_is_printed": false,
+   "name": "DRAFT GEAR",
+   "page": 6,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check the draft gear support plate bolts for looseness, broken and damage condition.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of the draft gear and yoke.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check the gap between the striker and the coupler horn for draft gear slackness. This should not exceed 25 mm (G76 manual). Also, check the gap between the draft gear and the loco body.",
+     "standard": null
+    }
+   ]
+  },
+  {
+   "code": "RAIL_GUARD_AND_CATTLE_GUARD",
+   "code_is_printed": false,
+   "name": "RAIL GUARD AND CATTLE GUARD",
+   "page": 6,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check for any damage/bend/breakage in rail guard and cattle guard. Change, if required.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check and adjust clearances of rail guard from rail level.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check cattle guard fasteners for breakage",
+     "standard": null
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check cattle guard base and repair/change as required.",
+     "standard": null
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check tightness of all foundation bolts of cattle guard and Rail Guard.",
+     "standard": null
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "kind": "group",
+     "key": "RG_HEIGHT",
+     "activity": "Check, measure & adjust, the Rail Guard height, if necessary. (102- 119 mm) (RDSO EL/3.1.35/2 Dt. 25.02.2005) for WAG9 & WAP7",
+     "standard": null,
+     "applicability_source": "printed_on_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "CAB-1 - LP Side",
+     "standard": null,
+     "parent": "RG_HEIGHT",
+     "reading_of_serial": "6",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "CAB-1 - ALP Side",
+     "standard": null,
+     "parent": "RG_HEIGHT",
+     "reading_of_serial": "6",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "CAB-2 - LP Side",
+     "standard": null,
+     "parent": "RG_HEIGHT",
+     "reading_of_serial": "6",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "CAB-2 - ALP Side",
+     "standard": null,
+     "parent": "RG_HEIGHT",
+     "reading_of_serial": "6",
+     "applicability_source": "inherited_from_parent_row"
+    }
+   ]
+  },
+  {
+   "code": "BREAK_RIGGING",
+   "code_is_printed": false,
+   "name": "BREAK RIGGING",
+   "page": 7,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check the brake rigging for loose, damaged or worn out parts. Rectify as required.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of the slack adjuster dowel pin, equalizer cotter pin and bush, and the cotter pin and washer of the brake hanger lever.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure availability of all slack adjuster’s dowel pin, equalizer cutter pin and presence of bush. Also Ensure condition of brake hanger lever’s pin cutter and washer.",
+     "standard": null
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure availability of J Bracket of Palm pull rod and presence of gap between j bracket and palm pull rod.",
+     "standard": null
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check the fitment of foundation bolts for brake cylinder",
+     "standard": null
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure proper operation of the brake cylinder and rectify any leakage at minimum reduction (A-9) brake. Check the availability of sleeve washers, keeper pins, etc. Apply oil to the brake hanger lever equalizer cross plate and brake shoe locations, and grease the guide plates and cylinder stroke.",
+     "standard": null
+    },
+    {
+     "sr": "7",
+     "sch": "IA/IB/IC",
+     "activity": "Inspect the brake blocks for wear. If it is below the minimum limit, replace the complete locomotive set brake block.",
+     "standard": null
+    },
+    {
+     "sr": "8",
+     "sch": "IA/IB/IC",
+     "activity": "Check the brake block cutter pin (key) security. Also Maintain 10mm gap between Brake Block and Wheel",
+     "standard": null
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "kind": "group",
+     "key": "BR_STROKE",
+     "activity": "Maintain Brake Cylinder Piston stroke (107 -117 mm): IA/IB/IC",
+     "standard": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "B/cyl-1",
+     "standard": null,
+     "parent": "BR_STROKE",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "B/cyl-2",
+     "standard": null,
+     "parent": "BR_STROKE",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "B/cyl-3",
+     "standard": null,
+     "parent": "BR_STROKE",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "B/cyl-4",
+     "standard": null,
+     "parent": "BR_STROKE",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "B/cyl-5",
+     "standard": null,
+     "parent": "BR_STROKE",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "B/cyl-6",
+     "standard": null,
+     "parent": "BR_STROKE",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "B/cyl-7",
+     "standard": null,
+     "parent": "BR_STROKE",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "B/cyl-8",
+     "standard": null,
+     "parent": "BR_STROKE",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    }
+   ]
+  },
+  {
+   "code": "HAND_BREAK",
+   "code_is_printed": false,
+   "name": "HAND BREAK",
+   "page": 7,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Clean the hand brake parts and check for tightness of bolts.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Lubricate Hand Brake chain, D shackle and pulley inside machine room and outside and adjust as necessary.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check and ensure its working.",
+     "standard": null
+    }
+   ]
+  },
+  {
+   "code": "DAMPER_AND_SPHERIBLOCKS",
+   "code_is_printed": false,
+   "name": "DAMPER AND SPHERIBLOCKS",
+   "page": 8,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Examine different types of dampers for oil leakage and intactness of fasteners and end fittings.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Proper torque of all fasteners related to suspension arrangement and mounting of equipment’s in underframe.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of various Spheri-block in the primary and secondary suspension arrangement and of various equipment mounted in the underframe like axle guide link, TM and its support arm, gear case support arm for their healthiness and replacement, if necessary. (Axle guide spheri-blocks to be replaced if rubber crack is more than 270 degrees. Torque arm spheri-blocks to be replaced if rubber crack is more than 180 degrees.) (RDSO/2017/EL/TC/0142(Rev. ‘1’) Dt.18.09.23)",
+     "standard": null
+    }
+   ]
+  },
+  {
+   "code": "SANDER",
+   "code_is_printed": false,
+   "name": "SANDER",
+   "page": 9,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Inspect the sand box lid seals for wear or damage. Replace if required.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Visually check the condition and alignment of sanding pipes. Check exhaust nozzle for wears or damage. Replace if necessary. Check the foundation bolt of the sander nozzle",
+     "standard": null
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check Sandbox foundation bolts hole for ovality to avoid falling on line",
+     "standard": null
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Refill Dry sand in all sand boxes.",
+     "standard": null
+    }
+   ]
+  },
+  {
+   "code": "TRACTION_BAR",
+   "code_is_printed": false,
+   "name": "TRACTION BAR",
+   "page": 10,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Examine the traction link assembly for signs of damage. Any defective item should be removed and Check the push /pull rod pivot heads for any damage.",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check the fastener at the traction ends and those retaining the traction rod for security. If a fastener is loose, it must be renewed and tightened to the specified torque. Ensure intactness of the locking plate.",
+     "standard": null
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "MPT of traction bar at end (flange) portion & V-Ring housing flange.",
+     "standard": null
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Inspect the safety slings, pins and R clips for wear and damage.",
+     "standard": null
+    },
+    {
+     "sr": "7",
+     "sch": "IA/IB/IC",
+     "activity": "Check Aclathan / Vulkollon ring against any crack or shifting.",
+     "standard": null
+    }
+   ]
+  },
+  {
+   "code": "GEAR_CASE_OILING",
+   "code_is_printed": false,
+   "name": "GEAR CASE (OILING)",
+   "page": 11,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Externally clean the gear case & its gauge glass. Inspect for any signs of oil leakage and any external hits/ damage. Verify integrity of gauge glass protective cover. Clean Gear Case Breather caps & ensure its proper assembly as per drawing. Also enlarge inside cap hole to 8mm. (CELE Sir instruction)",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check for intactness of all fasteners of gear case. Check for any breakage of the bolt and replace. Tighten all gear case fasteners at prescribed torque.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure intactness of the drain plug along with its sealing. Check its tightness. Ensure intactness of oil gauge glass and availability its safety cover.",
+     "standard": null
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure checking of gear case oil metal content in Lab. (limit less than 12000 ppm RDSO/SMI/0324, Rev.-1 Dt.-18.05.26)",
+     "standard": null
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check the oil level in the gear case and fill to the requirement with Servosyn gear 460 RR of IOC in loco on condition basis. (ELRS/TC/0034 (Rev.4) dt. 21-7-08).",
+     "standard": null
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "kind": "group",
+     "key": "GC_OIL",
+     "activity": "Check the oil level in the gauge glass and top up if required. Each TM gear case required to maintain with 6 LTR OIL level. (IA/IB/IC)",
+     "standard": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 1 - OIL FOUND",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 1 - OIL TOP UP",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 2 - OIL FOUND",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 2 - OIL TOP UP",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 3 - OIL FOUND",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 3 - OIL TOP UP",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 4 - OIL FOUND",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 4 - OIL TOP UP",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 5 - OIL FOUND",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 5 - OIL TOP UP",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 6 - OIL FOUND",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "TM No. 6 - OIL TOP UP",
+     "standard": null,
+     "parent": "GC_OIL",
+     "reading_of_serial": null,
+     "applicability_source": "printed_on_caption"
+    }
+   ]
+  },
+  {
+   "code": "AXLE_BOX_UST",
+   "code_is_printed": false,
+   "name": "AXLE BOX (UST)",
+   "page": 12,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IC",
+     "activity": "To untight and remove all axle dampers",
+     "standard": null
+    },
+    {
+     "sr": "2",
+     "sch": "IC",
+     "activity": "Disconnect the electrical cable from the earth return unit. Remove the earth return unit from the axle. Examine the bearings and rear sealing position for signs of grease leakage or deterioration.",
+     "standard": null
+    },
+    {
+     "sr": "3",
+     "sch": "IC",
+     "activity": "Open all axle box covers.",
+     "standard": null
+    },
+    {
+     "sr": "4",
+     "sch": "IC",
+     "activity": "To remove loose lip and open the clamping plate",
+     "standard": null
+    },
+    {
+     "sr": null,
+     "sch": "WAG9 IC / WAP7- 6 Month",
+     "activity": "Checking of grease metal content during schedules whenever grease available",
+     "standard": null,
+     "held_from_runtime": true,
+     "held_reason": "Printed applicability is model- and frequency-specific (WAG9 IC / WAP7 6 Month). '6 Month' is not a Minor schedule variant and must not be approximated by IC or any other variant. User decision 2026-09-19."
+    },
+    {
+     "sr": "5",
+     "sch": "WAG9 IC / WAP7- 6 Month",
+     "activity": "Check the axle for any cracks with the help of an ultrasonic flaw detector (UST). At the same time visual inspection should be done. (For Coaching loco WAP7 ensure UST after every 6 Month Ref.:- ELRS/TC/0047(2000) Rev-02) Dt.19.10.2015).",
+     "standard": null,
+     "held_from_runtime": true,
+     "held_reason": "Printed applicability is model- and frequency-specific (WAG9 IC / WAP7 6 Month). '6 Month' is not a Minor schedule variant and must not be approximated by IC or any other variant. User decision 2026-09-19."
+    },
+    {
+     "sr": "6",
+     "sch": "WAG9 IC / WAP7- 6 Month",
+     "activity": "Axle box greasing to be done, Grease quantity-> 80-100 gm. (In IC/ 150000 KMs whichever earlier. As per SMI 246 / TC 129) During UST.",
+     "standard": null,
+     "held_from_runtime": true,
+     "held_reason": "Printed applicability is model- and frequency-specific (WAG9 IC / WAP7 6 Month). '6 Month' is not a Minor schedule variant and must not be approximated by IC or any other variant. User decision 2026-09-19."
+    },
+    {
+     "sr": "7",
+     "sch": "IC",
+     "activity": "Assemble the clamping plate and loose lip with specified torque values.",
+     "standard": null
+    },
+    {
+     "sr": "8",
+     "sch": "IA/IB/IC",
+     "activity": "Check the intactness of axle box cover bolt. Ensure specified torqueing & also ensure availability & tightness of Axle Box back cover bolts. (During IA/IB it should be checked by Oiling staff)",
+     "standard": null
+    },
+    {
+     "sr": "9",
+     "sch": "IC",
+     "activity": "Ensure assembly of all axle dampers",
+     "standard": null
+    },
+    {
+     "sr": "10",
+     "sch": "IA/IB/IC",
+     "kind": "group",
+     "key": "AB_EARTH_BODY",
+     "activity": "Ensure the availability of earth return shunt on axle box to body. Check the earthing connection tightening torque 70Nm. (As per RDSO/2007/EL/SMI/248 Rev.’0’ dtd. 22.11.2007)",
+     "standard": null,
+     "applicability_source": "printed_on_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Axle Box No. 1",
+     "standard": null,
+     "parent": "AB_EARTH_BODY",
+     "reading_of_serial": "10",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Axle Box No. 6",
+     "standard": null,
+     "parent": "AB_EARTH_BODY",
+     "reading_of_serial": "10",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Axle Box No. 7",
+     "standard": null,
+     "parent": "AB_EARTH_BODY",
+     "reading_of_serial": "10",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Axle Box No. 12",
+     "standard": null,
+     "parent": "AB_EARTH_BODY",
+     "reading_of_serial": "10",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": "11",
+     "sch": "IA/IB/IC",
+     "kind": "group",
+     "key": "AB_EARTH_BOGIE",
+     "activity": "Ensure the availability of earth shunt on axle box to bogie.",
+     "standard": null,
+     "applicability_source": "printed_on_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Axle Box No. 2",
+     "standard": null,
+     "parent": "AB_EARTH_BOGIE",
+     "reading_of_serial": "11",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Axle Box No. 4",
+     "standard": null,
+     "parent": "AB_EARTH_BOGIE",
+     "reading_of_serial": "11",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Axle Box No. 5",
+     "standard": null,
+     "parent": "AB_EARTH_BOGIE",
+     "reading_of_serial": "11",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Axle Box No. 8",
+     "standard": null,
+     "parent": "AB_EARTH_BOGIE",
+     "reading_of_serial": "11",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Axle Box No. 9",
+     "standard": null,
+     "parent": "AB_EARTH_BOGIE",
+     "reading_of_serial": "11",
+     "applicability_source": "inherited_from_parent_row"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Axle Box No. 11",
+     "standard": null,
+     "parent": "AB_EARTH_BOGIE",
+     "reading_of_serial": "11",
+     "applicability_source": "inherited_from_parent_row"
+    }
+   ]
+  },
+  {
+   "code": "WHEEL_PROFILE_MEASUREMENT",
+   "code_is_printed": false,
+   "name": "WHEEL PROFILE MEASUREMENT",
+   "page": 13,
+   "checkpoints": [
+    {
+     "sr": "1.1",
+     "sch": "IA/IB/IC",
+     "activity": "Examine all the wheels visually for following defects. I. Cracks: if any, requires replacement. II. Flats: Length 40mm or more requires reprofiling. III. Cavities: Isolated cavities of length 15mm or more or multiple cavities of length 10mm or more and less than 50mm apart require re-profile/ replace. IV. Metal builds up Height 1mm. or above and length 50mm or more requires re-profiling. For length less than 50mm. V. Scoring and Grooving: Circumferentially around the wheel tread due to action of brake blocks require re-profile/ replacement. VI. Pround Metal: On outside rim (Limit- Max 6mm.)",
+     "standard": null,
+     "page": 13
+    },
+    {
+     "sr": "1.2",
+     "sch": "IA/IB/IC",
+     "kind": "group",
+     "key": "WP_TABLE",
+     "activity": "Measure and record the wheel diameters and tread profile. Take any corrective action if required. (Wheel Dia- MP.IB.BD.02.16.01 (Rev.01) Dt. 31.12.2009). Ref.: WAG9-> RDSO’s Tech. Circular no. ELRS/TC/0083 (Rev.”0”). WAP7-> RDSO Lt. No. SV.WAP7 Dt. 05.01.2012.",
+     "standard": null,
+     "applicability_source": "printed_on_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 1 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 1 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 1 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 1 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 1 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 2 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 2 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 2 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 2 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 2 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 3 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 3 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 3 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 3 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 3 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 4 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 4 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 4 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 4 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 4 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 5 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 5 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 5 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 5 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 5 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 6 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 6 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 6 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 6 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 6 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 7 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 7 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 7 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 7 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 7 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 8 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 8 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 8 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 8 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 8 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 9 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 9 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 9 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 9 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 9 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 10 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 10 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 10 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 10 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 10 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 11 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 11 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 11 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 11 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 11 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 12 - Root wear (Max. 6 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 12 - Flange Wear (Max. 3 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 12 - Tread (Max. 6.5 mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 12 - Wheel Diameter (New-1092 +5/-0mm) (Serv. Limit 1016mm)",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Wheel No. 12 - Wheel Dist [1596 (+3.0/-0.5 mm)] Ref.:- MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09",
+     "standard": null,
+     "parent": "WP_TABLE",
+     "reading_of_serial": "1.2",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": "1.4",
+     "sch": "IA/IB/IC",
+     "kind": "group",
+     "key": "BOGIE_CLEARANCE",
+     "activity": "Maintaining the vertical & Lateral clearances (Primary & Secondary). As per RDSO/TC/0082 Rev-1 dt. 17.09.15. [Printed on page 14 under the heading BOGIE CLEARANCE - PRIMARY & SECONDARY SUSPENSION LATERAL & VERTICAL CLEARANCE]",
+     "standard": null,
+     "applicability_source": "printed_on_row",
+     "page": 13
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 1 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 1 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 1 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 1 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 2 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 2 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 2 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 2 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 3 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 3 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 3 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 3 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 4 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 4 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 4 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 4 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 5 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 5 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 5 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 5 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 6 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 6 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 6 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-1 - Wheel No. 6 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 7 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 7 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 7 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 7 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 8 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 8 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 8 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 8 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 9 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 9 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 9 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 9 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 10 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 10 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 10 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 10 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 11 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 11 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 11 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 11 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 12 - Primary Clearance Vertical (27 to 45)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 12 - Primary Clearance Lateral (15 to 22)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 12 - Secondary Clearance Vertical (32 to 60)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Bogie-2 - Wheel No. 12 - Secondary Clearance Lateral (45 to 55)",
+     "standard": null,
+     "parent": "BOGIE_CLEARANCE",
+     "reading_of_serial": "1.4",
+     "applicability_source": "inherited_from_parent_row",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "ambiguities": [
+  {
+   "id": "M4HR-SPELLING-PRESERVED",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Printed spellings kept verbatim: 'To measure buffer lenth' (p2, length), 'VI. Pround Metal' (p13, Proud), headings 'BREAK RIGGING' and 'HAND BREAK' (brake), 'Vulkollon' (p10, Vulkollan), 'Servo plex SHC-120' (p1, Servoplex), 'Spheriblock' (p1) vs 'Spheri-block' (p8)."
+  },
+  {
+   "id": "M4HR-BUFFER-MPT-PARENS",
+   "equipment": "BUFFERS",
+   "severity": "info",
+   "text": "Row 4 prints unbalanced parentheses: '(MP.IB.LD.01.01.23 Rev.-01) Dt. 25.06.26)'. Kept as printed."
+  },
+  {
+   "id": "M4HR-BOGIE-FRAME-REF",
+   "equipment": "BOGIE_FRAME",
+   "severity": "info",
+   "text": "Row 7 prints 'RDSO/2009/EL/M S/0381' with an internal space, and a trailing asterisk on 'dated 20-10-11*' with no footnote printed anywhere on the page. Kept as printed."
+  },
+  {
+   "id": "M4HR-WHEEL-DIA-HEADER",
+   "equipment": "WHEEL_PROFILE_MEASUREMENT",
+   "severity": "info",
+   "text": "The wheel table header prints '(New-1092 +5/-0mm) (Serv. Limit1016mm' - no space before 1016mm and no closing parenthesis. Reading-field labels use 'Serv. Limit 1016mm)'; the exact printed header is recorded here."
+  },
+  {
+   "id": "M4HR-WHEEL-DIST-REF",
+   "equipment": "WHEEL_PROFILE_MEASUREMENT",
+   "severity": "info",
+   "text": "The same drawing is printed two ways in one document: 'MP.IB.BD.02.16.01 (Rev.01) Dt. 31.12.2009' in checkpoint 1.2 and 'MP.MI.BD.02.16.01 (Rev.1) Dt.31.12.09' in the Wheel Dist column header (IB vs MI). Both are kept where printed; neither is normalised."
+  },
+  {
+   "id": "M4HR-WHEEL-SET-SUBHEADING",
+   "equipment": "WHEEL_PROFILE_MEASUREMENT",
+   "severity": "info",
+   "text": "Page 13 prints the sub-heading 'D. WHEEL SET' above 1.1/1.2/1.4. The bare letter 'D' is not a source code and is not seeded as one; the equipment keeps the printed block heading 'WHEEL PROFILE MEASUREMENT'."
+  },
+  {
+   "id": "M4HR-AXLEBOX-PLACEHOLDERS",
+   "equipment": "AXLE_BOX_UST",
+   "severity": "info",
+   "text": "Rows 10/11 print the axle box positions with trailing hyphens ('Axle Box No. 2-') as value placeholders; the hyphens are layout, not part of the label."
+  },
+  {
+   "id": "M4HR-AXLEBOX-ROW-ORDER",
+   "equipment": "AXLE_BOX_UST",
+   "severity": "info",
+   "text": "The page 12 PDF text layer emits rows 10 and 11 before rows 1-9; the page image shows rows 1-9 in the main table and 10-11 in a second table beneath it. The image order is used."
+  },
+  {
+   "id": "M4HR-SCREW-CONDEMN",
+   "equipment": "SCREW_COUPLING",
+   "severity": "info",
+   "text": "Row 5 reads '(Condemn-39.5)mm' on the page image; the PDF text layer renders it '(Condemn39.5)mm' without the hyphen. The image reading is used."
+  },
+  {
+   "id": "M4HR-CBC-HTYPE-PAGEBREAK",
+   "equipment": "CBC",
+   "severity": "info",
+   "text": "The row 12 H-type sub-list runs across the page break: printed items 1-7 (with 7's gauge list starting) on page 4, the gauge items I-VI and items 8-11 on page 5."
+  }
+ ]
+}

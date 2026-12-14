@@ -1,0 +1,207 @@
+{
+  "source": {
+    "document": "M35TM.pdf",
+    "title_printed": "Inspection performa of M3TM",
+    "pages": 1,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-17",
+    "technology": "3_PHASE",
+    "schema_version": 2,
+    "method": "Visual transcription of the attached one-page scan. Printed content only; handwritten loco no., schedule, date, observations/remarks, names, signatures and the scanner watermark are excluded.",
+    "notes": [
+      "Two equipment slots (user decision 2026-09-17): 'TM 1, 2 & 3' and 'TM 4, 5 & 6', both with this identical performa; codes are synthetic (code_is_printed=false).",
+      "A. TRACTION MOTOR and B. TMDDS are non-editable group headings; Sch. labels are merged cells spanning A1-9 (IA/IB/ IC), A10-12 (IC) and B1-4 (IA/ IB/ IC).",
+      "Handwritten remarks (including 'Not fitted' on B), the TM 1,2,3 / TM 4,5,6 staff note, names and signatures are not seeded."
+    ]
+  },
+  "totals": {
+    "equipment": 2,
+    "optional_equipment": 0,
+    "templates": 2,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 32,
+    "template_common": 26,
+    "template_ic_specific": 6,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 0
+  },
+  "equipment": [
+    {
+      "source_code": "TM_1_2_3",
+      "code_is_printed": false,
+      "name": "TM 1, 2 & 3",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 16,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "TRACTION MOTOR",
+            "TMDDS"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 13,
+          "ic_specific": 3,
+          "resolved_checkpoints_by_variant": {
+            "IA": 13,
+            "IA0": 16,
+            "IB": 13,
+            "IC": 16,
+            "IC0": 16
+          },
+          "standards": [
+            "Checked",
+            "Cleaned",
+            "Done",
+            "Done & Sent",
+            "Ensured",
+            "No cracks",
+            "No ingress",
+            "Normal",
+            "Tight"
+          ],
+          "source_serial_numbers": [
+            "A",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "B",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "TM-SCAN-DAMAGED-WORDS",
+        "TM-B4-DATE",
+        "TM-SOURCE-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "TM_4_5_6",
+      "code_is_printed": false,
+      "name": "TM 4, 5 & 6",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 16,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "TRACTION MOTOR",
+            "TMDDS"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 13,
+          "ic_specific": 3,
+          "resolved_checkpoints_by_variant": {
+            "IA": 13,
+            "IA0": 16,
+            "IB": 13,
+            "IC": 16,
+            "IC0": 16
+          },
+          "standards": [
+            "Checked",
+            "Cleaned",
+            "Done",
+            "Done & Sent",
+            "Ensured",
+            "No cracks",
+            "No ingress",
+            "Normal",
+            "Tight"
+          ],
+          "source_serial_numbers": [
+            "A",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "B",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "TM-SCAN-DAMAGED-WORDS",
+        "TM-B4-DATE",
+        "TM-SOURCE-QUIRKS"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "TM-SCAN-DAMAGED-WORDS",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Scan-damaged printed words taken at their visually supported reading: A2 'Also' (scan 'Alsc'), A4 'not' (scan 'nct'), A7 'DE' (scan 'DF'), A12 'clean' (scan 'clea:'), B4 'LSTM'."
+    },
+    {
+      "id": "TM-B4-DATE",
+      "equipment": "*",
+      "severity": "warning",
+      "text": "B4 reference date is damaged in the scan ('Dt=01.:2.2023'); stored as 'Dt=01.12.2023', the reading the damaged glyph supports ('1' with a broken stem). Confirm against the paper original."
+    },
+    {
+      "id": "TM-SOURCE-QUIRKS",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Preserved as printed: A2 'superistructure)' (unbalanced parenthesis), A12 'acuumulated' and 'teeths', title 'Inspection performa of M3TM'."
+    }
+  ]
+}

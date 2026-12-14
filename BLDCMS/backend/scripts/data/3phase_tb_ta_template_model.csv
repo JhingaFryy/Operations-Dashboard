@@ -1,0 +1,125 @@
+group_key,group_source_note,source_sn,source_sub,checkpoint_text_verbatim,sub_readings_columns,stated_standard_or_range,unit,testing_time,staff,proposed_field_type,flags
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",1,,Time taken by CPA (Max 60 sec),,Max 60 sec,sec,5 min,3,number,"max stated, no min"
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",2,,Setting of CPA safety valve (8.5+-0.25 kg/cm2),,8.5 +/- 0.25,kg/cm2,5 min,3,numeric_range,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",3,,RS drop (0.70kg/cm2 in 5 min),PT1 Raise RS drop; PT2 Raise RS drop,0.70 kg/cm2 in 5 min,kg/cm2,20 min,3,numeric_range x2,two sub-readings PT1/PT2
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",4,,Check Setting of duplex check valve (5.0 +/- 0.10 kg/cm2),,5.0 +/- 0.10,kg/cm2,10 min,3,numeric_range,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",5,,Time taken by Both CP,Time taken by CP1 (max 7 min); Time taken by CP2 (max 7 min),max 7 min each,min,45 min,3,number x2,two sub-readings CP1/CP2
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",6,,Timing of CP to create pressure (8.0 to 9.0 kg/cm2) (KNORR - 40sec/SWIL -30sec/ELGI - 30sec),CP1; CP2,KNORR 40sec / SWIL 30sec / ELGI 30sec; pressure 8.0 to 9.0 kg/cm2,sec,5 min,3,number x2,standard varies by CP make - make not captured as a field in source
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",7,,"RGCP range (Cut in 8.00 kg/cm2 , Cut out 10.0 kg/cm2)",Cab1; Cab2,Cut in 8.00; Cut out 10.0,kg/cm2,5 min,3,numeric_range x4,cut-in and cut-out per cab = 4 readings
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",8,,Air Dryer working to be check.,,,,15 min,3,group,parent group header
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",8,a,Check cyclic operation of air drier (2 min for drying & re-generation),,2 min for drying & re-generation,,15 min,3,boolean,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",8,b,Check the colors of humidity indicator,,,,,3,text,no allowed colour list given in source - DO NOT invent options
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",8,c,"Position of the air dryer coc (13, 14 in service & 187 in isolated)",,"13, 14 in service & 187 in isolated",,,3,boolean,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",9,,Working of Auto drain valve,,,,2 min,3,boolean,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",10,,Operation time of Unloaded valve (apx. 12 sec),,approx. 12 sec,sec,,3,number,approximate - not a hard range
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",11,,Checking of MR safety valve (10.5 +/- 0.2 kg/cm2),,10.5 +/- 0.2,kg/cm2,2 min,3,numeric_range,source OCR shows l0.5 - read as 10.5
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",12,,Setting of CP safety valve (11.50 +/- 0.35 kg/cm2),,11.50 +/- 0.35,kg/cm2,,3,numeric_range,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",13,,Checking of BP drop in 5 min (Max. drop 0.15 kg/cm2),,Max. drop 0.15,kg/cm2,5 min,3,number,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",14,,Checking of FP drop in 5 min (Max. drop 0.7 kg/cm2),,Max. drop 0.7,kg/cm2,5 min,3,number,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",15,,Checking of MR drop in 15 min (Max. drop 1 kg/cm2),,Max. drop 1,kg/cm2,15 min,3,number,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",16,,Checking of CP capacity on 7.5mm test plate (Max. drop 0.7 kg/cm2),,Max. drop 0.7,kg/cm2,12 min,3,number,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",17,,Checking of FP capacity on 5.5mm test plate (Max. drop 0.5 kg/cm2),,Max. drop 0.5,kg/cm2,12 min,3,number,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",18,,"Position of isolating cock on pneumatic panel. (70, 74, 136 in open condition & 47 in close condition)",,"70, 74, 136 open & 47 close",,4 min,3,boolean,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",19,,Working of Panto Selection Switch,,,,10 min,3,boolean,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,,ITEM/POSITION,Cab1; Cab2,,,5 min,3,group,parent group header; all sub-items recorded per cab
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,a,BP Pressure (5+-0.1 kg/cm2),Cab1; Cab2,5 +/- 0.1,kg/cm2,5 min,3,numeric_range x2,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,b,FP Pressure (6+-0.2 kg/cm2),Cab1; Cab2,6 +/- 0.2,kg/cm2,5 min,3,numeric_range x2,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,c,BC pressure (SA9 : WAP-5 = 5.15 +/- 0.30 kg/cm2; WAP-7 = 3.5 +/- 0.20 kg/cm2; WAG-9 = 3.5 +/- 0.20 kg/cm2. A9 : WAP-5 = 5.15 +/- 0.30 kg/cm2; WAP-7 = 2.5 +/- 0.10 kg/cm2; WAG-9 = 2.5 +/- 0.10 kg/cm2),Cab1; Cab2,varies by loco model AND by SA9/A9,kg/cm2,5 min,3,numeric_range x4,CRITICAL: standard depends on loco model (WAP-5/WAP-7/WAG-9) which is NOT a template-level attribute; also two brake handles SA9 and A9
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,e,"Direct brake controller timing ( app- 8 sec Max, rel 10-15 sec)",Cab1; Cab2,apply 8 sec Max; release 10-15 sec,sec,2 min,3,number x4,"SOURCE ANOMALY: sub-item d. is absent in the document; sequence runs a,b,c,e"
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,f,"Auto brake controller timing ( app- sec Max, Rel sec) (WAP-5 : app 4 +/-1 sec, Rel 17.5 +/- 2.5 sec; WAP-7: app 7.5 +/- 1.5 sec, Rel 17.5 +/- 2.5 sec; WAG-9: apply 21 +/- 3 sec, Rel 52 +/- 7.5 sec)",Cab1; Cab2,varies by loco model,sec,15 min,3,number x4,"CRITICAL: standard depends on loco model, not template technology"
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,g,Emergency exhaust valve (below 2.5 kg/cm2),Cab1; Cab2,below 2.5,kg/cm2,2 min,3,numeric_range x2,source repeats the line twice
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,h,Sanders ( Forward/Reverse),Cab1; Cab2,,,5 min,3,boolean x2,forward and reverse may need separate fields - not explicit
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,i,Panto raising/ Lowering time (06-10sec),Cab1; Cab2,06-10 sec,sec,5 min,3,number,raising and lowering may need separate fields - not explicit
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,j,Check working of PTDC,Cab1; Cab2,,,10 min,3,boolean x2,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,k,Check working of SOAEB,Cab1; Cab2,,,,3,boolean x2,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,l,Checking of spray water on L/0 glass,Cab1; Cab2,,,,3,boolean x2,L/0 likely L/O (look-out) glass - OCR ambiguity
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,m,Checking Dummy of BP/FP pipe,Cab1; Cab2,,,5 min,3,boolean x2,
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",20,n,"Working of parking brake (6 +/- 0.15 kg/cm2) WAG9/WAP7 Wheel/No. -2, 6, 7, 11",Cab1; Cab2,6 +/- 0.15,kg/cm2,,3,numeric_range x2,"wheel numbers 2,6,7,11 specific to WAG9/WAP7"
+BLOCK_1,"Source table 1 (p1-2, SN 1-21) - untitled in source",21,,AIR FLOW,,,,30 min,3,text,no standard/unit stated in source
+BLOCK_2,"Source readings grid (p2) - untitled, has STANDARD VALUE column",,,TMB1 / TMB2 readings,TMB1; TMB2,TMB- 12.0,,,,number x2,standard values listed in a STANDARD VALUE column
+BLOCK_2,"Source readings grid (p2) - untitled, has STANDARD VALUE column",,,MRB1 / MRB2 readings,MRB1; MRB2,MRB-3.0,,,,number x2,
+BLOCK_2,"Source readings grid (p2) - untitled, has STANDARD VALUE column",,,OCB1 / OCB2 readings (ONLY),OCB1; OCB2,OCB- 8.0,,,,number x2,source marks these blocks ONLY
+BLOCK_2,"Source readings grid (p2) - untitled, has STANDARD VALUE column",,,Sc.MRB1 / Sc.MRB2 readings (ONLY),Sc.MRB1; Sc.MRB2,ScMRB-12.0,,,,number x2,
+BLOCK_2,"Source readings grid (p2) - untitled, has STANDARD VALUE column",,,Sc.TMB1 / Sc.TMB2 readings (ONLY),Sc.TMB1; Sc.TMB2,ScTMB- 13.0,,,,number x2,
+BLOCK_2,"Source readings grid (p2) - untitled, has STANDARD VALUE column",,,TM readings,TM1; TM2; TM3; TM4; TM5; TM6,,,,,number x6,no standard value given for TM in this grid
+BLOCK_2,"Source readings grid (p2) - untitled, has STANDARD VALUE column",,,BUR readings,BUR 1; BUR 2; BUR 3,,,,,number x3,
+BLOCK_2,"Source readings grid (p2) - untitled, has STANDARD VALUE column",,,HOG1 readings,HOG1 (2-cell grid),,,,,number x2,grid shape ambiguous in source
+BLOCK_2,"Source readings grid (p2) - untitled, has STANDARD VALUE column",,,HOG2 readings,HOG2 (2-cell grid),,,,,number x2,grid shape ambiguous in source
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",1,,BA Voltage,Both Cab,,,10 min,3,number,no standard stated
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",2,,CHBA Voltage,Both Cab,,,10 min,3,number,no standard stated
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",3,,MCB 100 Voltage,Both Cab,,,10 min,3,number,no standard stated
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",4,,Energy consumed,,,,10 min,3,number,no unit stated
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",5,,Energy Regenerated,,,,10 min,3,number,no unit stated
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",6,,Total K.M.,,,K.M.,10 min,3,number,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",7,,VCB counting No./ Pressure in kg/cm2,,,kg/cm2,10 min,3,number x2,two distinct readings: count and pressure
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",8,,Working in Cooling Mode,,,,10 min,3,boolean,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",9,,Working of cooling fan ( churny fan),BUR 1; BUR 2; BUR 3,,,5 min,3,boolean x3,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",10,,MRB -1 Timer----- Seconds / MRB -2 Timer----- Seconds,MRB-1; MRB-2,,Seconds,5 min,3,number x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",11,,Working of all tube light in machine room,,,,8 min,3,boolean,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",12,,Status of sub system from SS-01 to SS-19 (It should be 00),,It should be 00,,,3,text,19 sub-systems - unclear whether one field or 19
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",13,,Match the OHE meter with DDS screen (should be same),,should be same,,,3,boolean,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",14,,Match the time of SPM with DDS screen (should be same),DDS Standard; DDS Actual; SPM Standard; SPM Actual,should be same,,2 min,3,text x4,source shows Standard/Actual pairs for DDS and SPM
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,,Working to be checked of,CAB1; CAB2,,,30 min,3,group,parent group header; all sub-items per cab
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,a,Marker light White,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,b,Marker light Red,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,c,CAB light,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,d,CAB fan,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,e,Driver desk & Instrument light,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,f,Auto flasher light by RS,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,g,Flasher light by BPFL (both main & standby),CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,h,Spot light,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,i,Head light,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,j,Speedometer,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,k,Monitor (DDS),CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,l,TE/TB meter,CAB1; CAB2,,,,3,boolean x2,source OCR shows 1. - read as l.
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,m,CAB heater,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,n,CAB AC,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,o,Horn (LP/ALP side),CAB1; CAB2,,,,3,boolean x2,source OCR shows Hom - read as Horn
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,p,Wiper (LP/ALP side),CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,q,Indication lamp,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,r,foot pedal switch (Vigilance/ Sanding / PVEF),CAB1; CAB2,,,,3,boolean x2,three switches listed - unclear if one field or three
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,s,VCU reset push button,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_3,"Source table 2 (p2-3, SN 1-15) - untitled in source",15,t,ZTEL,CAB1; CAB2,,,,3,boolean x2,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",1,,M.V.- 218 Contactor,,,,15 MIN,3,boolean,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",2,,M.V.- 126 Contactor,,,,15 MIN,3,boolean,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",3,,M.V. -130.1 Contactor,,,,15 MIN,3,boolean,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",4,,M.V. -136.4 Contactor,,,,15 MIN,3,boolean,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",5,,FDU unit set voltage at test point O +/- 50 mV,,0 +/- 50,mV,15 MIN,3,numeric_range,source shows letter O - read as zero
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",6,,Working of FDU by smoke to be checked the only one cab,,,,10 MIN,3,boolean,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",7,,Working of all the rotating switches in SB-1 Panel to be checked (it should be in normal position) Switch - Position: 152 - '0'; 154 - Normal; 160 - 'I'; 237.1 - 'I',152; 154; 160; 237.1,"152='0', 154=Normal, 160='I', 237.1='I'",,10 min,3,boolean x4,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",8,,(Note- if any motor changed direction to be checked),CP1; CP2; OCB1; OCB2; MRB1; MRB2; TMB1; TMB2; SCMRB1; SCMRB2; SCTMB1; SCTMB2,,,60 min,3,boolean x12,12 motors listed individually
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",9,,"Working of emergency push button. Observe : (Panto down, emergency brake applied, flasher working and check message on DDS both cab)",,,,2 min,3,boolean,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",10,,Working of cooling fan,SR1; SR2; CEL1; CEL2,,,12 min,3,boolean x4,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",11,,Regression through A9 & RS,,,,5 min,3,boolean,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",12,,Condition of silica gel of SR & TFP breather,,,,12 min,3,text,no allowed condition list given - DO NOT invent options
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",13,,Oil level of SR & TFP should in between Min & Max,SR-1; SR-2; TR-1; TR-2,between Min & Max,,,3,boolean x4,note source uses TR-1/TR-2 here though the text says TFP
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",14,,"Painting/ Sticker instruction in cab dead loco movement, schedule data etc. (OK/Not OK)",Cab1; Cab2,OK/Not OK,,,3,radio x2,explicit OK/Not OK options
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",15,,Test Function Earth Fault (Control ckt. Positive: Positive PCLH + Earth (89.7); Control ckt. Negative: Negative PCLH + Earth; AUX. Ckt.: Earth + 1117 in HB2 (89.2); 415/110: HB1 Earth + 1218 (89.5)),Control ckt Positive; Control ckt Negative; AUX Ckt; 415/110,reference node numbers 89.7 / 89.2 / 89.5,,15 min,3,number x4,unclear whether readings or pass/fail
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",16,,Performance of Oil pumps pressure. Measure the performance of the oil pumps of TFP and converter through the mic view and recorded (Prescribed 45% to 65%),SR-1; SR-2,45% to 65%,%,5 min,3,numeric_range x2,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",17,,Performance of BURs when one BUR is isolated. When any one BUR goes out then rest of the two BUR's should take the load of all the auxiliaries at ventilation level 3 of the loco.,BUR-1; BUR-2; BUR-3,OK/NOT OK,,30 min,3,radio x3,explicit OK/NOT OK options
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",18,,Temp value of TM as seen in Driver display,TM-1; TM-2; TM-3; TM-4; TM-5; TM-6,,,2 min,3,number x6,no unit stated - presumably temperature
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",19,,Take the traction both in forward & reverse direction and ensure 596 node appear on screen,,node 596 must appear,,20 min,3,boolean,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",20,,Brake test loco (OK/Not OK),,,,15 min,3,group,"parent group header; source presents 4 distinct dash-separated sub-checks bundled into one SN"
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",20,a,Are the bogies isolating cock in normal position,,OK/Not OK,,15 min,3,radio,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",20,b,Are the brake applied normally with independent air brake handle,,OK/Not OK,,15 min,3,radio,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",20,c,Is the Asst. Driver's emergency brake working,,OK/Not OK,,15 min,3,radio,
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",20,d,"As per Technical inst. No. WAG9/05/36 Dt-10/05/05 Loco should not move on 150 KN, but for 100KN for WAP5",,"OK/Not OK; 150 KN (WAG9/WAP7) / 100 KN (WAP5)",KN,15 min,3,radio,"CRITICAL: threshold varies by loco model - 150 KN for WAG9/WAP7, 100 KN for WAP5"
+BLOCK_4,"Source table 3 (p3-4, SN 1-21) - untitled in source",21,,Deficiency of shunt cable of BG & Body parts,,,,Bogie visually check 180 min,3,text,ONLY row whose testing-time cell explicitly says Bogie
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",1,,Availability of Safety Items,,,,5 min,3,group,parent group header
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",1,a,Woden Wedges 04 Nos.,,04 Nos.,Nos.,5 min,3,number,source spelling Woden - likely Wooden
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",1,b,Spare screw coupling,,,,5 min,3,boolean,
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",1,c,Spare BP/FP pipe,,,,5 min,3,boolean,
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",1,d,Fire extingusher and its exp date,,,,5 min,3,date,source spelling extingusher; needs presence + expiry date = possibly 2 fields
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",1,e,U-clamp,,,,5 min,3,boolean,
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",2,,Check Working of Hotel Load Convertor with testing kit,ALP; LP; CAB1 HOG1; CAB1 HOG2; CAB2 HOG1; CAB2 HOG2,,,60 min On load,3,number x6,grid: ALP/LP row plus per-cab HOG1/HOG2
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",3,,Check whether Hotel Load Convertor working by pressing BLHO without connecting the testing kit,,,,2 min,3,boolean,
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",4,,Simulation Mode,,,,50 min,3,boolean,
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",5,,Vigilance working from both cabs,,,,,3,boolean,
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",6,,160 kept on O ensure speed showing 14 KMPH,,14 KMPH,KMPH,,3,boolean,source shows O - read as zero
+BLOCK_5,"Source table 4 (p5, SN 1-7) - untitled in source",7,,FB cubical contactor air leakage Sound (8.1 & 8.2),,8.1 & 8.2,,,3,boolean,
+SIGNATURE,Signature blocks - not template fields,,,Pre testing technician - ELECTRICAL+ PNEUMATIC (1 signature line),,,,,,signature,OUT OF FIELD SCOPE - handled by existing signature architecture
+SIGNATURE,Signature blocks - not template fields,,,Pre testing technician - BOGIE (1 signature line),,,,,,signature,OUT OF FIELD SCOPE
+SIGNATURE,Signature blocks - not template fields,,,PRE TESTING JE/SSE,,,,,,signature,OUT OF FIELD SCOPE
+SIGNATURE,Signature blocks - not template fields,,,Final testing technician - ELECTRICAL+ PNEUMATIC (1 signature line),,,,,,signature,OUT OF FIELD SCOPE
+SIGNATURE,Signature blocks - not template fields,,,Final testing technician - BOGIE (1 signature line),,,,,,signature,OUT OF FIELD SCOPE
+SIGNATURE,Signature blocks - not template fields,,,FINAL TESTING JE/SSE,,,,,,signature,OUT OF FIELD SCOPE

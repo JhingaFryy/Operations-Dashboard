@@ -1,0 +1,2115 @@
+{
+  "performa_family": "ELECTRIC_TESTING",
+  "technology": "3_PHASE",
+  "template_code": "3PH-ELEC-TBTA",
+  "template_name": "Electric Testing",
+  "section_id": 18,
+  "section_name": "SHIFT",
+  "equipment_id": null,
+  "source_document": "ELECTRIC TESING.pdf",
+  "transcription_version": "v1",
+  "workflow_stage_types": [
+    "TEST_BEFORE",
+    "TEST_AFTER"
+  ],
+  "schedule_family": "MINOR",
+  "schedule_variants": [
+    "IA",
+    "IA0",
+    "IB",
+    "IC",
+    "IC0"
+  ],
+  "source_sn_rows": {
+    "table_1": 15,
+    "table_2": 20,
+    "table_3": 7,
+    "total": 42
+  },
+  "notes": [
+    "Template name spelling corrected from the source filename ('ELECTRIC TESING.pdf') and from the page heading, which prints 'Elecrtic Testing'.",
+    "ONE template mapped to BOTH stages. 'Pre Testing' / 'Final Testing' are the TEST_BEFORE and TEST_AFTER checksheets of this same template - one template_fields row yields one value in each. No pre/final field pair is created.",
+    "The document contains THREE separately numbered tables, each restarting at SN 1. They are kept as three groups so the printed SN numbering stays meaningful.",
+    "Labels are English-only: the source carries no Hindi text, so label_hi is null throughout."
+  ],
+  "groups": [
+    {
+      "group_key": "elec_t1",
+      "title_en": "Electric Testing - General Readings & Cab Checks",
+      "title_hi": null,
+      "source_section": "ELECTRIC TESING.pdf page 1, table 1 (SN 1-15)",
+      "loco_models": null
+    },
+    {
+      "group_key": "elec_t2",
+      "title_en": "Electric Testing - Contactors, Motors, Cooling & Brake Tests",
+      "title_hi": null,
+      "source_section": "ELECTRIC TESING.pdf pages 1-3, table 2 (SN 1-20)",
+      "loco_models": null
+    },
+    {
+      "group_key": "elec_t3",
+      "title_en": "Electric Testing - Safety, Hotel Load & Simulation Checks",
+      "title_hi": null,
+      "source_section": "ELECTRIC TESING.pdf page 3, table 3 (SN 1-7)",
+      "loco_models": null
+    }
+  ],
+  "fields": [
+    {
+      "field_key": "el_t1_sn01",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "BA Voltage",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 1,
+      "unit": "V"
+    },
+    {
+      "field_key": "el_t1_sn02",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "CHBA Voltage",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 2,
+      "unit": "V"
+    },
+    {
+      "field_key": "el_t1_sn03",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "MCB 100 Voltage",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 3,
+      "unit": "V"
+    },
+    {
+      "field_key": "el_t1_sn04",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "Energy consumed",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "field_key": "el_t1_sn05",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "Energy Regenerated",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "field_key": "el_t1_sn06",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "Total K.M.",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 6,
+      "unit": "km"
+    },
+    {
+      "field_key": "el_t1_sn07",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "VCB counting No./ Pressure in kg/cm2",
+      "label_hi": null,
+      "field_type": "text",
+      "required": true,
+      "display_order": 7,
+      "source_provenance": "ONE printed cell carries both the count and the pressure; the source does not separate them. Kept as one field. The existing 3PH-TBTA records this same VCB ambiguity."
+    },
+    {
+      "field_key": "el_t1_sn08",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "Working in Cooling Mode",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 8,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn09",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "Working of cooling fan ( churny fan)",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 9
+    },
+    {
+      "field_key": "el_t1_sn09_bur1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn09",
+      "label_en": "BUR 1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 10,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn09_bur2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn09",
+      "label_en": "BUR 2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 11,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn09_bur3",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn09",
+      "label_en": "BUR 3",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 12,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn10",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "MRB Timer",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 13,
+      "source_provenance": "Printed as two lines 'MRB -1 Timer----- Seconds' / 'MRB -2 Timer----- Seconds'."
+    },
+    {
+      "field_key": "el_t1_sn10_mrb1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn10",
+      "label_en": "MRB -1 Timer",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 14,
+      "unit": "Seconds"
+    },
+    {
+      "field_key": "el_t1_sn10_mrb2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn10",
+      "label_en": "MRB -2 Timer",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 15,
+      "unit": "Seconds"
+    },
+    {
+      "field_key": "el_t1_sn11",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "Working of all tube light in machine room",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 16,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn12",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "Status of sub system from SS-01 to SS-19",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 17,
+      "standard_value": "It should be 00",
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn13",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "Match the OHE meter with DDS screen",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 18,
+      "standard_value": "should be same",
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn14",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "Match the time of SPM with DDS screen",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 19,
+      "standard_value": "should be same",
+      "source_provenance": "Printed column pair Standard / Actual applies to both the DDS and SPM rows."
+    },
+    {
+      "field_key": "el_t1_sn14_dds",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn14",
+      "label_en": "DDS",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 20
+    },
+    {
+      "field_key": "el_t1_sn14_dds_standard",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn14_dds",
+      "label_en": "Standard",
+      "label_hi": null,
+      "field_type": "text",
+      "required": true,
+      "display_order": 21
+    },
+    {
+      "field_key": "el_t1_sn14_dds_actual",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn14_dds",
+      "label_en": "Actual",
+      "label_hi": null,
+      "field_type": "text",
+      "required": true,
+      "display_order": 22
+    },
+    {
+      "field_key": "el_t1_sn14_spm",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn14",
+      "label_en": "SPM",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 23
+    },
+    {
+      "field_key": "el_t1_sn14_spm_standard",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn14_spm",
+      "label_en": "Standard",
+      "label_hi": null,
+      "field_type": "text",
+      "required": true,
+      "display_order": 24
+    },
+    {
+      "field_key": "el_t1_sn14_spm_actual",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn14_spm",
+      "label_en": "Actual",
+      "label_hi": null,
+      "field_type": "text",
+      "required": true,
+      "display_order": 25
+    },
+    {
+      "field_key": "el_t1_sn15",
+      "group_key": "elec_t1",
+      "parent_key": null,
+      "label_en": "Working to be checked of",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 26,
+      "source_provenance": "Printed column pair CAB1 / CAB2 applies to every sub-item below."
+    },
+    {
+      "field_key": "el_t1_sn15a",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "a. Marker light White",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 27
+    },
+    {
+      "field_key": "el_t1_sn15a_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15a",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 28,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15a_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15a",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 29,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15b",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "b. Marker light Red",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 30
+    },
+    {
+      "field_key": "el_t1_sn15b_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15b",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 31,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15b_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15b",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 32,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15c",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "c. CAB light",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 33
+    },
+    {
+      "field_key": "el_t1_sn15c_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15c",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 34,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15c_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15c",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 35,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15d",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "d. CAB fan",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 36
+    },
+    {
+      "field_key": "el_t1_sn15d_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15d",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 37,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15d_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15d",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 38,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15e",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "e. Driver desk & Instrument light",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 39
+    },
+    {
+      "field_key": "el_t1_sn15e_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15e",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 40,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15e_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15e",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 41,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15f",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "f. Auto flasher light by RS",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 42
+    },
+    {
+      "field_key": "el_t1_sn15f_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15f",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 43,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15f_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15f",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 44,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15g",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "g. Flasher light by BPFL (both main & standby)",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 45
+    },
+    {
+      "field_key": "el_t1_sn15g_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15g",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 46,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15g_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15g",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 47,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15h",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "h. Spot light",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 48
+    },
+    {
+      "field_key": "el_t1_sn15h_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15h",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 49,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15h_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15h",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 50,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15i",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "i. Head light",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 51
+    },
+    {
+      "field_key": "el_t1_sn15i_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15i",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 52,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15i_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15i",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 53,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15j",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "j. Speedometer",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 54
+    },
+    {
+      "field_key": "el_t1_sn15j_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15j",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 55,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15j_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15j",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 56,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15k",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "k. Monitor (DDS)",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 57
+    },
+    {
+      "field_key": "el_t1_sn15k_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15k",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 58,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15k_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15k",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 59,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15l",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "l. TE/TB meter",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 60,
+      "source_provenance": "Source prints '1. TE/TB meter'; read as sub-item (l)."
+    },
+    {
+      "field_key": "el_t1_sn15l_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15l",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 61,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15l_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15l",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 62,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15m",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "m. CAB heater",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 63
+    },
+    {
+      "field_key": "el_t1_sn15m_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15m",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 64,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15m_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15m",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 65,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15n",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "n. CAB AC",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 66
+    },
+    {
+      "field_key": "el_t1_sn15n_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15n",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 67,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15n_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15n",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 68,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15o",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "o. Horn (LP/ALP side)",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 69,
+      "source_provenance": "Source prints 'Hom'; read as 'Horn'."
+    },
+    {
+      "field_key": "el_t1_sn15o_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15o",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 70,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15o_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15o",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 71,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15p",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "p. Wiper (LP/ALP side)",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 72
+    },
+    {
+      "field_key": "el_t1_sn15p_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15p",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 73,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15p_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15p",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 74,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15q",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "q. Indication lamp",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 75
+    },
+    {
+      "field_key": "el_t1_sn15q_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15q",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 76,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15q_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15q",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 77,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15r",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "r. foot pedal switch (Vigilance/ Sanding / PVEF)",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 78
+    },
+    {
+      "field_key": "el_t1_sn15r_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15r",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 79,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15r_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15r",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 80,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15s",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "s. VCU reset push button",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 81
+    },
+    {
+      "field_key": "el_t1_sn15s_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15s",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 82,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15s_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15s",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 83,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15t",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15",
+      "label_en": "t. ZTEL",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 84
+    },
+    {
+      "field_key": "el_t1_sn15t_cab1",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15t",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 85,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t1_sn15t_cab2",
+      "group_key": "elec_t1",
+      "parent_key": "el_t1_sn15t",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 86,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn01",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "M.V.- 218 Contactor",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 87,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn02",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "M.V.- 126 Contactor",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 88,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn03",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "M.V. -130.1 Contactor",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 89,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn04",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "M.V. -136.4 Contactor",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 90,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn05",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "FDU unit set voltage at test point",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 91,
+      "standard_value": "O +- 50 mV",
+      "unit": "mV"
+    },
+    {
+      "field_key": "el_t2_sn06",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Working of FDU by smoke to be checked the only one cab",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 92,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn07",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Working of all the rotating switches in SB-1 Panel to be checked",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 93,
+      "standard_value": "it should be in normal position - Switch/Position: 152 - '0'; 154 - Normal; 160 - '1'; 237.1 - '1'",
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "source_provenance": "ONE printed result cell covers all four switches; the switch/position list is the printed standard, not four separate cells."
+    },
+    {
+      "field_key": "el_t2_sn08",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Note- if any motor changed direction to be checked",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 94,
+      "source_provenance": "ONE tall printed cell spans all twelve motors. Split into one answer per motor because each is individually checkable - FLAGGED: the printed cell count says one."
+    },
+    {
+      "field_key": "el_t2_sn08_cp1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "CP1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 95,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_cp2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "CP2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 96,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_ocb1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "OCB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 97,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_ocb2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "OCB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 98,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_mrb1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "MRB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 99,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_mrb2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "MRB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 100,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_tmb1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "TMB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 101,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_tmb2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "TMB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 102,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_scmrb1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "SCMRB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 103,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_scmrb2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "SCMRB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 104,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_sctmb1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "SCTMB1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 105,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn08_sctmb2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn08",
+      "label_en": "SCTMB2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 106,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Source prints one cell for all 12 motors; split is an interpretation."
+    },
+    {
+      "field_key": "el_t2_sn09",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Working of emergency push button",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 107,
+      "standard_value": "Observe: Panto down, emergency brake applied, flasher working and check message on DDS both cab",
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn10",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Working of cooling fan",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 108
+    },
+    {
+      "field_key": "el_t2_sn10_sr1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn10",
+      "label_en": "SR1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 109,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "source_provenance": "Source prints 'SRI'/'CELI'; read as SR1/CEL1."
+    },
+    {
+      "field_key": "el_t2_sn10_sr2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn10",
+      "label_en": "SR2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 110,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn10_cel1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn10",
+      "label_en": "CEL1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 111,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "source_provenance": "Source prints 'SRI'/'CELI'; read as SR1/CEL1."
+    },
+    {
+      "field_key": "el_t2_sn10_cel2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn10",
+      "label_en": "CEL2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 112,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn11",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Regression through A9 & RS",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 113,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn12",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Condition of silica gel of SR & TFP breather",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 114,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn13",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Oil level of SR & TFP should in between Min & Max",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 115
+    },
+    {
+      "field_key": "el_t2_sn13_sr1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn13",
+      "label_en": "SR-1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 116,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn13_sr2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn13",
+      "label_en": "SR-2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 117,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn13_tr1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn13",
+      "label_en": "TR-1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 118,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn13_tr2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn13",
+      "label_en": "TR-2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 119,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn14",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Painting/ Sticker instruction in cab dead loco movement, schedule data etc.",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 120
+    },
+    {
+      "field_key": "el_t2_sn14_cab1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn14",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 121,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn14_cab2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn14",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 122,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn15",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Test Function Earth Fault",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 123,
+      "source_provenance": "Printed with an embedded reference sub-table; one result cell is printed for the row."
+    },
+    {
+      "field_key": "el_t2_sn15_ctrl",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn15",
+      "label_en": "Control ckt. Positive / Negative",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 124,
+      "standard_value": "Positive PCLH + Earth (89.7); Negative PCLH + Earth",
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Row printed as reference detail; one cell printed for the whole SN 15."
+    },
+    {
+      "field_key": "el_t2_sn15_aux",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn15",
+      "label_en": "AUX. Ckt.",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 125,
+      "standard_value": "Earth + 1117 in HB2 (89.2)",
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Row printed as reference detail; one cell printed for the whole SN 15."
+    },
+    {
+      "field_key": "el_t2_sn15_415",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn15",
+      "label_en": "415/110",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 126,
+      "standard_value": "HB1 Earth + 1218 (89.5)",
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "Row printed as reference detail; one cell printed for the whole SN 15."
+    },
+    {
+      "field_key": "el_t2_sn16",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Performance of Oil pumps pressure. Measure the performance of the oil pumps of TFP and converter through the mic view and recorded",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 127,
+      "standard_value": "Prescribed 45% to 65%"
+    },
+    {
+      "field_key": "el_t2_sn16_sr1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn16",
+      "label_en": "SR-1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 128,
+      "unit": "%"
+    },
+    {
+      "field_key": "el_t2_sn16_sr2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn16",
+      "label_en": "SR-2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 129,
+      "unit": "%"
+    },
+    {
+      "field_key": "el_t2_sn17",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Performance of BURs when one BUR is isolated. When any one BUR goes out then rest of the two BUR's should take the load of all the auxiliaries at ventilation level 3 of the loco.",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 130,
+      "source_provenance": "Source prints 'iosolated'; read as 'isolated'. Printed vocabulary 'OK/NOT OK'."
+    },
+    {
+      "field_key": "el_t2_sn17_bur1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn17",
+      "label_en": "BUR-1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 131,
+      "options": [
+        "OK",
+        "NOT OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn17_bur2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn17",
+      "label_en": "BUR-2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 132,
+      "options": [
+        "OK",
+        "NOT OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn17_bur3",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn17",
+      "label_en": "BUR-3",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 133,
+      "options": [
+        "OK",
+        "NOT OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn18",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Temp value of TM as seen in Driver display",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 134
+    },
+    {
+      "field_key": "el_t2_sn18_tm1",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn18",
+      "label_en": "TM-1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 135
+    },
+    {
+      "field_key": "el_t2_sn18_tm2",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn18",
+      "label_en": "TM-2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 136
+    },
+    {
+      "field_key": "el_t2_sn18_tm3",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn18",
+      "label_en": "TM-3",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 137
+    },
+    {
+      "field_key": "el_t2_sn18_tm4",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn18",
+      "label_en": "TM-4",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 138
+    },
+    {
+      "field_key": "el_t2_sn18_tm5",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn18",
+      "label_en": "TM-5",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 139
+    },
+    {
+      "field_key": "el_t2_sn18_tm6",
+      "group_key": "elec_t2",
+      "parent_key": "el_t2_sn18",
+      "label_en": "TM-6",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 140
+    },
+    {
+      "field_key": "el_t2_sn19",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Take the traction both in forward & reverse direction and ensure 596 node appear on screen",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 141,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t2_sn20",
+      "group_key": "elec_t2",
+      "parent_key": null,
+      "label_en": "Brake test loco",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 142,
+      "standard_value": "Are the bogies isolating cock in normal position; Are the brake applied normally with independent air brake handle; Is the Asst. Driver's emergency brake working; As per Technical inst. No. WAG9/05/36 Dt-10/05/05 Loco should not move on 150 KN, but for 100KN for WAP5",
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "source_provenance": "Printed vocabulary '(OK/Not OK)'. The four bullet checks share ONE printed result cell and are preserved as the printed standard."
+    },
+    {
+      "field_key": "el_t3_sn01",
+      "group_key": "elec_t3",
+      "parent_key": null,
+      "label_en": "Availability of Safety Items",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 143
+    },
+    {
+      "field_key": "el_t3_sn01a",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn01",
+      "label_en": "a. Wooden Wedges 04 Nos.",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 144,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "source_provenance": "Source prints 'Woden'; read as 'Wooden'."
+    },
+    {
+      "field_key": "el_t3_sn01b",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn01",
+      "label_en": "b. Spare screw coupling",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 145,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t3_sn01c",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn01",
+      "label_en": "c. Spare BP/FP pipe",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 146,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t3_sn01d",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn01",
+      "label_en": "d. Fire extinguisher and its exp date",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 147,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "source_provenance": "Source prints 'extingusher'."
+    },
+    {
+      "field_key": "el_t3_sn01e",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn01",
+      "label_en": "e. U-clamp",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 148,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t3_sn02",
+      "group_key": "elec_t3",
+      "parent_key": null,
+      "label_en": "Check Working of Hotel Load Convertor with testing kit",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 149,
+      "source_provenance": "Printed as a nested grid: an ALP / LP header above CAB1 and CAB2 blocks, each split into HOG1 / HOG2. How ALP/LP relates to the HOG cells is NOT recoverable from the document - FLAGGED. Transcribed as CAB x HOG only."
+    },
+    {
+      "field_key": "el_t3_sn02_cab1",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn02",
+      "label_en": "CAB1",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 150
+    },
+    {
+      "field_key": "el_t3_sn02_cab1_hog1",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn02_cab1",
+      "label_en": "HOG1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 151,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "ALP/LP header relationship to this cell is not printed."
+    },
+    {
+      "field_key": "el_t3_sn02_cab1_hog2",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn02_cab1",
+      "label_en": "HOG2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 152,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "ALP/LP header relationship to this cell is not printed."
+    },
+    {
+      "field_key": "el_t3_sn02_cab2",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn02",
+      "label_en": "CAB2",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 153
+    },
+    {
+      "field_key": "el_t3_sn02_cab2_hog1",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn02_cab2",
+      "label_en": "HOG1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 154,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "ALP/LP header relationship to this cell is not printed."
+    },
+    {
+      "field_key": "el_t3_sn02_cab2_hog2",
+      "group_key": "elec_t3",
+      "parent_key": "el_t3_sn02_cab2",
+      "label_en": "HOG2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 155,
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "uncertain": "ALP/LP header relationship to this cell is not printed."
+    },
+    {
+      "field_key": "el_t3_sn03",
+      "group_key": "elec_t3",
+      "parent_key": null,
+      "label_en": "Check whether Hotel Load Convertor working by pressing BLHO without connecting the testing kit",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 156,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t3_sn04",
+      "group_key": "elec_t3",
+      "parent_key": null,
+      "label_en": "Simulation Mode",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 157,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t3_sn05",
+      "group_key": "elec_t3",
+      "parent_key": null,
+      "label_en": "Vigilance working from both cabs",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 158,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t3_sn06",
+      "group_key": "elec_t3",
+      "parent_key": null,
+      "label_en": "160 kept on O ensure speed showing 14 KMPH",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 159,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "el_t3_sn07",
+      "group_key": "elec_t3",
+      "parent_key": null,
+      "label_en": "FB cubical contactor air leakage Sound (8.1 & 8.2)",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 160,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    }
+  ]
+}

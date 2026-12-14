@@ -1,0 +1,80 @@
+{
+  "library": "m1hr_pantograph_common_v1.json",
+  "section_code": "M1-HR",
+  "performa_order": [
+    "SCHUNK_WBL85HR",
+    "FTRTIL_LX3600",
+    "FTRTIL_LX3800",
+    "MERSEN_MPS_HR20",
+    "MINEL_HRP01_V5",
+    "HS_IR03_AM92",
+    "HS_IR01_AM12"
+  ],
+  "slots": [
+    {
+      "code": "HRPT_PT_1",
+      "name": "Pantograph PT-1"
+    },
+    {
+      "code": "HRPT_PT_2",
+      "name": "Pantograph PT-2"
+    }
+  ],
+  "technologies": [
+    {
+      "technology": "3_PHASE",
+      "template_prefix": "MINSP-M1HR-3PH",
+      "existing_slots": [
+        {
+          "code": "HRPT_PT_1",
+          "equipment_id": 87,
+          "display_order": 15,
+          "current_name": "HR Pantograph PT-1"
+        },
+        {
+          "code": "HRPT_PT_2",
+          "equipment_id": 88,
+          "display_order": 16,
+          "current_name": "HR Pantograph PT-2"
+        }
+      ],
+      "retire_templates": [
+        {
+          "id": 310,
+          "template_code": "MINSP-M1HR-3PH-HRPT_PT_1-FTRTIL_LX3600",
+          "version": 1
+        },
+        {
+          "id": 311,
+          "template_code": "MINSP-M1HR-3PH-HRPT_PT_1-SCHUNK_WBL85HR",
+          "version": 1
+        },
+        {
+          "id": 312,
+          "template_code": "MINSP-M1HR-3PH-HRPT_PT_2-FTRTIL_LX3600",
+          "version": 1
+        },
+        {
+          "id": 313,
+          "template_code": "MINSP-M1HR-3PH-HRPT_PT_2-SCHUNK_WBL85HR",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "technology": "CONVENTIONAL",
+      "template_prefix": "MINSP-M1HR-CONV",
+      "existing_equipment_count": 12,
+      "new_slots": [
+        {
+          "code": "HRPT_PT_1",
+          "display_order": 13
+        },
+        {
+          "code": "HRPT_PT_2",
+          "display_order": 14
+        }
+      ]
+    }
+  ]
+}

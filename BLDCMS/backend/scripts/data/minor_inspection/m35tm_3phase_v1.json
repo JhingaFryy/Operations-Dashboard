@@ -1,0 +1,185 @@
+{
+ "source": {
+  "document": "M35TM.pdf",
+  "title_printed": "Inspection performa of M3TM",
+  "pages": 1,
+  "transcription_version": 1,
+  "transcribed_on": "2026-09-17",
+  "technology": "3_PHASE",
+  "schema_version": 2,
+  "method": "Visual transcription of the attached one-page scan. Printed content only; handwritten loco no., schedule, date, observations/remarks, names, signatures and the scanner watermark are excluded.",
+  "notes": [
+   "Two equipment slots (user decision 2026-09-17): 'TM 1, 2 & 3' and 'TM 4, 5 & 6', both with this identical performa; codes are synthetic (code_is_printed=false).",
+   "A. TRACTION MOTOR and B. TMDDS are non-editable group headings; Sch. labels are merged cells spanning A1-9 (IA/IB/ IC), A10-12 (IC) and B1-4 (IA/ IB/ IC).",
+   "Handwritten remarks (including 'Not fitted' on B), the TM 1,2,3 / TM 4,5,6 staff note, names and signatures are not seeded."
+  ]
+ },
+ "shared_checkpoints": {
+  "M35TM": [
+   {
+    "sr": "A",
+    "sch": null,
+    "kind": "group",
+    "key": "TRACTION_MOTOR",
+    "standard": null,
+    "activity": "TRACTION MOTOR"
+   },
+   {
+    "sr": "1",
+    "sch": "IA/IB/ IC",
+    "activity": "Visual checking of Traction Motor for oil ingress in TM from gear case.",
+    "standard": "No ingress",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "2",
+    "sch": "IA/IB/ IC",
+    "activity": "Open TM junction box and check the tightness of connections. Also check for no water ingress in junction boxes located below superistructure) & on TM.",
+    "standard": "Normal",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "3",
+    "sch": "IA/IB/ IC",
+    "activity": "Check the tightness of NDE & DE end cover bolt.",
+    "standard": "Tight",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "4",
+    "sch": "IA/IB/ IC",
+    "activity": "Check traction power cables, speed sensor and temperature sensor cables are not chafed (rubbed) or damaged in anywhere.",
+    "standard": "Normal",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "5",
+    "sch": "IA/IB/ IC",
+    "activity": "Ensure for proper tightness of cable with cleat and tie up with cable tie for additional protection. Ensure proper fitment of rubber grommets.",
+    "standard": "Ensured",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "6",
+    "sch": "IA/IB/ IC",
+    "activity": "Check Connection of earthing cable with earthing screw and TM body.",
+    "standard": "Tight",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "7",
+    "sch": "IA/IB/ IC",
+    "activity": "Check for grease nipple on DE & NDE end frames. Ensure proper jali condition.",
+    "standard": "Ensured",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "8",
+    "sch": "IA/IB/ IC",
+    "activity": "Visual checking of holder plate lug and lab testing by DPT/MPT.",
+    "standard": "No cracks",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "9",
+    "sch": "IA/IB/ IC",
+    "activity": "Examine all traction motors for signs of damage, dents or other defects caused by ballast. Check air outlets are not obstructed in any way.",
+    "standard": "Checked",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "10",
+    "sch": "IC",
+    "activity": "Tightness of both end cover bolts of Traction Motor.",
+    "standard": "Done",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "11",
+    "sch": "IC",
+    "activity": "Greasing of both bearing and samples to send in M/Lab (every 6 months).",
+    "standard": "Done & Sent",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "12",
+    "sch": "IC",
+    "activity": "Ensure the condition of speed sensor gear teeth and clean the excess grease acuumulated on teeths also the tightness of sensor gear bolts (in every 6 months).",
+    "standard": "Ensured",
+    "parent": "TRACTION_MOTOR"
+   },
+   {
+    "sr": "B",
+    "sch": null,
+    "kind": "group",
+    "key": "TMDDS",
+    "standard": null,
+    "activity": "TMDDS"
+   },
+   {
+    "sr": "1",
+    "sch": "IA/ IB/ IC",
+    "activity": "Outside surface of the foot switch to be cleaned.",
+    "standard": "Cleaned",
+    "parent": "TMDDS"
+   },
+   {
+    "sr": "2",
+    "sch": "IA/ IB/ IC",
+    "activity": "Ensure free operation of foot switches.",
+    "standard": "Ensured",
+    "parent": "TMDDS"
+   },
+   {
+    "sr": "3",
+    "sch": "IA/ IB/ IC",
+    "activity": "Ensure the condition of the welded portion of the TM lifting lug adapter and its intactness.",
+    "standard": "Ensured",
+    "parent": "TMDDS"
+   },
+   {
+    "sr": "4",
+    "sch": "IA/ IB/ IC",
+    "activity": "Ensure glowing of LSTM with buzzer on driver cab.(MS-496 REV '0' Dt=01.12.2023)",
+    "standard": "Ensured",
+    "parent": "TMDDS"
+   }
+  ]
+ },
+ "equipment": [
+  {
+   "code": "TM_1_2_3",
+   "code_is_printed": false,
+   "name": "TM 1, 2 & 3",
+   "page": 1,
+   "checkpoints_ref": "M35TM"
+  },
+  {
+   "code": "TM_4_5_6",
+   "code_is_printed": false,
+   "name": "TM 4, 5 & 6",
+   "page": 1,
+   "checkpoints_ref": "M35TM"
+  }
+ ],
+ "ambiguities": [
+  {
+   "id": "TM-SCAN-DAMAGED-WORDS",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Scan-damaged printed words taken at their visually supported reading: A2 'Also' (scan 'Alsc'), A4 'not' (scan 'nct'), A7 'DE' (scan 'DF'), A12 'clean' (scan 'clea:'), B4 'LSTM'."
+  },
+  {
+   "id": "TM-B4-DATE",
+   "equipment": "*",
+   "severity": "warning",
+   "text": "B4 reference date is damaged in the scan ('Dt=01.:2.2023'); stored as 'Dt=01.12.2023', the reading the damaged glyph supports ('1' with a broken stem). Confirm against the paper original."
+  },
+  {
+   "id": "TM-SOURCE-QUIRKS",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Preserved as printed: A2 'superistructure)' (unbalanced parenthesis), A12 'acuumulated' and 'teeths', title 'Inspection performa of M3TM'."
+  }
+ ]
+}

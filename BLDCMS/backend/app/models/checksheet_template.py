@@ -1,0 +1,107 @@
+from sqlalchemy import Boolean, CheckConstraint, Column, DateTime, ForeignKey, Index, Integer, String, Text, UniqueConstraint, text
+from sqlalchemy.orm import relationship
+from sqlalchemy.sql import func
+
+from app.database.base import Base
+from app.models import minor_inspection  # noqa: F401 - registers MinorInspectionEquipment
+
+
+class ChecksheetTemplate(Base):
+    __tablename__ = "checksheet_templates"
+    __table_args__ = (
+        UniqueConstraint('template_code', 'version', name='uq_template_code_version'),
+        # migrations/028: a template is either a legacy-equipment template or a Minor Inspection
+        # equipment template, never both; and one active template per Minor Inspection equipment.
+        CheckConstraint(
+            'minor_inspection_equipment_id IS NULL OR equipment_id IS NULL',
+            name='chk_template_single_equipment_identity',
+        ),
+        # migrations/030: an equipment may have several alternative performas (templates), one
+        # active template per (equipment, performa variant).
+        Index(
+            'uq_template_active_minor_inspection_performa',
+            'minor_inspection_equipment_id',
+            text("COALESCE(minor_inspection_performa_variant, '')"),
+            unique=True,
+            postgresql_where=text('minor_inspection_equipment_id IS NOT NULL AND is_active IS TRUE'),
+            sqlite_where=text('minor_inspection_equipment_id IS NOT NULL AND is_active = 1'),
+        ),
+        CheckConstraint(
+            "minor_inspection_performa_variant IS NULL OR "
+            "(minor_inspection_equipment_id IS NOT NULL AND trim(minor_inspection_performa_variant) <> '')",
+            name='chk_template_performa_variant',
+        ),
+        UniqueConstraint('id', 'minor_inspection_equipment_id', name='uq_template_id_minor_inspection_equipment'),
+        # migrations/090: a DRAFT (being authored) or ARCHIVED template is never active, so no
+        # resolver - all of which already ignore inactive templates - can offer it to a technician.
+        CheckConstraint("lifecycle_status IN ('DRAFT', 'PUBLISHED', 'ARCHIVED')", name='chk_template_lifecycle_status'),
+        CheckConstraint("lifecycle_status = 'PUBLISHED' OR is_active IS NOT TRUE",
+                        name='chk_template_unpublished_is_inactive'),
+    )
+
+    id = Column(Integer, primary_key=True, index=True)
+
+    template_code = Column(String(50), nullable=False, index=True)
+
+    version = Column(Integer, nullable=False, default=1)
+
+    # Nullable as of Module 29.5: a template with equipment_id set is an ordinary
+    # equipment-specific template; a template with equipment_id NULL and section_id set is a
+    # section-level template (a Major direct checksheet such as M6-HR's, a Minor Inspection or
+    # TB/TA checksheet, or the M35-Aux common auxiliary info page). None of them is ever prepended
+    # to another template's fields - see checksheet_template_service._own_fields.
+    equipment_id = Column(Integer, ForeignKey("equipment.id"), nullable=True)
+
+    section_id = Column(Integer, ForeignKey("sections.id"), nullable=True)
+
+    technology = Column(String(20), nullable=False)
+
+    # Module 32: disambiguates multiple active templates that would otherwise share the same
+    # (equipment_id, technology) - e.g. Traction Motor's GC vs Overhaul checksheets. NULL for
+    # every template that doesn't need this (the overwhelming majority - resolution there is
+    # unchanged: equipment_id + technology alone is enough).
+    maintenance_type = Column(String(20), nullable=True)
+
+    # migrations/028: set only for a Minor Schedule Inspection equipment checksheet (the NEW
+    # directory - never the legacy `equipment` table). Mutually exclusive with equipment_id.
+    minor_inspection_equipment_id = Column(Integer, ForeignKey("minor_inspection_equipment.id"), nullable=True)
+    # migrations/030: which alternative performa of that equipment this template is (e.g.
+    # "FTRTIL LX3600 make HRPT"); NULL when the equipment has a single performa.
+    minor_inspection_performa_variant = Column(String(80), nullable=True)
+
+    template_name = Column(String(100), nullable=False)
+
+    description = Column(Text)
+
+    is_active = Column(Boolean, default=True)
+
+    created_at = Column(DateTime, server_default=func.now())
+
+    # migrations/090: DRAFT -> PUBLISHED -> ARCHIVED (see app/services/template_lifecycle_service.py).
+    # INACTIVE is not a status of its own: it is a PUBLISHED template whose is_active is false.
+    lifecycle_status = Column(String(16), nullable=False, default="PUBLISHED", server_default="PUBLISHED")
+    # The version this one was created from (POST /templates/{id}/versions); NULL otherwise.
+    previous_version_id = Column(Integer, ForeignKey("checksheet_templates.id"), nullable=True)
+    published_at = Column(DateTime, nullable=True)
+
+    @property
+    def is_source_controlled(self) -> bool:
+        """Generated by the Minor Inspection seed pipeline, so not editable through the admin API.
+
+        See app/services/source_controlled_templates.py - this is the same single-column rule,
+        exposed on the response so the UI does not have to infer it."""
+        return self.minor_inspection_equipment_id is not None
+
+    equipment = relationship("Equipment")
+    section = relationship("Section")
+    minor_inspection_equipment = relationship("MinorInspectionEquipment")
+    # migrations/031: instance metadata prompts of this performa (e.g. PT S.N.), in display order.
+    minor_inspection_instance_fields = relationship(
+        "MinorInspectionInstanceField", order_by="MinorInspectionInstanceField.display_order", viewonly=True
+    )
+
+    fields = relationship(
+        "TemplateField",
+        back_populates="template",
+        cascade="all, delete-orphan"
+    )

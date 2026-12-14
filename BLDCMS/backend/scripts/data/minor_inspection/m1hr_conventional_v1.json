@@ -1,0 +1,1124 @@
+{
+  "source": {
+    "document": "M1HR_Conventional.pdf",
+    "title_printed": "ELS/BL/M1HR - Check sheet for WAP4 for Inspection schedule",
+    "pages": 6,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-19",
+    "technology": "CONVENTIONAL",
+    "schema_version": 2,
+    "standard_column_printed": false,
+    "method": "Visual transcription of the six scanned pages. Printed content only; the printed columns are 'S N | Sch. | Scheduel Activities | Work done' - there is no Standard column, so every checkpoint carries standard null and is recorded as free text. Loco No., Sch:, Date:, the Work done answer column, Remarks, Staff name / Designation / Sign and SSE/JE Name / Sign are printed on the paper but are not seeded: identity, the answer itself and the supervisor signature are owned by the application (user decision D9, 2026-09-19).",
+    "notes": [
+      "Twelve equipment slots, one printed performa each; codes are synthetic (code_is_printed=false), approved as decision D8 (2026-09-19).",
+      "HT-1 and HT-2 print word-for-word identical activity text but different headings ('Reverser-1' vs 'Reverser-2', block titles 'HT-1 : Reverser & EPC' vs 'HT-2 : Reverser & EPC'). Decision D1 (2026-09-19): TWO separate checkpoint lists, never a shared definition, so the printed heading of each slot is preserved.",
+      "Driving Desk-1 and Driving Desk-2 likewise print identical rows 1-12 under different headings (BL-1/MP-1 vs BL-2/MP-2) and Desk-2 adds the TFVT group with row 13. Decision D2 (2026-09-19): TWO separate checkpoint lists.",
+      "Driving Desk-2's first group prints 'BL-2' on page 4 (with 'MP-2' below it). Decision D3 (2026-09-19): PDF source accepted as authoritative: BL-2.",
+      "Every blank Sch. cell in this document sits inside a visibly merged block and takes the label printed at the top of that block; nothing here is blank-and-independent, so the M4-HR approved_blank_cell_rule is NOT used and no row carries sch_derived. Rows that take a merged label carry applicability_source 'printed_on_merged_cell_above'. Merged spans: HT-1/HT-2 Reverser IA/IB/IC over 1-8 and IC over 9-12, EP Contactor IA/IB/IC over 13-19 and IC over 20-21; Driving Desk-1/-2 IA/IB/IC per group (1-4, 5-6, 7-8, 9, 10, 11-12, 13); page 5 IA/IB/IC per block (1-4, 5-8, 9-12, 13-14, 15-16, 17); TK PANEL IA/IB/IC over 1-6 and IC over 7-9; C118 IA/IB/IC over 9-10.",
+      "Page 5 numbers run continuously 1-17 across six different equipment, so HVSI-1 & 2 starts at serial 5, ZCPA at 9, ZPT at 13, TMDDS at 15 and Other programme Switches at 17. Preserved as printed; serials are never renumbered.",
+      "C118 prints S.No. 9 and 10 on page 6, so serial 9 appears twice on that page - once under TK PANEL and once under C118. Decision D5 (2026-09-19): preserve the printed serials; the merged IA/IB/IC cell printed on the C118 row 9 applies to both C118 rows.",
+      "Printed block headings for the page 5 and 6 slots are used as the equipment name with the printed trailing colon removed: 'Switch board:' -> 'Switch board', 'TK PANEL:' -> 'TK PANEL'. The headings 'HVSI-1 & 2', 'ZCPA', 'ZPT', 'TMDDS' and 'C118' are used exactly as printed.",
+      "The page 5 heading reads, verbatim and with the parenthesis never closed: 'Other programme Switches (HAD, HSM, HQOP-1, HQOP-2, HOBA, RTIS MCB, CAB AC Selection switch'. Decision D7 (2026-09-19): the page image reads 'CAB AC' (not 'CAB.AC') and the unclosed parenthesis is preserved. The heading is 91 characters, which cannot fit the generated template_name, so the equipment is named 'Other programme Switches' and the full printed heading is preserved here and in the ambiguities below.",
+      "No ui metadata: this performa prints no Standard column, so every checkpoint is seeded as free text and no dropdown is proposed for any row.",
+      "Pantograph is deliberately NOT part of this source: the WAP-4 pantograph performa is a separate design (PT-1 / PT-2 slots with a make selector) and is excluded from this seed."
+    ]
+  },
+  "equipment": [
+    {
+      "code": "HT_1",
+      "code_is_printed": false,
+      "name": "HT-1 : Reverser & EPC",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "REVERSER",
+          "standard": null,
+          "activity": "Reverser-1",
+          "page": 1
+        },
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Clean all main contact and interlock, contact should be proper.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of shunts and nut, bolt.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Check the working of CTF, J-1 & J-2 through air pressure.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Check the condition of EP valve coil and spindle.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "sch": "IA/IB/IC",
+          "activity": "Check the air leakage and loose connection.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "6",
+          "sch": "IA/IB/IC",
+          "activity": "Check the air leakage from the servo motor, EP valve and pipe.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "sch": "IA/IB/IC",
+          "activity": "Check the breakage and rubbing of all lugs and cable.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "8",
+          "sch": "IA/IB/IC",
+          "activity": "Check the free movement of drum contact.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "9",
+          "sch": "IC",
+          "activity": "Check the tightness of all nuts, bolts, shunts, SB connection, Bus bar connection, finger contact and it's interlock.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1
+        },
+        {
+          "sr": "10",
+          "sch": "IC",
+          "activity": "Greasing of servo motor.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "11",
+          "sch": "IC",
+          "activity": "Ensure the paper gap between roller and cam inside auxiliary I/L box.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "12",
+          "sch": "IC",
+          "activity": "Ensure the free movement of drum contact.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "EP_CONTACTOR",
+          "standard": null,
+          "activity": "EP Contactor",
+          "page": 1
+        },
+        {
+          "sr": "13",
+          "sch": "IA/IB/IC",
+          "activity": "Remove all arc- chute and blowing should be done.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 1
+        },
+        {
+          "sr": "14",
+          "sch": "IA/IB/IC",
+          "activity": "Check the condition of Arc - chute and fixing of pole plates.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "15",
+          "sch": "IA/IB/IC",
+          "activity": "Check the fix & mobile tips. Replace if necessary.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "16",
+          "sch": "IA/IB/IC",
+          "activity": "Check the air leakage from EP valve & Servo motor.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "17",
+          "sch": "IA/IB/IC",
+          "activity": "Clean and check auxiliary interlock.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "18",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of fix contact bolt.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "19",
+          "sch": "IA/IB/IC",
+          "activity": "Check the shunts of EP contactor and also check the air leakage in air connection pipe.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "20",
+          "sch": "IC",
+          "activity": "Lubricate the articulation point, check SB connection.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 1
+        },
+        {
+          "sr": "21",
+          "sch": "IC",
+          "activity": "Check the tightness of EP valve and power cables connection.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 1,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "HT_2",
+      "code_is_printed": false,
+      "name": "HT-2 : Reverser & EPC",
+      "page": 2,
+      "checkpoints": [
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "REVERSER",
+          "standard": null,
+          "activity": "Reverser-2",
+          "page": 2
+        },
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Clean all main contact and interlock, contact should be proper.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of shunts and nut, bolt.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Check the working of CTF, J-1 & J-2 through air pressure.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Check the condition of EP valve coil and spindle.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "sch": "IA/IB/IC",
+          "activity": "Check the air leakage and loose connection.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "6",
+          "sch": "IA/IB/IC",
+          "activity": "Check the air leakage from the servo motor, EP valve and pipe.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "sch": "IA/IB/IC",
+          "activity": "Check the breakage and rubbing of all lugs and cable.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "8",
+          "sch": "IA/IB/IC",
+          "activity": "Check the free movement of drum contact.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "9",
+          "sch": "IC",
+          "activity": "Check the tightness of all nuts, bolts, shunts, SB connection, Bus bar connection, finger contact and it's interlock.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2
+        },
+        {
+          "sr": "10",
+          "sch": "IC",
+          "activity": "Greasing of servo motor.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "11",
+          "sch": "IC",
+          "activity": "Ensure the paper gap between roller and cam inside auxiliary I/L box.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "12",
+          "sch": "IC",
+          "activity": "Ensure the free movement of drum contact.",
+          "standard": null,
+          "parent": "REVERSER",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "EP_CONTACTOR",
+          "standard": null,
+          "activity": "EP Contactor",
+          "page": 2
+        },
+        {
+          "sr": "13",
+          "sch": "IA/IB/IC",
+          "activity": "Remove all arc- chute and blowing should be done.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 2
+        },
+        {
+          "sr": "14",
+          "sch": "IA/IB/IC",
+          "activity": "Check the condition of Arc - chute and fixing of pole plates.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "15",
+          "sch": "IA/IB/IC",
+          "activity": "Check the fix & mobile tips. Replace if necessary.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "16",
+          "sch": "IA/IB/IC",
+          "activity": "Check the air leakage from EP valve & Servo motor.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "17",
+          "sch": "IA/IB/IC",
+          "activity": "Clean and check auxiliary interlock.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "18",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of fix contact bolt.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "19",
+          "sch": "IA/IB/IC",
+          "activity": "Check the shunts of EP contactor and also check the air leakage in air connection pipe.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "20",
+          "sch": "IC",
+          "activity": "Lubricate the articulation point, check SB connection.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 2
+        },
+        {
+          "sr": "21",
+          "sch": "IC",
+          "activity": "Check the tightness of EP valve and power cables connection.",
+          "standard": null,
+          "parent": "EP_CONTACTOR",
+          "page": 2,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "DRIVING_DESK_1",
+      "code_is_printed": false,
+      "name": "Driving Desk-1",
+      "page": 3,
+      "checkpoints": [
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "BL",
+          "standard": null,
+          "activity": "BL-1",
+          "page": 3
+        },
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Check the condition of BL switch.",
+          "standard": null,
+          "parent": "BL",
+          "page": 3
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the Interlock.",
+          "standard": null,
+          "parent": "BL",
+          "page": 3,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of the connection.",
+          "standard": null,
+          "parent": "BL",
+          "page": 3,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure no rubbing of BL cable bunch.",
+          "standard": null,
+          "parent": "BL",
+          "page": 3,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "MP",
+          "standard": null,
+          "activity": "MP-1",
+          "page": 3
+        },
+        {
+          "sr": "5",
+          "sch": "IA/IB/IC",
+          "activity": "Check and clean the all cam switch.",
+          "standard": null,
+          "parent": "MP",
+          "page": 3
+        },
+        {
+          "sr": "6",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure CONK coupler should be fitted properly. And also ensure that \"Z\" modified clamp should be provided.",
+          "standard": null,
+          "parent": "MP",
+          "page": 3,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "PEDAL_SWITCH",
+          "standard": null,
+          "activity": "Pedal switch",
+          "page": 3
+        },
+        {
+          "sr": "7",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the Interlock of pedal switch.",
+          "standard": null,
+          "parent": "PEDAL_SWITCH",
+          "page": 3
+        },
+        {
+          "sr": "8",
+          "sch": "IA/IB/IC",
+          "activity": "Check the function of pedal switch.",
+          "standard": null,
+          "parent": "PEDAL_SWITCH",
+          "page": 3,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "CAB_FAN",
+          "standard": null,
+          "activity": "Cab Fan:",
+          "page": 3
+        },
+        {
+          "sr": "9",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness and it's working.",
+          "standard": null,
+          "parent": "CAB_FAN",
+          "page": 3
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "CAB_HEATER",
+          "standard": null,
+          "activity": "Cab Heater:",
+          "page": 3
+        },
+        {
+          "sr": "10",
+          "sch": "IA/IB/IC",
+          "activity": "Check the working specially in winter season",
+          "standard": null,
+          "parent": "CAB_HEATER",
+          "page": 3
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "SIGNAL_EXCHANGE_LED_UNIT",
+          "standard": null,
+          "activity": "Signal Exchange LED Unit:",
+          "page": 3
+        },
+        {
+          "sr": "11",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of foundation bolt & cable connection.",
+          "standard": null,
+          "parent": "SIGNAL_EXCHANGE_LED_UNIT",
+          "page": 3
+        },
+        {
+          "sr": "12",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure the proper function of LED in both cabs.",
+          "standard": null,
+          "parent": "SIGNAL_EXCHANGE_LED_UNIT",
+          "page": 3,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "DRIVING_DESK_2",
+      "code_is_printed": false,
+      "name": "Driving Desk-2",
+      "page": 4,
+      "checkpoints": [
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "BL",
+          "standard": null,
+          "activity": "BL-2",
+          "page": 4
+        },
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Check the condition of BL switch.",
+          "standard": null,
+          "parent": "BL",
+          "page": 4
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the Interlock.",
+          "standard": null,
+          "parent": "BL",
+          "page": 4,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of the connection.",
+          "standard": null,
+          "parent": "BL",
+          "page": 4,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure no rubbing of BL cable bunch.",
+          "standard": null,
+          "parent": "BL",
+          "page": 4,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "MP",
+          "standard": null,
+          "activity": "MP-2",
+          "page": 4
+        },
+        {
+          "sr": "5",
+          "sch": "IA/IB/IC",
+          "activity": "Check and clean the all cam switch.",
+          "standard": null,
+          "parent": "MP",
+          "page": 4
+        },
+        {
+          "sr": "6",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure CONK coupler should be fitted properly. And also ensure that \"Z\" modified clamp should be provided.",
+          "standard": null,
+          "parent": "MP",
+          "page": 4,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "PEDAL_SWITCH",
+          "standard": null,
+          "activity": "Pedal switch",
+          "page": 4
+        },
+        {
+          "sr": "7",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the Interlock of pedal switch.",
+          "standard": null,
+          "parent": "PEDAL_SWITCH",
+          "page": 4
+        },
+        {
+          "sr": "8",
+          "sch": "IA/IB/IC",
+          "activity": "Check the function of pedal switch.",
+          "standard": null,
+          "parent": "PEDAL_SWITCH",
+          "page": 4,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "CAB_FAN",
+          "standard": null,
+          "activity": "Cab Fan:",
+          "page": 4
+        },
+        {
+          "sr": "9",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness and it's working.",
+          "standard": null,
+          "parent": "CAB_FAN",
+          "page": 4
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "CAB_HEATER",
+          "standard": null,
+          "activity": "Cab Heater:",
+          "page": 4
+        },
+        {
+          "sr": "10",
+          "sch": "IA/IB/IC",
+          "activity": "Check the working specially in winter season",
+          "standard": null,
+          "parent": "CAB_HEATER",
+          "page": 4
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "SIGNAL_EXCHANGE_LED_UNIT",
+          "standard": null,
+          "activity": "Signal Exchange LED Unit:",
+          "page": 4
+        },
+        {
+          "sr": "11",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of foundation bolt & cable connection.",
+          "standard": null,
+          "parent": "SIGNAL_EXCHANGE_LED_UNIT",
+          "page": 4
+        },
+        {
+          "sr": "12",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure the proper function of LED in both cabs.",
+          "standard": null,
+          "parent": "SIGNAL_EXCHANGE_LED_UNIT",
+          "page": 4,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "TFVT",
+          "standard": null,
+          "activity": "TFVT",
+          "page": 4
+        },
+        {
+          "sr": "13",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of foundation bolt & cable connection.",
+          "standard": null,
+          "parent": "TFVT",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "code": "SWITCH_BOARD",
+      "code_is_printed": false,
+      "name": "Switch board",
+      "page": 5,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Check the functioning of all switches.",
+          "standard": null,
+          "page": 5
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Check notch play",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure the position of all switches.",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the contact and check them with the cell tester.",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "HVSI_1_AND_2",
+      "code_is_printed": false,
+      "name": "HVSI-1 & 2",
+      "page": 5,
+      "checkpoints": [
+        {
+          "sr": "5",
+          "sch": "IA/IB/IC",
+          "activity": "Check the proper function of switch.",
+          "standard": null,
+          "page": 5
+        },
+        {
+          "sr": "6",
+          "sch": "IA/IB/IC",
+          "activity": "Check the play.",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the Interlock.",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "8",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure the mark of the switch should be proper.",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "ZCPA",
+      "code_is_printed": false,
+      "name": "ZCPA",
+      "page": 5,
+      "checkpoints": [
+        {
+          "sr": "9",
+          "sch": "IA/IB/IC",
+          "activity": "Check the proper function of switch.",
+          "standard": null,
+          "page": 5
+        },
+        {
+          "sr": "10",
+          "sch": "IA/IB/IC",
+          "activity": "Check the play.",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "11",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the Interlock.",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "12",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure the mark of the switch should be proper.",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "ZPT",
+      "code_is_printed": false,
+      "name": "ZPT",
+      "page": 5,
+      "checkpoints": [
+        {
+          "sr": "13",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the ZPT interlock.",
+          "standard": null,
+          "page": 5
+        },
+        {
+          "sr": "14",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure the free movement of ZPT, check the finger pressure and contact should be in good condition.",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "TMDDS",
+      "code_is_printed": false,
+      "name": "TMDDS",
+      "page": 5,
+      "checkpoints": [
+        {
+          "sr": "15",
+          "sch": "IA/IB/IC",
+          "activity": "Clean the outer surface of the switch.",
+          "standard": null,
+          "page": 5
+        },
+        {
+          "sr": "16",
+          "sch": "IA/IB/IC",
+          "activity": "Ensure the proper function of switches.",
+          "standard": null,
+          "page": 5,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "OTHER_PROGRAMME_SWITCHES",
+      "code_is_printed": false,
+      "name": "Other programme Switches",
+      "page": 5,
+      "checkpoints": [
+        {
+          "sr": "17",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness and it's proper working.",
+          "standard": null,
+          "page": 5
+        }
+      ]
+    },
+    {
+      "code": "TK_PANEL",
+      "code_is_printed": false,
+      "name": "TK PANEL",
+      "page": 6,
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "activity": "Check the condition of Arc -chute.",
+          "standard": null,
+          "page": 6
+        },
+        {
+          "sr": "2",
+          "sch": "IA/IB/IC",
+          "activity": "Check the condition of mobile and fix contact and free movement of auxiliary interlock.",
+          "standard": null,
+          "page": 6,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "sch": "IA/IB/IC",
+          "activity": "Check the coil and shunts.",
+          "standard": null,
+          "page": 6,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "sch": "IA/IB/IC",
+          "activity": "Check the coil and shunts.",
+          "standard": null,
+          "page": 6,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "sch": "IA/IB/IC",
+          "activity": "Check the gap in EM contact.",
+          "standard": null,
+          "page": 6,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "6",
+          "sch": "IA/IB/IC",
+          "activity": "Check the tightness of LTBA.",
+          "standard": null,
+          "page": 6,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "sch": "IC",
+          "activity": "Measure the thickness of tips and check properly crushing distance.",
+          "standard": null,
+          "page": 6
+        },
+        {
+          "sr": "8",
+          "sch": "IC",
+          "activity": "Check the alignment of EM contactor with \"GO\" & \"NO GO\" Gauge.",
+          "standard": null,
+          "page": 6,
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "9",
+          "sch": "IC",
+          "activity": "Check the tightness of EM contactor coil and SB connection. Clean all auxiliary interlock.",
+          "standard": null,
+          "page": 6,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    },
+    {
+      "code": "C118",
+      "code_is_printed": false,
+      "name": "C118",
+      "page": 6,
+      "checkpoints": [
+        {
+          "sr": "9",
+          "sch": "IA/IB/IC",
+          "activity": "Check the time delay I/L.",
+          "standard": null,
+          "page": 6
+        },
+        {
+          "sr": "10",
+          "sch": "IA/IB/IC",
+          "activity": "Check the delay time 0.5 sec.",
+          "standard": null,
+          "page": 6,
+          "applicability_source": "printed_on_merged_cell_above"
+        }
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M1HRC-TKPANEL-DUPLICATE-ROW",
+      "equipment": "TK_PANEL",
+      "severity": "warning",
+      "text": "TK PANEL rows 3 and 4 print word-for-word identical text: 'Check the coil and shunts.' Decision D4 (2026-09-19): keep BOTH rows exactly as printed. This may be a printing duplication or two distinct coil/shunt sets; confirm against the paper original."
+    },
+    {
+      "id": "M1HRC-C118-SERIAL-REUSE",
+      "equipment": "C118",
+      "severity": "info",
+      "text": "C118 prints serials 9 and 10; serial 9 therefore appears twice on page 6, once under TK PANEL and once under C118. Preserved as printed (decision D5). The merged IA/IB/IC cell printed on the C118 row 9 applies to both C118 rows."
+    },
+    {
+      "id": "M1HRC-BL2-VS-BL1",
+      "equipment": "DRIVING_DESK_2",
+      "severity": "info",
+      "text": "The Phase-1 brief described Driving Desk-2's first group as 'BL-1'; page 4 of the PDF prints 'BL-2', paired with 'MP-2'. Resolution (decision D3, 2026-09-19): PDF source accepted as authoritative: BL-2."
+    },
+    {
+      "id": "M1HRC-OTHER-SWITCHES-HEADING",
+      "equipment": "OTHER_PROGRAMME_SWITCHES",
+      "severity": "warning",
+      "text": "The printed heading is 'Other programme Switches (HAD, HSM, HQOP-1, HQOP-2, HOBA, RTIS MCB, CAB AC Selection switch' - the opening parenthesis is never closed on the sheet, and the page image reads 'CAB AC', not 'CAB.AC' (decision D7, 2026-09-19). The full string is 91 characters and does not fit the generated template_name, so the equipment is named 'Other programme Switches'; the printed heading is preserved in source.notes and here, verbatim."
+    },
+    {
+      "id": "M1HRC-PRINTED-SPELLING",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Printed spellings preserved verbatim in the activity text: \"it's\" where \"its\" is meant (Reverser 9, Cab Fan 9, Other programme Switches 17), 'arc- chute' / 'Arc - chute' / 'Arc -chute' spacing varies between rows, and rows 'Check notch play' and 'Check the working specially in winter season' print no closing full stop. The column header prints 'Scheduel Activities' and the page 1 title prints 'Inspectiou schedule' (both scan/print artefacts of 'Scheduled' and 'Inspection'); these are page furniture, not checkpoint text, and are recorded here rather than seeded."
+    },
+    {
+      "id": "M1HRC-EP-VALVE-SPACING",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Reverser row 4 prints 'Check the condition of EP valve  coil and spindle.' with a wide gap after 'valve'. Stored with a single space; the wording is unchanged."
+    },
+    {
+      "id": "M1HRC-DESK2-TFVT-REPEAT",
+      "equipment": "DRIVING_DESK_2",
+      "severity": "info",
+      "text": "Driving Desk-2 row 13 (TFVT) repeats row 11's wording exactly ('Check the tightness of foundation bolt & cable connection.'). Genuine repetition under a different heading; preserved as printed."
+    },
+    {
+      "id": "M1HRC-NO-TB-TA-PERFORMA",
+      "equipment": "*",
+      "severity": "warning",
+      "text": "CONVENTIONAL has no Test Before / Test After performa and no minor_inspection_stage_configuration row. This seed is configuration staging only (decision D6, 2026-09-19): no WAP-4 Minor Shed In is to be created, CONVENTIONAL is not marked complete, and no stage-configuration completeness flag is created or set."
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "source": {
+    "document": "M7-HR_Conventional_Minor_Checksheet_English.pdf",
+    "pages_used": "1-2",
+    "pages": 2,
+    "title_printed": "ELECTRIC LOCO SHED, VALSAD / WAP-4 Inspection Checksheet / Section: M7 HR INSPECTION (updated 24/07/26)",
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-24",
+    "technology": "CONVENTIONAL",
+    "schema_version": 2,
+    "standard_column_printed": false,
+    "applicability_mode": "variant_aware",
+    "original_language": "en",
+    "translation_source": "printed",
+    "source_nature": "filled_register_page",
+    "method": "Transcription of the printed English performa (Sr. / activity / Remarks). The sheet prints no Sch. column; three rows carry an inline '(IC)' marker, which is the only schedule the document states.",
+    "notes": [
+      "FOUR separate checksheets, one per printed block: PNEUMATIC (1.x), STRAINER (2.x), FIRE_EXTINGUISHER (3.x), SANDER (4.x). They are never merged.",
+      "Two printed result cells carry several labelled readings and become reading tables (a group heading plus one child per printed label), exactly as M4-HR's reading tables do: 1.4 (SA-9, A-9) and 1.6 (SA-9, A-9 (P), A-9 (G), BPSW).",
+      "Readings stay TEXT with the printed target in standard_value - the existing Minor Inspection convention. No number/numeric_range field is introduced.",
+      "Schedule: inline '(IC)' on 1.2, 1.18 and 2.1 -> IC family (IA0, IC, IC0). Every other row has no printed schedule restriction and applies to all five variants under the existing approved_no_schedule_column_rule precedent (M35-CP CONVENTIONAL).",
+      "No answer vocabulary is printed anywhere on this sheet, so no row becomes a dropdown.",
+      "Filled-record data excluded: Loco No. 22324, Schedule IC, Date 12/08/26, every handwritten Remarks entry, and the technician / supervisor names and signatures.",
+      "'O/H' against 1.1 and 1.2 is the handwritten Remark of the filled record, not a printed target, and is excluded like every other handwritten entry."
+    ],
+    "standards_printed_in_activity_text": true
+  },
+  "equipment": [
+    {
+      "code": "PNEUMATIC",
+      "code_is_printed": true,
+      "name": "Pneumatic",
+      "printed_title": "Pneumatic",
+      "printed_block_number": "1",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "1.1",
+          "sch": "IA/IB/IC",
+          "activity_original": "Fit the overhauled A-9 valve.",
+          "activity": "Fit the overhauled A-9 valve.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.2",
+          "sch": "IC",
+          "activity_original": "Fit the overhauled SA-9 and C2 relay valves. (IC)",
+          "activity": "Fit the overhauled SA-9 and C2 relay valves. (IC)",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.3",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the working of all other valves.",
+          "activity": "Check the working of all other valves.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.4",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the brake cylinder pressure through the SA-9 / A-9 valves; adjust if required. SA-9: 3.5 kg/cm², A-9: 1.8 kg/cm².",
+          "activity": "Check the brake cylinder pressure through the SA-9 / A-9 valves; adjust if required. SA-9: 3.5 kg/cm², A-9: 1.8 kg/cm².",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row",
+          "kind": "group",
+          "key": "BC_PRESSURE"
+        },
+        {
+          "sr": null,
+          "sch": "IA/IB/IC",
+          "activity_original": "SA-9",
+          "activity": "SA-9",
+          "standard": "3.5 kg/cm²",
+          "page": 1,
+          "applicability_source": "inherited_from_parent_row",
+          "parent": "BC_PRESSURE"
+        },
+        {
+          "sr": null,
+          "sch": "IA/IB/IC",
+          "activity_original": "A-9",
+          "activity": "A-9",
+          "standard": "1.8 kg/cm²",
+          "page": 1,
+          "applicability_source": "inherited_from_parent_row",
+          "parent": "BC_PRESSURE"
+        },
+        {
+          "sr": "1.5",
+          "sch": "IA/IB/IC",
+          "activity_original": "Adjust BP to 5 kg/cm² and seal the A-9 valve.",
+          "activity": "Adjust BP to 5 kg/cm² and seal the A-9 valve.",
+          "standard": "5 kg/cm²",
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.6",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the braking with SA-9 and A-9 and note the time. Ensure that with MR built up to 9.6 kg/cm² and a 7.5 mm test plate fitted, pressure rises to 4.4 kg/cm² when the BPSW switch is pressed.",
+          "activity": "Check the braking with SA-9 and A-9 and note the time. Ensure that with MR built up to 9.6 kg/cm² and a 7.5 mm test plate fitted, pressure rises to 4.4 kg/cm² when the BPSW switch is pressed.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row",
+          "kind": "group",
+          "key": "BRAKING_TIMES"
+        },
+        {
+          "sr": null,
+          "sch": "IA/IB/IC",
+          "activity_original": "SA-9",
+          "activity": "SA-9",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "inherited_from_parent_row",
+          "parent": "BRAKING_TIMES"
+        },
+        {
+          "sr": null,
+          "sch": "IA/IB/IC",
+          "activity_original": "A-9 (P)",
+          "activity": "A-9 (P)",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "inherited_from_parent_row",
+          "parent": "BRAKING_TIMES"
+        },
+        {
+          "sr": null,
+          "sch": "IA/IB/IC",
+          "activity_original": "A-9 (G)",
+          "activity": "A-9 (G)",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "inherited_from_parent_row",
+          "parent": "BRAKING_TIMES"
+        },
+        {
+          "sr": null,
+          "sch": "IA/IB/IC",
+          "activity_original": "BPSW",
+          "activity": "BPSW",
+          "standard": "4.4 kg/cm² (MR 9.6 kg/cm², 7.5 mm test plate)",
+          "page": 1,
+          "applicability_source": "inherited_from_parent_row",
+          "parent": "BRAKING_TIMES"
+        },
+        {
+          "sr": "1.7",
+          "sch": "IA/IB/IC",
+          "activity_original": "Ensure the working of all magnet valves and check the tightness of electrical connections. (VEPT-1, 2, CP ULV 1, 2, 3, IP magnet valve & VESA-1, 2)",
+          "activity": "Ensure the working of all magnet valves and check the tightness of electrical connections. (VEPT-1, 2, CP ULV 1, 2, 3, IP magnet valve & VESA-1, 2)",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.8",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the working of the horns. If the horn sound is weak, replace the diaphragm; rectify any leakage.",
+          "activity": "Check the working of the horns. If the horn sound is weak, replace the diaphragm; rectify any leakage.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.9",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the working of the wipers. Check the wiper servomotor, arm and blade; replace if defective.",
+          "activity": "Check the working of the wipers. Check the wiper servomotor, arm and blade; replace if defective.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.10",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check all hose and flexible pipe connections; replace if required.",
+          "activity": "Check all hose and flexible pipe connections; replace if required.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.11",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the BP / FP rubber pipes and angle cocks; replace if leaking or broken.",
+          "activity": "Check the BP / FP rubber pipes and angle cocks; replace if leaking or broken.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.12",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the safety bracket of the BP angle cock.",
+          "activity": "Check the safety bracket of the BP angle cock.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.13",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check all air pipes for leakage; replace the gasket if defective. Rectify any pipe that is cracked or rubbing. Check the clamp fitting of all pipelines.",
+          "activity": "Check all air pipes for leakage; replace the gasket if defective. Rectify any pipe that is cracked or rubbing. Check the clamp fitting of all pipelines.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.14",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the colour of the air dryer moisture indicator. With the CP working, ensure purging of the air dryer (FTIL - 120 sec / SIL - 1800 sec), and check the tower change-over time and rising of the red indicator.",
+          "activity": "Check the colour of the air dryer moisture indicator. With the CP working, ensure purging of the air dryer (FTIL - 120 sec / SIL - 1800 sec), and check the tower change-over time and rising of the red indicator.",
+          "standard": "FTIL - 120 sec / SIL - 1800 sec",
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.15",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check for leakage from the fine filter or air dryer. With the air dryer in service, both yellow cocks should be open and the red cock closed.",
+          "activity": "Check for leakage from the fine filter or air dryer. With the air dryer in service, both yellow cocks should be open and the red cock closed.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.16",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the mounting bracket of the air dryer.",
+          "activity": "Check the mounting bracket of the air dryer.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.17",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the aftercooler for leakage and check its foundation.",
+          "activity": "Check the aftercooler for leakage and check its foundation.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.18",
+          "sch": "IC",
+          "activity_original": "Overhaul the non-return valves of all compressors. (IC)",
+          "activity": "Overhaul the non-return valves of all compressors. (IC)",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.19",
+          "sch": "IA/IB/IC",
+          "activity_original": "Adjust the safety valve of each CP; overhaul if leaking.",
+          "activity": "Adjust the safety valve of each CP; overhaul if leaking.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.20",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the compressor delivery pipe and pipe connections. Replace the wire-mesh flexible pipe or delivery pipe if leaking.",
+          "activity": "Check the compressor delivery pipe and pipe connections. Replace the wire-mesh flexible pipe or delivery pipe if leaking.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "1.21",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check all drain cocks; replace a drain cock if leaking or missing.",
+          "activity": "Check all drain cocks; replace a drain cock if leaking or missing.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        }
+      ]
+    },
+    {
+      "code": "STRAINER",
+      "code_is_printed": true,
+      "name": "Strainer",
+      "printed_title": "Strainer",
+      "printed_block_number": "2",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": "2.1",
+          "sch": "IC",
+          "activity_original": "Clean the panto circuit strainers of both cabs, the SA-9 / A-9 valve circuit strainers and the D.J. / VCB strainers; rectify / replace if defective. Ensure cleaning of the PT, VEAS, PRV, VCB, RGCP and ADV strainers. Clean the auto drain valve strainer. (IC)",
+          "activity": "Clean the panto circuit strainers of both cabs, the SA-9 / A-9 valve circuit strainers and the D.J. / VCB strainers; rectify / replace if defective. Ensure cleaning of the PT, VEAS, PRV, VCB, RGCP and ADV strainers. Clean the auto drain valve strainer. (IC)",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "2.2",
+          "sch": "IA/IB/IC",
+          "activity_original": "Rectify or replace any strainer in the loco air circuit that is defective / leaking.",
+          "activity": "Rectify or replace any strainer in the loco air circuit that is defective / leaking.",
+          "standard": null,
+          "page": 1,
+          "applicability_source": "printed_on_row"
+        }
+      ]
+    },
+    {
+      "code": "FIRE_EXTINGUISHER",
+      "code_is_printed": true,
+      "name": "Fire Extinguisher",
+      "printed_title": "Fire Extinguisher",
+      "printed_block_number": "3",
+      "page": 2,
+      "checkpoints": [
+        {
+          "sr": "3.1",
+          "sch": "IA/IB/IC",
+          "activity_original": "Ensure the availability, seal and non-expiry of the fire extinguishers. Check for rust and damage.",
+          "activity": "Ensure the availability, seal and non-expiry of the fire extinguishers. Check for rust and damage.",
+          "standard": null,
+          "page": 2,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "3.2",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the fire extinguisher hose. Check the availability of the fire extinguisher clamp in the cab for proper fixing at the designated place.",
+          "activity": "Check the fire extinguisher hose. Check the availability of the fire extinguisher clamp in the cab for proper fixing at the designated place.",
+          "standard": null,
+          "page": 2,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "3.3",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the condition of the DCP-type gas cylinders in both cabs and their pressure gauge (should be in the green range). (The codal life of a DCP-type fire extinguisher is 10 years, IS 2190:2010)",
+          "activity": "Check the condition of the DCP-type gas cylinders in both cabs and their pressure gauge (should be in the green range). (The codal life of a DCP-type fire extinguisher is 10 years, IS 2190:2010)",
+          "standard": "Pressure gauge in the green range; codal life 10 years (IS 2190:2010)",
+          "page": 2,
+          "applicability_source": "printed_on_row"
+        }
+      ]
+    },
+    {
+      "code": "SANDER",
+      "code_is_printed": true,
+      "name": "Sander",
+      "printed_title": "Sander",
+      "printed_block_number": "4",
+      "page": 2,
+      "checkpoints": [
+        {
+          "sr": "4.1",
+          "sch": "IA/IB/IC",
+          "activity_original": "Clean the sander injector.",
+          "activity": "Clean the sander injector.",
+          "standard": null,
+          "page": 2,
+          "applicability_source": "printed_on_row"
+        },
+        {
+          "sr": "4.2",
+          "sch": "IA/IB/IC",
+          "activity_original": "Check the sander working. Check the gasket; replace if required.",
+          "activity": "Check the sander working. Check the gasket; replace if required.",
+          "standard": null,
+          "page": 2,
+          "applicability_source": "printed_on_row"
+        }
+      ]
+    }
+  ],
+  "held_tables": [],
+  "ambiguities": [
+    {
+      "id": "M7HRC-READING-CELLS",
+      "equipment": "PNEUMATIC",
+      "severity": "info",
+      "text": "Printed cells 1.4 and 1.6 each carry several labelled readings (1.4: SA-9, A-9; 1.6: SA-9, A-9 (P), A-9 (G), BPSW). They are transcribed as reading tables - a heading plus one child per printed label - so each printed blank gets its own result."
+    },
+    {
+      "id": "M7HRC-NO-SCHEDULE-COLUMN",
+      "equipment": "*",
+      "severity": "info",
+      "text": "The sheet prints no Sch. column. Only the inline '(IC)' markers on 1.2, 1.18 and 2.1 state a schedule; every other row applies to all five variants under the existing approved_no_schedule_column_rule precedent."
+    },
+    {
+      "id": "M7HRC-OH-REMARK",
+      "equipment": "PNEUMATIC",
+      "severity": "info",
+      "text": "'O/H' against 1.1 and 1.2 is the handwritten Remark of the filled record, not a printed target, and is excluded."
+    }
+  ]
+}

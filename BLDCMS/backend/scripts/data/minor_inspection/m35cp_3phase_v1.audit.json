@@ -1,0 +1,333 @@
+{
+  "source": {
+    "document": "M35-CP.pdf",
+    "title_printed": "कंप्रेसर",
+    "pages": 1,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-17",
+    "technology": "3_PHASE",
+    "schema_version": 2,
+    "method": "Visual transcription of the attached one-page scan. Printed content only; handwritten loco no., schedule, date, observations/remarks, names, signatures and the scanner watermark are excluded.",
+    "notes": [
+      "The performa prints no Standard column (columns: serial, activity, Sch., टिप्पणी) - standard_column_printed=false; no Standard is seeded and handwritten टिप्पणी is never used as one (user decision 2026-09-17).",
+      "Printed row '1.' (वायु सप्लाई: - मुख्य कंप्रेसर ...) is a non-editable group heading over 1.1-1.9. No '2.' heading is printed; 2.1 and 2.2 are top-level checkpoints.",
+      "Item '3.' is a non-editable group heading carrying the full printed activity and its printed Sch.; the printed reading table beneath it gives three required, unnumbered reading rows in printed order - सीपीए (CPA), सीपी- 1 (CP-1), सीपी- 2 (CP-2) - stored with their printed Hindi labels (user decision 2026-09-17). No serial numbers are invented for them.",
+      "Handwritten loco no./WAG-9 note, date, remarks, readings, names and signatures are not seeded.",
+      "Hindi text is transcribed as printed in activity_original (not paraphrased); bold emphasis in the print cannot be stored. The operational English in activity is the user-approved translation of 2026-09-17.",
+      "Reading rows under item 3 are the printed abbreviations सीपीए / सीपी- 1 / सीपी- 2, written in their standard English form CPA / CP-1 / CP-2 (not translated)."
+    ],
+    "standard_column_printed": false,
+    "title_en": "Compressor",
+    "original_language": "hi",
+    "operational_language": "en",
+    "translation": {
+      "status": "approved",
+      "approved_on": "2026-09-17",
+      "approved_by": "user (shed decision)",
+      "policy": "activity_original is the exact Hindi transcription (provenance only); activity is the approved operational English used for template labels, Android, the dashboards and generated/signed PDFs. The English may normalise punctuation, spacing, sentence flow and obvious grammatical awkwardness, never technical meaning, quantities, measurements, component names, maintenance actions, references or schedule applicability. No runtime translation; no Standard is invented."
+    }
+  },
+  "totals": {
+    "equipment": 1,
+    "optional_equipment": 0,
+    "templates": 1,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 14,
+    "template_common": 14,
+    "template_ic_specific": 0,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 1
+  },
+  "equipment": [
+    {
+      "source_code": "COMPRESSOR",
+      "code_is_printed": false,
+      "name": "Compressor",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 14,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1.4",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Cleaned",
+                "Not Cleaned"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": null,
+              "activity": "Clean the intercooler/after-cooler assembly. Drain the intercooler/after-cooler assembly. Ensure cleaning of the input air filter and breather assembly."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "Air Supply: - Main Compressor (Ref: -SMI/,0296 Rev.'0' Dt. 02.09.16)",
+            "Check the condition and level of the oil in the compressor for whitish appearance and low viscosity, and top-up/replace as required. (Servo Press 150). (ELRS/TC/0034 (Rev.4) dated 21-7-2008)"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 14,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 14,
+            "IA0": 14,
+            "IB": 14,
+            "IC": 14,
+            "IC0": 14
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1.",
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.4",
+            "1.5",
+            "1.6",
+            "1.7",
+            "1.8",
+            "1.9",
+            "2.1",
+            "2.2",
+            "3.",
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "CP-SMI-REFERENCE",
+        "CP-SAFEDI-NUKTA",
+        "CP-SUPERSCRIPT",
+        "CP-TR-1.3",
+        "CP-TR-1.4",
+        "CP-TR-1.5",
+        "CP-TR-1.7",
+        "CP-TR-1.8",
+        "CP-TR-1.9",
+        "CP-TR-2.1",
+        "CP-WHITESPACE"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "CP-SMI-REFERENCE",
+      "equipment": "COMPRESSOR",
+      "severity": "warning",
+      "text": "Heading '1.' reference is read as \"(Ref: -SMI/,0296 Rev.'0' Dt. 02.09.16)\" in both the Hindi original and the English; the '/,' punctuation is the best visual reading of the scan and is uncertain. Kept as read, not corrected (user decision 2026-09-17; does not block migration 034)."
+    },
+    {
+      "id": "CP-SAFEDI-NUKTA",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "Item 3 'सफेदी' - read without a nukta; 'सफ़ेदी' cannot be excluded from the scan (same meaning). Translated as 'whitish appearance' (user decision); not rendered as 'milky', which the print does not say."
+    },
+    {
+      "id": "CP-SUPERSCRIPT",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "Item 1.8 unit - the printed superscript 2 is stored as U+00B2 in both 'किग्रा/सेमी²' (original) and 'kg/cm²' (English)."
+    },
+    {
+      "id": "CP-TR-1.3",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "1.3 'स्वस्थता' is translated as 'soundness' (technical English; literal sense 'healthiness'). User decision 2026-09-17."
+    },
+    {
+      "id": "CP-TR-1.4",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "1.4 'खाली करें' literally means 'empty'; the operational English uses 'drain' (user decision 2026-09-17)."
+    },
+    {
+      "id": "CP-TR-1.5",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "1.5 'कंप्रेसर और मोटर के सिरे पर' is translated 'at the compressor and motor ends', deliberately not deciding whether one physical end or both are meant (user decision 2026-09-17)."
+    },
+    {
+      "id": "CP-TR-1.7",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "1.7 the printed doubled punctuation 'हो।.' is kept only in the Hindi original; the English uses one full stop."
+    },
+    {
+      "id": "CP-TR-1.8",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "1.8 the printed unbalanced parentheses are kept in both the original and the English."
+    },
+    {
+      "id": "CP-TR-1.9",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "1.9 prints the abbreviation twice, 'आरडीपीटी (RDPT)'; the English uses 'RDPT' once. The duplication remains in the Hindi original."
+    },
+    {
+      "id": "CP-TR-2.1",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "2.1 the printed sentence split '। और सक्शन ...' and 'नट बोल्ट' are kept in the Hindi original; the English reads 'Clean the suction air filter.' and 'all nuts, bolts and foundation bolts' (user decision 2026-09-17)."
+    },
+    {
+      "id": "CP-WHITESPACE",
+      "equipment": "COMPRESSOR",
+      "severity": "info",
+      "text": "Hindi original: spacing around '/' and before danda punctuation follows the visual reading; exact print spacing cannot be guaranteed from the scan. Printed quirks kept in the original: 1.4 'करे।', 1.7 'हो।.', 1.8 unbalanced parentheses."
+    }
+  ],
+  "translation_mapping": [
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 1,
+      "source_serial_no": "1.",
+      "kind": "group",
+      "original": "वायु सप्लाई: - मुख्य कंप्रेसर (Ref: -SMI/,0296 Rev.'0' Dt. 02.09.16)",
+      "operational_en": "Air Supply: - Main Compressor (Ref: -SMI/,0296 Rev.'0' Dt. 02.09.16)"
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 2,
+      "source_serial_no": "1.1",
+      "kind": "checkpoint",
+      "original": "कंप्रेसर की बाहरी क्षति/ असामान्य ध्वनि/ सही कामकाज की जाँच करें। आवश्यक हो तो CP और इंटरकूलर सुरक्षा वाल्व की भी मरम्मत करें।",
+      "operational_en": "Check the compressor for external damage/ abnormal sound/ proper functioning. If required, also repair the CP and intercooler safety valve."
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 3,
+      "source_serial_no": "1.2",
+      "kind": "checkpoint",
+      "original": "कम्प्रेसर सपोर्ट ब्रैकेट की पूरी तरह से जाँच करें। AVM की सतह पर क्रैक या रबर के लचीले माउंट में विकृति की जाँच करें। रबर माउंट और री-बाउंड नट के बीच कोई गैप न हों, अगर रबर माउंट और रीबाउंड/ नायलॉक नट के बीच गैप है, तो रबर स्थायी रूप से सेट होना दर्शाता है, माउंट को बदलें।(SMI 242Rev 3)",
+      "operational_en": "Check the compressor support bracket thoroughly. Check for crack on the surface of the AVM or deformation in the flexible rubber mount. There should be no gap between the rubber mount and the re-bound nut; if there is a gap between the rubber mount and the rebound/ nyloc nut, it indicates that the rubber has taken a permanent set, replace the mount.(SMI 242Rev 3)"
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 4,
+      "source_serial_no": "1.3",
+      "kind": "checkpoint",
+      "original": "कंप्रेसरों की विभिन्न अंतर्सम्बन्धित पाइपलाइनों तथा उनके सहायक क्लेम्पों की उनकी स्वस्थता/वायु लीकेज के लिए दृश्यात्मक जांच करें।",
+      "operational_en": "Visually inspect the various interconnected pipelines of the compressors and their associated clamps for soundness and air leakage."
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 5,
+      "source_serial_no": "1.4",
+      "kind": "checkpoint",
+      "original": "इंटरकूलर/आफ्टर कूलर असेंबली की सफाई करे। इंटरकूलर/ आफ्टर कूलर असेंबली को खाली करें। इनपुट एयर फिल्टर, ब्रीदर असेंबली की सफाई सुनिश्चित करें।",
+      "operational_en": "Clean the intercooler/after-cooler assembly. Drain the intercooler/after-cooler assembly. Ensure cleaning of the input air filter and breather assembly."
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 6,
+      "source_serial_no": "1.5",
+      "kind": "checkpoint",
+      "original": "कंप्रेसर के विभिन्न सुरक्षा गार्डों (सीपी इंटरकूलर सुरक्षा प्लेट, सीपी ड्रेन कॉक सुरक्षा कवर) की अखंडता सुनिश्चित करें। सुनिश्चित करें कि कंप्रेसर और मोटर के सिरे पर 8 मिमी व्यास की 2 लम्बी स्लिंग मौजूद हो। (SMI 242 Rev 3)",
+      "operational_en": "Ensure the integrity of the various safety guards of the compressor (CP intercooler safety plate, CP drain cock safety cover). Ensure that two long slings of 8 mm diameter are provided at the compressor and motor ends. (SMI 242 Rev 3)"
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 7,
+      "source_serial_no": "1.6",
+      "kind": "checkpoint",
+      "original": "कंप्रेसर और मोटर के बीच कपलिंग जाँचें। कंप्रेसर फैन ब्लेड की क्षति जाँचें।",
+      "operational_en": "Check the coupling between the compressor and motor. Check the compressor fan blade for damage."
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 8,
+      "source_serial_no": "1.7",
+      "kind": "checkpoint",
+      "original": "सुनिश्चित करें कि स्थानीय स्तर पर निर्मित गेज द्वारा सीपी लेग और बोगी लेग के बीच न्यूनतम 116 मिमी का अंतर हो।. (MS 484 REV.0)",
+      "operational_en": "Ensure, by a locally manufactured gauge, that there is a minimum gap of 116 mm between the CP leg and the bogie leg. (MS 484 REV.0)"
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 9,
+      "source_serial_no": "1.8",
+      "kind": "checkpoint",
+      "original": "सीपी टाइमिंग सीमा के भीतर होना चाहिए। आवश्यकतानुसार एलपी और एचपी वाल्व की ओवरहालिंग करें। (सीपी टाइम- एमआर 0-10 किग्रा/सेमी², बिना एयर ड्रायर के- 7 मिनट। (RDSO/TC/0113 (Rev.'0') Dt. 29.03.12.)",
+      "operational_en": "CP timing should be within the limit. Carry out overhauling of the LP and HP valves as required. (CP time- MR 0-10 kg/cm², without air dryer- 7 minutes. (RDSO/TC/0113 (Rev.'0') Dt. 29.03.12.)"
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 10,
+      "source_serial_no": "1.9",
+      "kind": "checkpoint",
+      "original": "अंडरस्लंग कंप्रेसर लेग्स का आरडीपीटी (RDPT) सुनिश्चित करें।",
+      "operational_en": "Ensure RDPT of the underslung compressor legs."
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 11,
+      "source_serial_no": "2.1",
+      "kind": "checkpoint",
+      "original": "सहायक कंप्रेसर (CPA): - CPA को बाहर से साफ करें। और सक्शन एयर फ़िल्टर को साफ करें। सभी नट बोल्ट, फाउंडेशन बोल्ट कसावट की जाँच करें।",
+      "operational_en": "Auxiliary Compressor (CPA): - Clean the CPA from outside. Clean the suction air filter. Check the tightness of all nuts, bolts and foundation bolts."
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 12,
+      "source_serial_no": "2.2",
+      "kind": "checkpoint",
+      "original": "सहायक कंप्रेसर का समय और दबाव मापें और रिकॉर्ड करें।",
+      "operational_en": "Measure and record the time and pressure of the auxiliary compressor."
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 13,
+      "source_serial_no": "3.",
+      "kind": "group",
+      "original": "कंप्रेसर में ऑयल की स्थिति (सफेदी और कम चिपचिपाहट के लिए) और स्तर की जांच करें और आवश्यकतानुसार टॉप-अप/प्रतिस्थापित करें। (Servo Press 150). (ELRS/TC/0034 (Rev.4) dated 21-7-2008)",
+      "operational_en": "Check the condition and level of the oil in the compressor for whitish appearance and low viscosity, and top-up/replace as required. (Servo Press 150). (ELRS/TC/0034 (Rev.4) dated 21-7-2008)"
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 14,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "सीपीए",
+      "operational_en": "CPA"
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 15,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "सीपी- 1",
+      "operational_en": "CP-1"
+    },
+    {
+      "equipment": "COMPRESSOR",
+      "display_order": 16,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "सीपी- 2",
+      "operational_en": "CP-2"
+    }
+  ]
+}

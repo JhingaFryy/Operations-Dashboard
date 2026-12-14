@@ -1,0 +1,636 @@
+{
+ "source": {
+  "document": "M9-HRMinor Checksheet.pdf",
+  "pages_used": "1-7",
+  "title_printed": "3-PHASE LOCO (WAP-5 & WAP-7) INSPECTION CHECKSHET-TRS/M9HR/BL (pages 1-4); 3-PHASE LOCO (WAG-9) INSPECTION CHECKSHET-TRS/M9HR/BL (pages 5-7)",
+  "document_number_printed": "M9HR/CS/01-A",
+  "effective_date_printed": "15/07/2026",
+  "pages": 7,
+  "transcription_version": 1,
+  "transcribed_on": "2026-09-22",
+  "technology": "3_PHASE",
+  "schema_version": 2,
+  "standard_column_printed": true,
+  "applicability_mode": "variant_aware",
+  "source_nature": "blank_printed_form",
+  "operational_language": "en",
+  "printed_second_language": "hi",
+  "model_scope": {
+   "printed_scope_passenger": "WAP-5 & WAP-7",
+   "printed_scope_goods": "WAG-9",
+   "approved_runtime_scope": {
+    "shared_core": "every 3_PHASE model (loco_models NULL)",
+    "HOTEL_LOAD_CONVERTER": [
+     "WAP7"
+    ]
+   },
+   "WAP5": "held/unassigned pending explicit business confirmation: WAP-5 does NOT receive the WAP-7-only HLC (fail closed). It is 3_PHASE, so it resolves the shared core like every 3_PHASE model.",
+   "decision": "user decisions 2, 16 (2026-09-22): HLC WAP-7 only; WAP-5 not silently included"
+  },
+  "method": "The WAP-5 & WAP-7 copy (pages 1-4) and the WAG-9 copy (pages 5-7) were compared row by row at full resolution: blocks 01-11 are identical in English text, Hindi text, order, schedules and Standards (line wrapping aside) - one shared transcription. Block 12 Hotel Load Converter exists only on the passenger copy. English is the operational text; the printed Hindi is kept in activity_hi.",
+  "notes": [
+   "Traction Converter: the WAP-7 copy's 'Only IC' is a handwritten annotation striking the printed IA/IB/IC; the printed IA/IB/IC is used (decision 4). The WAG-9 copy prints IA/IB/IC unannotated.",
+   "Harmonic Filter Capacitor: the activity prints 380 µF to 420 µf and the Standard prints 'Standard 399 µF (±5%)' - both kept as printed, not reconciled; no numeric validation (decision 15).",
+   "No filled data: the form is blank apart from a sticky note, the struck-through Traction Converter schedule with 'Only IC', and a hand-circled 'IC' on Harmonic Filter Capacitor (printed IC underneath)."
+  ]
+ },
+ "equipment": [
+  {
+   "code": "VACUUM_CIRCUIT_BREAKER",
+   "code_is_printed": false,
+   "name": "Vacuum Circuit Breaker",
+   "printed_title": "Vacuum Circuit Breaker",
+   "printed_block_number": "01",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check insulator of VCB, Main bushing, lightening arrestor for cracks, chip off & flash marks. If damaged in service, renew it. Also, ensure tightness of connecting shunts.",
+     "standard": "Normal",
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "VCB तथा लाइटनिंग अरेस्टर के इंसुलेटर में दरार, टूट-फूट (चिपिंग) एवं फ्लैश के निशानों की जाँच करें। यदि सेवा के दौरान इनमें कोई क्षति पाई जाए, तो उन्हें बदलें। साथ ही, कनेक्टिंग शंटों की कसावट सुनिश्चित करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check contact spring (Earthing contact)",
+     "standard": "Normal",
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "कॉन्टैक्ट स्प्रिंग (अर्थिंग कॉन्टैक्ट) की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check moving contact lever of Auxiliary switch and tension spring & its mounting bolts for breakage.",
+     "standard": "Normal",
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "ऑक्सिलियरी स्विच के मूविंग कॉन्टैक्ट लीवर, टेंशन स्प्रिंग तथा उसके माउंटिंग बोल्टों में टूट-फूट की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the cables & lugs for broken cables, lugs looseness",
+     "standard": "Normal",
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "केबलों एवं लगों में टूट-फूट तथा लगों के ढीलेपन की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Maintenance of Earthing system in 3-phase locomotives type WAP5, WAP7 & WAG9 (As per RDSO/2007/EL/SMI/248 Rev.'0' Dtd. 22.11.2007)",
+     "standard": "Same",
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "3-फेज लोकोमोटिव (WAP5, WAP7 एवं WAG9) के अर्थिंग सिस्टम का अनुरक्षण RDSO/2007/EL/SMI/248 Rev. '0', दिनांक 22.11.2007 के अनुसार करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Ensure the tightness of all fasteners of roof equipments and other equipments foundations and also connections.",
+     "standard": "Ensured",
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "रूफ उपकरणों तथा अन्य उपकरणों के फाउंडेशन, सभी फास्टनरों एवं विद्युत कनेक्शनों की कसावट सुनिश्चित करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "VCB air dryer to be maintained.",
+     "standard": "AS per SMI 137",
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "VCB एयर ड्रायर का अनुरक्षण निर्धारित मानकों के अनुसार करें।"
+    }
+   ]
+  },
+  {
+   "code": "TRACTION_CONVERTER",
+   "code_is_printed": false,
+   "name": "Traction Converter",
+   "printed_title": "Traction Converter",
+   "printed_block_number": "02",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Clean the isolating blade and spring contact of Earthing switch. Lightly lubricate with the specified grease.",
+     "standard": "Cleaned & Lubricated",
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "अर्थिंग स्विच के आइसोलेटिंग ब्लेड तथा स्प्रिंग कॉन्टैक्ट को साफ करें। उन पर निर्धारित ग्रीस की हल्की मात्रा लगाएँ।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Clean resonance circuit capacitor.",
+     "standard": "Cleaned",
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "रेज़ोनेंस सर्किट कैपेसिटर को साफ करें।"
+    }
+   ],
+   "handwritten_annotation": "WAP-7 copy only: the printed 'IA/IB/IC' is struck through and 'Only IC' is handwritten. Filled-record annotation - the PRINTED IA/IB/IC is used (user decision 4)."
+  },
+  {
+   "code": "HB_CUBICLE",
+   "code_is_printed": false,
+   "name": "HB Cubicle",
+   "printed_title": "HB Cubicle",
+   "printed_block_number": "03",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the tightness and condition of capacitor, RLC plate and all diode boxes.",
+     "standard": "Normal",
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "कैपेसिटर, HB पैनल के नीचे स्थित RLC प्लेट,, सभी डायोड बॉक्स, आदि की स्थिति तथा कसावट की जाँच करें।"
+    }
+   ]
+  },
+  {
+   "code": "SURGE_ARRESTOR",
+   "code_is_printed": false,
+   "name": "Surge Arrestor",
+   "printed_title": "Surge Arrestor",
+   "printed_block_number": "04",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Examine and clean the Porcelain/Polymer insulator and with soap water and dry cloth. Check for cracks, burnt and damage.",
+     "standard": "Checked",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "पोर्सिलेन/पॉलिमर इंसुलेटर का निरीक्षण करें तथा उसे साबुन के पानी और सूखे कपड़े से साफ करें। उसमें दरार, जलने के निशान एवं अन्य किसी प्रकार की क्षति की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Measure the IR Value of Both Surge Arrestors. (As per TC-0136)",
+     "standard": "Shouldn't be less than 01 GΩ",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "दोनों सर्ज अरेस्टरों का IR मान मापें।"
+    }
+   ]
+  },
+  {
+   "code": "KEY_INTER_LOCKING",
+   "code_is_printed": false,
+   "name": "Key Inter locking",
+   "printed_title": "Key Inter locking",
+   "printed_block_number": "05",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check all keys are present & the complete system is operational.",
+     "standard": "Ensured",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सुनिश्चित करें कि सभी चाबियाँ उपलब्ध हैं तथा संपूर्ण प्रणाली कार्यशील है।"
+    }
+   ]
+  },
+  {
+   "code": "EQUIPMENTS_EARTHING",
+   "code_is_printed": false,
+   "name": "Equipments Earthing",
+   "printed_title": "Equipments Earthing",
+   "printed_block_number": "06",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check all Earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "उपकरणों पर स्थित सभी अर्थिंग पॉइंट्स की जाँच करें तथा सुनिश्चित करें कि वे सही स्थिति में हैं।"
+    }
+   ]
+  },
+  {
+   "code": "EARTHING_SWITCH_BV_BOX",
+   "code_is_printed": false,
+   "name": "Earthing Switch (BV BOX)",
+   "printed_title": "Earthing Switch (BV BOX)",
+   "printed_block_number": "07",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the arm of Earthing switch for any sign for any defect, play and crack etc, copper braid is undamaged and properly connected.",
+     "standard": "Ensured",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "अर्थिंग स्विच की भुजा में किसी भी प्रकार की खराबी, ढीलापन तथा दरार आदि के लक्षणों की जाँच करें। साथ ही, सुनिश्चित करें कि कॉपर ब्रेड क्षतिग्रस्त न हो तथा सही प्रकार से जुड़ी हुई हो।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Clean and Lubricate the copper braid.",
+     "standard": "Cleaned & Greased",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "कॉपर ब्रेड को साफ करें तथा उस पर निर्धारित ग्रीस लगाएँ।"
+    }
+   ]
+  },
+  {
+   "code": "HARMONIC_FILTER_CAPACITOR",
+   "code_is_printed": false,
+   "name": "Harmonic Filter Capacitor",
+   "printed_title": "Harmonic Filter Capacitor",
+   "printed_block_number": "08",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of capacitors for leakages and Check resistance and discharging resistors, for overheating.",
+     "standard": "Checked",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "कैपेसिटरों में किसी भी प्रकार के रिसाव (लीकेज) की जाँच करें तथा रेजिस्टेंस, डिस्चार्जिंग रेजिस्टर्स, आदि में अत्यधिक गर्म होने (ओवरहीटिंग) के लक्षणों की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Value of Capacitor bank should be in between 380 µF to 420 µf.",
+     "standard": "Standard 399 µF (±5%)",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "कैपेसिटर बैंक का धारिता मान 380 µF से 420 µF के बीच होना चाहिए।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Visually inspect the capacitor elements inside the cubicle, checking for signs of damage.",
+     "standard": "Inspected",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "क्यूबिकल के अंदर स्थित कैपेसिटर एलिमेंट्स का दृश्य निरीक्षण करें तथा उनमें किसी भी प्रकार की क्षति के संकेतों की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Check the FB cable junction for tightness cable rubbing and overheating.",
+     "standard": "Checked",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "FB केबल जंक्शन की कसावट, केबल के रगड़ाव तथा अत्यधिक गर्म होने (ओवरहीटिंग) के लक्षणों की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Ensure tightness of various electrical connections in FB Cubicles.",
+     "standard": "Ensured",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "FB केबल जंक्शन की कसावट, केबल के रगड़ाव तथा अत्यधिक गर्म होने (ओवरहीटिंग) के लक्षणों की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Ensure that various foundation bolts, body support bolts and support plates of FB cubicle are intact and tight.",
+     "standard": "Ensured",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "FB क्यूबिकल के सभी फाउंडेशन बोल्ट, बॉडी सपोर्ट बोल्ट तथा सपोर्ट प्लेटों की सही स्थिति एवं कसावट सुनिश्चित करें।"
+    }
+   ]
+  },
+  {
+   "code": "RTIS",
+   "code_is_printed": false,
+   "name": "RTIS",
+   "printed_title": "RTIS",
+   "printed_block_number": "09",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Ensure the antenna, display unit and all associated connectors are in proper condition and securely connected.",
+     "standard": "Ensured",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "एंटीना, डिस्प्ले यूनिट तथा उसके सभी संबंधित कनेक्टरों की उचित स्थिति एवं सुरक्षित कनेक्शन सुनिश्चित करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Ensure that the RTI MCB is in the \"ON\" position.",
+     "standard": "Ensured",
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सुनिश्चित करें कि RTI का MCB \"ON\" स्थिति में हो।"
+    }
+   ]
+  },
+  {
+   "code": "BATTERY_BOX",
+   "code_is_printed": false,
+   "name": "Battery Box",
+   "printed_title": "Battery Box",
+   "printed_block_number": "10",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Visually inspect the battery box for any external hits and damages. Repair, if required. Check tightness of safety locks.",
+     "standard": "Found Properly",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "बैटरी बॉक्स का बाहरी आघात (डेंट), टूट-फूट एवं अन्य क्षति के लिए दृश्य निरीक्षण करें। आवश्यकता होने पर मरम्मत करें। सेफ्टी लॉक की कसावट की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Clean the dust and electrolyte from the battery, battery box and tray.",
+     "standard": "Cleaned",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "बैटरी, बैटरी बॉक्स तथा ट्रे पर जमी धूल एवं इलेक्ट्रोलाइट को साफ करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of the door seal, door lock and replace if any damaged or faulty. Apply a small amount of a suitable lubricant to the locking handle pivots and Greasing to be done in bearing of battery box trolley.",
+     "standard": "Proper & Lubricated",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "डोर सील एवं डोर लॉक की स्थिति की जाँच करें। यदि कोई क्षतिग्रस्त या दोषपूर्ण हो तो उसे बदलें। लॉकिंग हैंडल के पिवट पर उपयुक्त स्नेहक की थोड़ी मात्रा लगाएँ तथा बैटरी बॉक्स ट्रॉली के बेयरिंग में ग्रीसिंग करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Ensure proper provisioning of inter battery packing spacers.",
+     "standard": "Ensured",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "इंटर-बैटरी पैकिंग स्पेसरों की उचित उपलब्धता एवं सही फिटमेंट सुनिश्चित करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Visually inspect RDPT of the battery box hanging support for cracknesss",
+     "standard": "No Cracks",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "बैटरी बॉक्स हैंगिंग सपोर्ट का RDPT द्वारा दरारों के लिए निरीक्षण करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Ensure tightness of fixing bolts between battery box support and its fixtures.",
+     "standard": "Ensured",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "बैटरी बॉक्स सपोर्ट एवं उसके फिक्स्चर के बीच लगे फिक्सिंग बोल्टों की कसावट सुनिश्चित करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check cable layout, hose fittings and no cable rubbing inside & outside",
+     "standard": "Properly fitted",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "केबल लेआउट एवं होज़ फिटिंग की जाँच करें तथा सुनिश्चित करें कि अंदर या बाहर कहीं भी केबल का रगड़ाव न हो।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check breather provided on battery box & ensure Earthing cable of BA box.",
+     "standard": "Ensured",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "बैटरी बॉक्स पर लगे ब्रीदर की जाँच करें तथा BA बॉक्स की अर्थिंग केबल सही एवं सुरक्षित रूप से जुड़ी होने की पुष्टि करें।"
+    }
+   ]
+  },
+  {
+   "code": "BATTERY_SET",
+   "code_is_printed": false,
+   "name": "Battery Set",
+   "printed_title": "Battery Set",
+   "printed_block_number": "11",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Cleaning /blowing of battery and its surroundings and ventilation cap.",
+     "standard": "Cleaned & Blown",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "बैटरी, उसके आसपास के भाग तथा वेंटिलेशन कैप की सफाई एवं एयर ब्लोइंग करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check tightness of electrical connections and apply white petroleum jelly.",
+     "standard": "Ensured & Applied",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "विद्युत कनेक्शनों की कसावट की जाँच करें तथा उन पर सफेद पेट्रोलियम जेली लगाएँ।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check leakage in battery.",
+     "standard": "No Leakage",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "बैटरी में किसी प्रकार के रिसाव (लीकेज) की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check specific gravity of electrolyte & Individual cell voltage.",
+     "standard": "Checked",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "इलेक्ट्रोलाइट का विशिष्ट गुरुत्व (Specific Gravity) तथा प्रत्येक सेल का वोल्टेज जाँचें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check electrolyte and top up when necessary to prevent level dropping below specified level.",
+     "standard": "Checked",
+     "page": 3,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "इलेक्ट्रोलाइट स्तर की जाँच करें तथा आवश्यकता होने पर निर्धारित स्तर बनाए रखने के लिए इलेक्ट्रोलाइट/डिस्टिल्ड वाटर का टॉप-अप करें।"
+    }
+   ]
+  },
+  {
+   "code": "HOTEL_LOAD_CONVERTER",
+   "code_is_printed": false,
+   "name": "Hotel Load Converter",
+   "printed_title": "Hotel Load Converter",
+   "printed_block_number": "12",
+   "page": 4,
+   "checkpoints": [
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check door gaskets for damages. If found damaged, Changed the same.",
+     "standard": "Checked",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "दरवाजे के गैस्केट में किसी भी प्रकार की क्षति की जाँच करें। यदि क्षतिग्रस्त पाए जाएँ, तो उन्हें बदलें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the sealing of the cable entry into the panel (To stop the dust entry).",
+     "standard": "Checked",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "पैनल में केबल प्रवेश (केबल एंट्री) की सीलिंग की जाँच करें, ताकि धूल का प्रवेश रोका जा सके।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the dust ingress into the HLC. Use a vacuum cleaner to clean.",
+     "standard": "Checked",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "HLC के अंदर धूल के प्रवेश की जाँच करें। सफाई के लिए वैक्यूम क्लीनर का उपयोग करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check tightness of connections at input, output and Control cable.",
+     "standard": "Checked",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "इनपुट, आउटपुट तथा कंट्रोल केबल के सभी कनेक्शनों की कसावट की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check functioning Churing fans and replace in case of any abnormality.",
+     "standard": "Checked",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "चर्निंग फैनों के कार्यनिष्पादन की जाँच करें तथा किसी भी असामान्यता पाए जाने पर उन्हें बदलें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the connectors of the panel.",
+     "standard": "Checked",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "पैनल के कनेक्टरों की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Check the door locks of the panel.",
+     "standard": "Checked",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "पैनल के दरवाजों के लॉक की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Visual inspection of HLC pre-charge resistor, Replace if damaged/ overheated.",
+     "standard": "Inspected",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "HLC प्री-चार्ज रेजिस्टर का दृश्य निरीक्षण करें। यदि वह क्षतिग्रस्त हो या अत्यधिक गर्म होने के लक्षण पाए जाएँ, तो उसे बदलें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Visually inspect the Hotel Load Converter RC Filter and discharge resistors for signs of overheating.",
+     "standard": "Inspected",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "होटल लोड कन्वर्टर (HLC) के RC फ़िल्टर तथा डिस्चार्ज रेजिस्टरों का दृश्य निरीक्षण करें और उनमें अत्यधिक गर्म होने (ओवरहीटिंग) के लक्षणों की जाँच करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IA/IB/IC",
+     "activity": "Cleaning of doors filters (Siemens make).",
+     "standard": "Cleaned",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सीमेंस निर्मित डोर फ़िल्टरों की सफाई करें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Replace Door filter in Siemens make HLC.",
+     "standard": "Cleaned",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "सीमेंस निर्मित HLC में डोर फ़िल्टर बदलें।"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity": "Check the earth connections of the panel",
+     "standard": "Cheked",
+     "page": 4,
+     "applicability_source": "printed_on_equipment_block",
+     "activity_hi": "पैनल के अर्थ कनेक्शनों की जाँच करें।"
+    }
+   ],
+   "loco_models": [
+    "WAP7"
+   ]
+  }
+ ],
+ "ambiguities": [
+  {
+   "id": "M9HR3-WAP5-SCOPE",
+   "equipment": "HOTEL_LOAD_CONVERTER",
+   "severity": "warning",
+   "text": "Printed passenger scope is 'WAP-5 & WAP-7'; the approved runtime scope is WAP-7 only. WAP-5 is held/unassigned for the HLC pending business confirmation."
+  },
+  {
+   "id": "M9HR3-CAPACITOR",
+   "equipment": "HARMONIC_FILTER_CAPACITOR",
+   "severity": "warning",
+   "text": "Activity 380-420 µF vs Standard 399 µF (±5%) = 379.05-418.95 µF: printed values disagree; both kept."
+  },
+  {
+   "id": "M9HR3-FB-HINDI-DUPLICATE",
+   "equipment": "HARMONIC_FILTER_CAPACITOR",
+   "severity": "info",
+   "text": "Row 5 ('Ensure tightness of various electrical connections in FB Cubicles.') prints the same Hindi as row 4 (FB cable junction). Kept as printed on both copies."
+  },
+  {
+   "id": "M9HR3-TEXT-AS-PRINTED",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Kept verbatim: 'lightening arrestor', 'Same' (VCB Standard), 'µf', 'cracknesss', 'Churing fans', 'Changed the same', 'Cheked', 'RLC प्लेट,,' and the malformed first glyph of 'gaskets' (HLC row 1)."
+  },
+  {
+   "id": "M9HR3-TC-ANNOTATION",
+   "equipment": "TRACTION_CONVERTER",
+   "severity": "info",
+   "text": "Handwritten 'Only IC' (WAP-7 copy) is an annotation, not source; printed IA/IB/IC used."
+  }
+ ]
+}

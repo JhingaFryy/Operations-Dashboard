@@ -1,0 +1,752 @@
+{
+  "source": {
+    "document": "M8-HR Minor Checksheet.pdf",
+    "pages_used": "3-5",
+    "title_printed": "Western Railway / ELECTRIC LOCO SHED VALSAD / Check sheet for 3 Phase During Minor Sch (IA,IB,IC)",
+    "reference_printed": "Ref.:- RDSO Lt.- EL/3.1.35/16 dt-07/02/12 (Updated-15/07/2026)",
+    "pages": 3,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-22",
+    "technology": "3_PHASE",
+    "schema_version": 2,
+    "standard_column_printed": true,
+    "applicability_mode": "variant_aware",
+    "source_nature": "filled_register_page",
+    "method": "Printed layout: Sr. No | Sch. | Schedule Activity | Standard | Action taken/Actual. Only the printed text is transcribed. The Standard column is printed on every block but filled only for blocks 1-3; a blank Standard cell stays null (standard_cell_blank), never inferred.",
+    "notes": [
+      "Technology-wide (decision 3): the source does not distinguish WAP-7 from WAG9-family; every slot, including HOTEL LOAD CONVERTER 1 & 2 (HLC), has loco_models NULL.",
+      "PRIMARY VOLTAGE TRANSFORMER row 3 prints 'IA0' alone: literal runtime variant IA0 only (decision 9).",
+      "HIGH VOLTAGE BUSHING row 3 prints '(IC)' in its own text inside an IA/IB/IC block: runtime IC family (decision 11); block schedule and row text both kept.",
+      "TRACTION CONVERTER (SR) row 1 (coolant sample) prints no schedule: HELD (decision 10). Row 2 on page 5 (no heading repeated) continues the same block and keeps the slot actionable on every variant.",
+      "Printed block numbers 3, 4 and 9 and some row serials are cut off in the scan; they are recorded as printed_block_number from the printed sequence, and unreadable row serials stay null.",
+      "Filled-record data excluded: Loco No. 41688, SCH IB, Date 12/8/26, every Action taken/Actual entry, the handwritten MUB readings 'SR-1 3.1Ω / SR-2 3.1Ω', the dashes against HLC and Traction Converter row 1, the technician's name, the section supervisor's remark and signature, the 'T/B Booking' note and scan marks ('Page 4 of 4', '155')."
+    ]
+  },
+  "totals": {
+    "equipment": 11,
+    "optional_equipment": 0,
+    "templates": 11,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 36,
+    "template_common": 33,
+    "template_ic_specific": 3,
+    "held_checkpoints": 1,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 0
+  },
+  "equipment": [
+    {
+      "source_code": "MAIN_TRANSFORMER",
+      "code_is_printed": false,
+      "name": "MAIN TRANSFORMER",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 10,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 10,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 10,
+            "IA0": 10,
+            "IB": 10,
+            "IC": 10,
+            "IC0": 10
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "At Middle strip",
+            "Blue",
+            "Checked & Found intact",
+            "Ensured",
+            "Intact",
+            "Intact & cleaned, Ensured",
+            "No leakage & Proper",
+            "Proper",
+            "Send to M/Lab"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "printed_block_number": "1",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-MT-BLANK-ROW",
+        "M8HR3-SERIALS-CUT"
+      ]
+    },
+    {
+      "source_code": "OIL_COOLING_UNIT_RADIATOR",
+      "code_is_printed": false,
+      "name": "OIL COOLING UNIT RADIATOR",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 4,
+            "IB": 3,
+            "IC": 4,
+            "IC0": 4
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Cleaned",
+            "Done & Ensured",
+            "No Leakage/ damage"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            null
+          ],
+          "pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "printed_block_number": "2",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-SERIALS-CUT"
+      ]
+    },
+    {
+      "source_code": "HARMONIC_RESISTANCE",
+      "code_is_printed": false,
+      "name": "HARMONIC RESISTANCE (ROOF EQUIPMENT)",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Normal & cleaned"
+          ],
+          "source_serial_numbers": [
+            null
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "printed_block_number": "3",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-SERIALS-CUT"
+      ]
+    },
+    {
+      "source_code": "PRIMARY_VOLTAGE_TRANSFORMER",
+      "code_is_printed": false,
+      "name": "PRIMARY VOLTAGE TRANSFORMER (ROOF EQUIPMENT)",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 3,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "printed_block_number": "4",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-SERIALS-CUT"
+      ]
+    },
+    {
+      "source_code": "HIGH_VOLTAGE_BUSHING",
+      "code_is_printed": false,
+      "name": "HIGH VOLTAGE BUSHING (ROOF EQUIPMENT)",
+      "display_order": 5,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 4,
+            "IB": 3,
+            "IC": 4,
+            "IC0": 4
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "printed_block_number": "5",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-SERIALS-CUT"
+      ]
+    },
+    {
+      "source_code": "AUXILIARY_TRANSFORMER",
+      "code_is_printed": false,
+      "name": "AUXILIARY TRANSFORMER (1000/415 Volt)",
+      "display_order": 6,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 4,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 4,
+            "IA0": 4,
+            "IB": 4,
+            "IC": 4,
+            "IC0": 4
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "printed_block_number": "6",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-SERIALS-CUT"
+      ]
+    },
+    {
+      "source_code": "CONSERVATOR_1_2",
+      "code_is_printed": false,
+      "name": "CONSERVATOR 1&2",
+      "display_order": 7,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 4,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 4,
+            "IA0": 4,
+            "IB": 4,
+            "IC": 4,
+            "IC0": 4
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "printed_block_number": "7",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-SERIALS-CUT"
+      ]
+    },
+    {
+      "source_code": "TRACTION_CONVERTER_SR",
+      "code_is_printed": false,
+      "name": "TRACTION CONVERTER (SR)",
+      "display_order": 8,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [
+            {
+              "source_serial_no": "1",
+              "kind": "checkpoint",
+              "activity": "Coolant sample checking- pH, Ethylene Glycol %, Reverse Alkaline",
+              "printed_sch": null,
+              "reading_of_serial": null,
+              "page": 4,
+              "reason": "M8-HR 3_PHASE (user decision 10, 2026-09-22): the coolant-sample row prints NO schedule; no variant is inferred. Kept in source and audit; not materialized until a schedule is provided."
+            }
+          ],
+          "held_checkpoint_count": 1,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_previous_page_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "printed_block_number": "8",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-SERIALS-CUT"
+      ]
+    },
+    {
+      "source_code": "MAIN_BUSHING_HV_CABLE_WITH_PLUG",
+      "code_is_printed": false,
+      "name": "MAIN BUSHING HV CABLE WITH PLUG",
+      "display_order": 9,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2"
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "printed_block_number": "9",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-SERIALS-CUT"
+      ]
+    },
+    {
+      "source_code": "MUB_RESISTOR",
+      "code_is_printed": false,
+      "name": "MUB RESISTOR",
+      "display_order": 10,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2"
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "printed_block_number": "10",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-SERIALS-CUT"
+      ]
+    },
+    {
+      "source_code": "HOTEL_LOAD_CONVERTER",
+      "code_is_printed": false,
+      "name": "HOTEL LOAD CONVERTER 1 & 2 (HLC)",
+      "display_order": 11,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "printed_block_number": "11",
+      "ambiguity_flags": [
+        "M8HR3-TEXT-AS-PRINTED",
+        "M8HR3-SERIALS-CUT"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M8HR3-TEXT-AS-PRINTED",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Kept verbatim: 'surrounding are' (MT 1), 'Dissolve Gas Analysis' (MT 2), 'guage' (MT 4), 'stoochi' (MT 8) vs 'stuchi' (Conservator 4), 'jaly' (OCU 4), 'RTV to Applied (IC)' (HVB 3)."
+    },
+    {
+      "id": "M8HR3-MT-BLANK-ROW",
+      "equipment": "MAIN_TRANSFORMER",
+      "severity": "info",
+      "text": "A blank printed row follows Main Transformer row 10; it carries no text and seeds nothing."
+    },
+    {
+      "id": "M8HR3-SERIALS-CUT",
+      "equipment": "*",
+      "severity": "info",
+      "text": "The scan cuts off block numbers 3, 4, 9 and the serials of OCU row 4 and Harmonic Resistance row 1."
+    }
+  ],
+  "runtime_schedule_overrides": [
+    {
+      "equipment": "PRIMARY_VOLTAGE_TRANSFORMER",
+      "display_order": 3,
+      "source_serial_no": "3",
+      "printed_sch": "IA0",
+      "runtime_schedule": "IA0",
+      "rule": "literal_runtime_variant",
+      "note": "M8-HR 3_PHASE (user decision 9, 2026-09-22): the row prints 'IA0' alone - applicable ONLY to runtime variant IA0, never expanded to IC / IC0.",
+      "variants": [
+        "IA0"
+      ]
+    },
+    {
+      "equipment": "HIGH_VOLTAGE_BUSHING",
+      "display_order": 3,
+      "source_serial_no": "3",
+      "printed_sch": "IA/IB/IC",
+      "runtime_schedule": "IC",
+      "rule": "printed_in_activity_text",
+      "note": "M8-HR 3_PHASE (user decision 11, 2026-09-22): block_schedule IA/IB/IC, but the row's own printed text ends '(IC)' - activity_specific_schedule IC controls the runtime field (IA0, IC, IC0).",
+      "variants": [
+        "IA0",
+        "IC",
+        "IC0"
+      ]
+    }
+  ]
+}

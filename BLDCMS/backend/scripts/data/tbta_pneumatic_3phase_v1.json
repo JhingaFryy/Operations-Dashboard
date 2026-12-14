@@ -1,0 +1,1193 @@
+{
+  "performa_family": "PNEUMATIC_TESTING",
+  "technology": "3_PHASE",
+  "template_code": "3PH-PNEU-TBTA",
+  "template_name": "Pneumatic Testing",
+  "section_id": 18,
+  "section_name": "SHIFT",
+  "equipment_id": null,
+  "source_document": "Pneumatic tesing.pdf",
+  "transcription_version": "v1",
+  "workflow_stage_types": [
+    "TEST_BEFORE",
+    "TEST_AFTER"
+  ],
+  "schedule_family": "MINOR",
+  "schedule_variants": [
+    "IA",
+    "IA0",
+    "IB",
+    "IC",
+    "IC0"
+  ],
+  "source_sn_rows": 21,
+  "notes": [
+    "Template name spelling corrected from the source filename ('Pneumatic tesing.pdf').",
+    "ONE template mapped to BOTH stages. The source's 'Pre Testing' and 'Final Testing' columns are the TEST_BEFORE and TEST_AFTER checksheets of this same template - one template_fields row yields one value in each. No pre/final field pair is created.",
+    "SN 20 has NO sub-item (d). Preserved exactly as printed; no row invented to fill the gap. The existing 3PH-TBTA performa records this same anomaly for its own SN 20.",
+    "'Regression through A9 & RS' is printed inside SN 20 with no sub-item letter. Kept in its printed position rather than being given a letter.",
+    "SN 21 AIR FLOW contains unlabelled empty grid boxes in addition to the captioned readings. No field is created for a box whose meaning is not printed.",
+    "Labels are English-only: the source carries no Hindi text, so label_hi is null throughout (the Bogie & Underframe performas are bilingual)."
+  ],
+  "groups": [
+    {
+      "group_key": "pneu_main",
+      "title_en": "Pneumatic Testing - Testing Parameters and Standards",
+      "title_hi": null,
+      "source_section": "Pneumatic tesing.pdf, pages 1-2",
+      "loco_models": null
+    }
+  ],
+  "fields": [
+    {
+      "field_key": "pn_sn01",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Time taken by CPA",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 1,
+      "standard_value": "Max 60 sec",
+      "unit": "sec"
+    },
+    {
+      "field_key": "pn_sn02",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Setting of CPA safety valve",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 2,
+      "standard_value": "8.5 +- 0.25 kg/cm2",
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn03",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "RS drop",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 3,
+      "standard_value": "0.70 kg/cm2 in 5 min"
+    },
+    {
+      "field_key": "pn_sn03_pt1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn03",
+      "label_en": "PT1 Raise RS drop",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 4,
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn03_pt2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn03",
+      "label_en": "PT2 Raise RS drop",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 5,
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn04",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Check Setting of duplex check valve",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 6,
+      "standard_value": "5.0 +- 0.10 kg/cm2",
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn05",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Time taken by Both CP",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 7
+    },
+    {
+      "field_key": "pn_sn05_cp1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn05",
+      "label_en": "Time taken by CP1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 8,
+      "standard_value": "max 7 min",
+      "unit": "min"
+    },
+    {
+      "field_key": "pn_sn05_cp2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn05",
+      "label_en": "Time taken by CP2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 9,
+      "standard_value": "max 7 min",
+      "unit": "min"
+    },
+    {
+      "field_key": "pn_sn06",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Timing of CP to create pressure",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 10,
+      "standard_value": "8.0 to 9.0 kg/cm2 (KNORR - 40sec / SWIL - 30sec / ELGI - 30sec)"
+    },
+    {
+      "field_key": "pn_sn06_cp1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn06",
+      "label_en": "CP1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 11,
+      "unit": "sec"
+    },
+    {
+      "field_key": "pn_sn06_cp2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn06",
+      "label_en": "CP2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 12,
+      "unit": "sec"
+    },
+    {
+      "field_key": "pn_sn07",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "RGCP range",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 13,
+      "standard_value": "Cut in 8.00 kg/cm2, Cut out 10.0 kg/cm2"
+    },
+    {
+      "field_key": "pn_sn07_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn07",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "text",
+      "required": true,
+      "display_order": 14
+    },
+    {
+      "field_key": "pn_sn07_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn07",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "text",
+      "required": true,
+      "display_order": 15
+    },
+    {
+      "field_key": "pn_sn08",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Air Dryer working to be check.",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 16
+    },
+    {
+      "field_key": "pn_sn08a",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn08",
+      "label_en": "a. Check cyclic operation of air drier",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 17,
+      "standard_value": "2 min for drying & re-generation",
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn08b",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn08",
+      "label_en": "b. Check the colors of humidity indicator",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 18,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn08c",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn08",
+      "label_en": "c. Position of the air dryer coc",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 19,
+      "standard_value": "13, 14 in service & 187 in isolated",
+      "options": [
+        "OK",
+        "Not OK"
+      ],
+      "source_provenance": "Source prints 'coc' (cock)."
+    },
+    {
+      "field_key": "pn_sn09",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Working of Auto drain valve",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 20,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn10",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Operation time of Unloaded valve",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 21,
+      "standard_value": "apx. 12 sec",
+      "unit": "sec"
+    },
+    {
+      "field_key": "pn_sn11",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Checking of MR safety valve",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 22,
+      "standard_value": "10.5 +- 0.2 kg/cm2",
+      "unit": "kg/cm2",
+      "source_provenance": "Source prints 'l0.5' (lowercase L); read as 10.5."
+    },
+    {
+      "field_key": "pn_sn12",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Setting of CP safety valve",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 23,
+      "standard_value": "11.50 +- 0.35 kg/cm2",
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn13",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Checking of BP drop in 5 min",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 24,
+      "standard_value": "Max. drop 0.15 kg/cm2",
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn14",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Checking of FP drop in 5 min",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 25,
+      "standard_value": "Max. drop 0.7 kg/cm2",
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn15",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Checking of MR drop in 15 min",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 26,
+      "standard_value": "Max. drop 1 kg/cm2",
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn16",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Checking of CP capacity on 7.5mm test plate",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 27,
+      "standard_value": "Max. drop 0.7 kg/cm2",
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn17",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Checking of FP capacity on 5.5mm test plate",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 28,
+      "standard_value": "Max. drop 0.5 kg/cm2",
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn18",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Position of isolating cock on pneumatic panel.",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 29,
+      "standard_value": "70, 74, 136 in open condition & 47 in close condition",
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn19",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "Working of Panto Selection Switch",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 30,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "ITEM/POSITION",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 31,
+      "source_provenance": "Printed column pair Cab1 / Cab2 applies to every sub-item below."
+    },
+    {
+      "field_key": "pn_sn20a",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "a. BP Pressure",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 32,
+      "standard_value": "5 +- 0.1 kg/cm2"
+    },
+    {
+      "field_key": "pn_sn20a_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20a",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 33,
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn20a_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20a",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 34,
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn20b",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "b. FP Pressure",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 35,
+      "standard_value": "6 +- 0.2 kg/cm2"
+    },
+    {
+      "field_key": "pn_sn20b_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20b",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 36,
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn20b_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20b",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 37,
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn20c",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "c. BC pressure",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 38,
+      "standard_value": "SA9: WAP-5 = 5.15 +- 0.30 kg/cm2 / WAP-7 = 3.5 +- 0.20 kg/cm2 / WAG-9 = 3.5 +- 0.20 kg/cm2; A9: WAP-5 = 5.15 +- 0.30 kg/cm2 / WAP-7 = 2.5 +- 0.10 kg/cm2 / WAG-9 = 2.5 +- 0.10 kg/cm2",
+      "source_provenance": "Model-dependent standard preserved verbatim; never split per model."
+    },
+    {
+      "field_key": "pn_sn20c_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20c",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 39,
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn20c_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20c",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 40,
+      "unit": "kg/cm2"
+    },
+    {
+      "field_key": "pn_sn20e",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "e. Direct brake controller timing",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 41,
+      "standard_value": "app- 8 sec Max, rel 10-15 sec"
+    },
+    {
+      "field_key": "pn_sn20e_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20e",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 42,
+      "unit": "sec"
+    },
+    {
+      "field_key": "pn_sn20e_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20e",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 43,
+      "unit": "sec"
+    },
+    {
+      "field_key": "pn_sn20f",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "f. Auto brake controller timing",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 44,
+      "standard_value": "app- sec Max, Rel sec; WAP-5: app 4 +-1 sec, Rel 17.5 +- 2.5 sec; WAP-7: app 7.5 +- 1.5 sec, Rel 17.5 +- 2.5 sec; WAG-9: apply 21 +- 3 sec, Rel 52 +- 7.5 sec",
+      "source_provenance": "Source leaves the generic 'app- sec Max, Rel sec' blank; preserved as printed."
+    },
+    {
+      "field_key": "pn_sn20f_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20f",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 45,
+      "unit": "sec"
+    },
+    {
+      "field_key": "pn_sn20f_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20f",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 46,
+      "unit": "sec"
+    },
+    {
+      "field_key": "pn_sn20g",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "g. Emergency exhaust valve",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 47,
+      "standard_value": "below 2.5 kg/cm2",
+      "source_provenance": "Source prints the phrase twice ('below 2.5 kg/ Emergency exhaust valve (below 2.5 kg/cm2)'); de-duplicated, wording otherwise unchanged."
+    },
+    {
+      "field_key": "pn_sn20g_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20g",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 48,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20g_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20g",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 49,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20x07",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "Regression through A9 & RS",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 50,
+      "source_provenance": "Printed WITHOUT a sub-item letter, between (g) and (h). Preserved in source position."
+    },
+    {
+      "field_key": "pn_sn20x07_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20x07",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 51,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20x07_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20x07",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 52,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20h",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "h. Sanders ( Forward/Reverse)",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 53
+    },
+    {
+      "field_key": "pn_sn20h_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20h",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 54,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20h_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20h",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 55,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20i",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "i. Panto raising/ Lowering time",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 56,
+      "standard_value": "06-10 sec"
+    },
+    {
+      "field_key": "pn_sn20i_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20i",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 57,
+      "unit": "sec"
+    },
+    {
+      "field_key": "pn_sn20i_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20i",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 58,
+      "unit": "sec"
+    },
+    {
+      "field_key": "pn_sn20j",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "j. Check working of PTDC",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 59
+    },
+    {
+      "field_key": "pn_sn20j_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20j",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 60,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20j_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20j",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 61,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20k",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "k. Check working of SOAEB",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 62
+    },
+    {
+      "field_key": "pn_sn20k_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20k",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 63,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20k_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20k",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 64,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20l",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "l. Checking of spray water on L/0 glass",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 65,
+      "source_provenance": "Source prints 'L/0' (digit zero)."
+    },
+    {
+      "field_key": "pn_sn20l_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20l",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 66,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20l_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20l",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 67,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20m",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "m. Checking Dummy of BP/FP pipe",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 68
+    },
+    {
+      "field_key": "pn_sn20m_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20m",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 69,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20m_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20m",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 70,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20n",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20",
+      "label_en": "n. Working of parking brake",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 71,
+      "standard_value": "6 +- 0.15 kg/cm2; WAG9/WAP7 Wheel/No. -2, 6, 7, 11"
+    },
+    {
+      "field_key": "pn_sn20n_cab1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20n",
+      "label_en": "Cab1",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 72,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn20n_cab2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn20n",
+      "label_en": "Cab2",
+      "label_hi": null,
+      "field_type": "select",
+      "required": true,
+      "display_order": 73,
+      "options": [
+        "OK",
+        "Not OK"
+      ]
+    },
+    {
+      "field_key": "pn_sn21",
+      "group_key": "pneu_main",
+      "parent_key": null,
+      "label_en": "AIR FLOW",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 74,
+      "standard_value": "STANDARD VALUE: TMB- 12.0, MRB- 3.0, OCB- 8.0, ScTMB- 13.0, ScMRB- 12.0",
+      "source_provenance": "Diagram-style block. Only the LABELLED readings are transcribed."
+    },
+    {
+      "field_key": "pn_sn21_tmb1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "TMB1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 75
+    },
+    {
+      "field_key": "pn_sn21_tmb2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "TMB2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 76
+    },
+    {
+      "field_key": "pn_sn21_mrb1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "MRB1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 77
+    },
+    {
+      "field_key": "pn_sn21_mrb2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "MRB2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 78
+    },
+    {
+      "field_key": "pn_sn21_scmrb1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "Sc.MRB1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 79
+    },
+    {
+      "field_key": "pn_sn21_scmrb2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "Sc.MRB2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 80
+    },
+    {
+      "field_key": "pn_sn21_sctmb1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "Sc.TMB1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 81
+    },
+    {
+      "field_key": "pn_sn21_sctmb2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "Sc.TMB2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 82
+    },
+    {
+      "field_key": "pn_sn21_ocb1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "OCB1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 83
+    },
+    {
+      "field_key": "pn_sn21_ocb2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "OCB2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 84
+    },
+    {
+      "field_key": "pn_sn21_tm1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "TM1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 85
+    },
+    {
+      "field_key": "pn_sn21_tm2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "TM2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 86
+    },
+    {
+      "field_key": "pn_sn21_tm3",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "TM3",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 87
+    },
+    {
+      "field_key": "pn_sn21_tm4",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "TM4",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 88
+    },
+    {
+      "field_key": "pn_sn21_tm5",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "TM5",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 89
+    },
+    {
+      "field_key": "pn_sn21_tm6",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "TM6",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 90
+    },
+    {
+      "field_key": "pn_sn21_bur1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "BUR 1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 91
+    },
+    {
+      "field_key": "pn_sn21_bur2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "BUR 2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 92
+    },
+    {
+      "field_key": "pn_sn21_bur3",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "BUR 3",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 93
+    },
+    {
+      "field_key": "pn_sn21_hog1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "HOG1",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 94,
+      "source_provenance": "Printed as a 2-cell box with no per-cell caption; cell meaning is not recoverable from the document. Same unresolved ambiguity the existing 3PH-TBTA records for its HOG1/HOG2 rows."
+    },
+    {
+      "field_key": "pn_sn21_hog1_c1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21_hog1",
+      "label_en": "HOG1 - Cell 1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 95,
+      "uncertain": "HOG cell caption not printed in source."
+    },
+    {
+      "field_key": "pn_sn21_hog1_c2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21_hog1",
+      "label_en": "HOG1 - Cell 2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 96,
+      "uncertain": "HOG cell caption not printed in source."
+    },
+    {
+      "field_key": "pn_sn21_hog2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21",
+      "label_en": "HOG2",
+      "label_hi": null,
+      "field_type": "group",
+      "required": false,
+      "display_order": 97,
+      "source_provenance": "Printed as a 2-cell box with no per-cell caption; cell meaning is not recoverable from the document. Same unresolved ambiguity the existing 3PH-TBTA records for its HOG1/HOG2 rows."
+    },
+    {
+      "field_key": "pn_sn21_hog2_c1",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21_hog2",
+      "label_en": "HOG2 - Cell 1",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 98,
+      "uncertain": "HOG cell caption not printed in source."
+    },
+    {
+      "field_key": "pn_sn21_hog2_c2",
+      "group_key": "pneu_main",
+      "parent_key": "pn_sn21_hog2",
+      "label_en": "HOG2 - Cell 2",
+      "label_hi": null,
+      "field_type": "number",
+      "required": true,
+      "display_order": 99,
+      "uncertain": "HOG cell caption not printed in source."
+    }
+  ]
+}

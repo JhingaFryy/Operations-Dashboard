@@ -1,0 +1,2676 @@
+{
+  "source": {
+    "document": "M1HR_Pantograph for Minor Schedule.pdf",
+    "document_header_printed": "ELS/BL/M1HR",
+    "pages": 18,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-21",
+    "technology": "COMMON",
+    "applies_to_technologies": [
+      "3_PHASE",
+      "CONVENTIONAL"
+    ],
+    "schema_version": 2,
+    "standard_column_printed": true,
+    "method": "Visual transcription of the 18 page images (no usable text layer). Printed content only. Loco No., Sch:, Date:, PT-__ (the slot), Work carried out, Staff Name / Designation / Staff Sign and SSE/JE Sign are printed but not seeded - identity, the answer and signatures are owned by the application (D9). Handwritten ticks/underline on pages 17-18 are excluded (D13).",
+    "notes": [
+      "Common Pantograph source for BOTH technologies (user decision D1/D11): all seven performas are selectable alternatives for each physical slot PT-1 and PT-2 of 3_PHASE and CONVENTIONAL.",
+      "Supersedes the legacy 3_PHASE Schunk and FTRTIL LX3600 transcription of migration 032 (source 'M1HR Minor Schedule.pdf'), which stays untouched as history.",
+      "Identical printed blocks are defined once under 'blocks' and included by each performa with that performa's own printed serials, schedule markers and pages, so a shared sentence cannot diverge between performas while every performa keeps its printed numbering."
+    ]
+  },
+  "blocks": {
+    "HRPT_PANTOGRAPH_INSULATOR": [
+      {
+        "activity": "Check the Foot insulator (Pantograph insulator) for crack & flashing.",
+        "standard": "No crack/No flashing"
+      },
+      {
+        "activity": "Check the Pantograph insulator for looseness & any abnormality.",
+        "standard": "No loose"
+      },
+      {
+        "activity": "Clean the Pantograph insulator with soap water/detergent and wipe by dry & clean cloth.",
+        "standard": "Should be Cleaned"
+      },
+      {
+        "activity": "Apply Silicone compund spray on Pantograph insulator (ELRS/TC/0034 (rev. 4), dated 21.07.2008).",
+        "standard": "Should be applied."
+      }
+    ],
+    "HRPT_ROOF_AND_ROOF_BAR": [
+      {
+        "activity": "Check the insulator (Line insulator) for crack & flashing.",
+        "standard": "No crack/No flashing"
+      },
+      {
+        "activity": "Check the roof line insulator for looseness & any abnormality.",
+        "standard": "No loose"
+      },
+      {
+        "activity": "Clean the Porcelain insulator with soap water/detergent and wipe by dry & clean cloth.",
+        "standard": "Should be Cleaned"
+      },
+      {
+        "activity": "Apply Silicone compund spray on Porcelain insulator. ELRS/TC/0034 (rev. 4), dated 21.07.2008.",
+        "standard": "Should be applied."
+      },
+      {
+        "activity": "Check the roof for any foreign material such as wires, pieces of cloth, etc.",
+        "standard": "No foreign material"
+      },
+      {
+        "activity": "Check the tightness of the roof bolts and the support clamps at the roof joints.",
+        "standard": "Should be tightened."
+      },
+      {
+        "activity": "Apply graphite grease to the roof bar clamp and HPT switch clamp.",
+        "standard": "Should be applied."
+      }
+    ],
+    "SAFETY_LINE_ISOLATION": [
+      {
+        "activity": "During inspection, ensure that appropriate safety gloves are worn and the prescribed line isolation and charging procedures are strictly followed. The time of isolation/charging shall be recorded and duly authenticated in the register.",
+        "standard": "Should be followed."
+      }
+    ],
+    "HRPT_DISCONNECTING_EARTHING": [
+      {
+        "activity": "Check the proper condition of pantograph disconnecting & earthing device.",
+        "standard": "Should be in Proper condition"
+      },
+      {
+        "activity": "Pantograph disconnecting & earthing device should be connected.",
+        "standard": "Should be connected."
+      }
+    ],
+    "FTRTIL_CLEANING_LUBRICATION": [
+      {
+        "activity": "Clean the chain properly.",
+        "standard": "Should be cleaned."
+      },
+      {
+        "activity": "Seating of two pins of the upper Rod with Grease.",
+        "standard": "Should be done."
+      },
+      {
+        "activity": "Collector Shoe seating with Grease.",
+        "standard": "Should be done."
+      },
+      {
+        "activity": "Contact surfaces of the flexible connection with Grease.",
+        "standard": "Should be done."
+      },
+      {
+        "activity": "Chain housing along with bearings with Grease.",
+        "standard": "Should be done."
+      },
+      {
+        "activity": "Bearings through the lubricating Nipple.",
+        "standard": "Should be done."
+      },
+      {
+        "activity": "Damper Joints with Grease.",
+        "standard": "Should be done."
+      },
+      {
+        "activity": "Two pins of connection of suspension unit and support of collector head with Grease.",
+        "standard": "Should be done."
+      },
+      {
+        "activity": "Replacement of Air filter Insert. (Must change).",
+        "standard": "Must Change"
+      }
+    ],
+    "AIR_BELLOW_CHAIN_BEARINGS": [
+      {
+        "activity": "Check the air tightness of the pneumatic circuit including air bellow.",
+        "standard": "Should be tightened."
+      },
+      {
+        "activity": "Visual inspection of the Chain. If required, grease with SKF VKG 9.",
+        "standard": "Should be done."
+      },
+      {
+        "activity": "Apply grease on all the bearing joints.",
+        "standard": "Should be done."
+      }
+    ],
+    "HS_PAN_AND_SHUNTS": [
+      {
+        "activity": "Check that the pantograph pan locking pins and spring are in place and secured. Check that the pantograph pan moves freely on it's mounting pins attached to the apex frame. If the movement is not free, check the panto pan for twist, bent and twist of the side beam & looseness and bent of mounting pins.",
+        "standard": "Free movement"
+      },
+      {
+        "activity": "Check the tightness of the shunt connecting screws. If found loose screw, disconnect the shunt from panto pan, clean mating surface and reconnect the shunt with new screws.",
+        "standard": "Should be tightened."
+      },
+      {
+        "activity": "Check all shunts for frayed strained and renew any shunt in which 25% or more of the strands are frayed.",
+        "standard": "Not more than 25%"
+      },
+      {
+        "activity": "Clean foot mounting insulators.",
+        "standard": "Should be cleaned"
+      },
+      {
+        "activity": "Check the foot insulator for any cracks, chipping off etc.",
+        "standard": "No Crack/No chipping off"
+      },
+      {
+        "activity": "Check the contact pressure by keeping the paper between OHE and panto pan. If adequate contact pressure is available then the paper should not fall.",
+        "standard": "Should be adequate"
+      },
+      {
+        "activity": "Check the static contact force by hanging a weight of 07 kg from upper distance of pantograph pan assembly.",
+        "standard": "Should be stable"
+      },
+      {
+        "activity": "Check the split pin of damper assembly, mechanism assembly, steady link assembly, upper articulation assembly, plunger box assembly and throttle valve assembly.",
+        "standard": "Should be proper"
+      },
+      {
+        "activity": "Ensure availability of all split pins and tightness of bolts, fasteners.",
+        "standard": "Avaliable"
+      },
+      {
+        "activity": "Ensure availability and intactness of rubber Stops.",
+        "standard": "Avaliable/Intacted"
+      },
+      {
+        "activity": "Ensure no broken petticoats of pantograph insulator.",
+        "standard": "No broken"
+      }
+    ],
+    "HS_METALLISED_CARBON_STRIP": [
+      {
+        "activity": "Clean and check for grooves, worn or any other abnormality on the surface or breakge of metallised carbon strips. Tighten the strip fixing nuts. It must be verified that no nut is missing.",
+        "standard": "No groove/No breakage"
+      },
+      {
+        "activity": "Measure the thickness of metallised carbon strips above metal sheets. If it is less than 3.5 mm, replace the strip.",
+        "standard": "New - 15 mm"
+      },
+      {
+        "activity": "Check the strip for sharp edges and projecting particles. Remove the edge with file.",
+        "standard": "No sharp edge"
+      },
+      {
+        "activity": "Check for crack and flash marks for pantograph Insulators.",
+        "standard": "No crack/ No flash Mark"
+      },
+      {
+        "activity": "Clean the foot insulators and mechanism assembly insulator with soap water/detergent and wipe by dry cloth.",
+        "standard": "Should be cleaned"
+      },
+      {
+        "activity": "Check Mechanism assembly insulator for crack, loosening of bonding.",
+        "standard": "No crack"
+      },
+      {
+        "activity": "Cleaning of insulators and application of silicon based oil is to be done as per RDSO SMI No. RDSO/2012/EL/SMI/0274 Rev. '0' dtd. 29/03/2012.",
+        "standard": "Clean/Apply silicon based oil"
+      },
+      {
+        "activity": "Visual checking for any cracks or breakage and tighten the fixing bolts for main Springs.",
+        "standard": "No crack/No breakage"
+      },
+      {
+        "activity": "Check for breakage, loose connection of roof bars. Special care to be taken with aluminium bars (Roof bars).",
+        "standard": "No breakage/No loose connection"
+      },
+      {
+        "activity": "Check the plunger/support rod cylinder operations in both Plunger boxes for freely sliding on pressing. In case of jamming, oil the plunger boxes.",
+        "standard": "Free sliding on press"
+      },
+      {
+        "activity": "Place a weight of 10 kg on pantograph pan above plunger box, the deflection of support rod should be less than 25 mm.",
+        "standard": "Less than 25 mm"
+      },
+      {
+        "activity": "Lubricate all the articulation (pins/Joints/Bushes) and plunger.",
+        "standard": "Should be lubricated"
+      },
+      {
+        "activity": "Ensure that no middle articulation excess play by feel test duly lifting the pantograph pan.",
+        "standard": "No Excess play"
+      },
+      {
+        "activity": "Check the pantograph pan horizontality with a spirit level.",
+        "standard": "Should be horizontal"
+      },
+      {
+        "activity": "Check the Panto pan Swivel angle. It should be 7°+/- 1° on each side.",
+        "standard": "7°+/- 1°"
+      }
+    ],
+    "HS_MECHANISM_AND_TIMES": [
+      {
+        "activity": "To check all the mechanical parts including hinged joints of articulated system, for any distortion or crack.",
+        "standard": "No distortion/No crack"
+      },
+      {
+        "activity": "Measure the lowering time.",
+        "standard": "Below 10 sec"
+      },
+      {
+        "activity": "Measure the raising time.",
+        "standard": "6-10 sec"
+      }
+    ],
+    "HS_SERVO_MOTOR": [
+      {
+        "activity": "If motor is giving abnormal sound during operation, drain the cylinder by unscrewing the screw of drain plug and replace the same.",
+        "standard": "Bno abnormal Sound"
+      },
+      {
+        "activity": "Check for air leakage by application of soap water by brush.",
+        "standard": "No air leakage"
+      }
+    ],
+    "HS_ROOF_AND_ROOF_BAR": [
+      {
+        "activity": "Check the insulator (Pantograph insulator, Line insulator) for crack & flashing.",
+        "standard": "No Crack/No flashing"
+      },
+      {
+        "activity": "Check the roof line insulator for looseness & any abnormality.",
+        "standard": "No loose/No abnormality"
+      },
+      {
+        "activity": "Clean the Porcelain insulator with Vim powder & water. Wipe the same with clean cloth.",
+        "standard": "Should be cleaned."
+      },
+      {
+        "activity": "Apply Silicone compund spray on Porcelain insulator. ELRS/TC/0034 (rev. 4), dated 21.07.2008.",
+        "standard": "Should be applied."
+      },
+      {
+        "activity": "Check the roof for any foreign material such as wires, pieces of cloth, etc.",
+        "standard": "No foreign material"
+      },
+      {
+        "activity": "Check the tightness of the roof bolts and the support clamps at the roof joints.",
+        "standard": "Should be tightened."
+      },
+      {
+        "activity": "Apply Graphite grease to the roof bar clamp and HPT switch clamp.",
+        "standard": "Should be applied."
+      }
+    ],
+    "HS_THROTTLE_VALVE": [
+      {
+        "activity": "Check the proper working of the throttle valve.",
+        "standard": "Proper Function"
+      },
+      {
+        "activity": "Overhaul the throttle valve and replace the rubber components.",
+        "standard": "Rubber part should be replaced."
+      },
+      {
+        "activity": "During assembly lubricate the moving parts with Vaseline.",
+        "standard": "Lubricating should be done."
+      }
+    ]
+  },
+  "instance_field_sets": {
+    "HRPT": [
+      {
+        "key": "PT_SERIAL_NO",
+        "group": "PT Details",
+        "prompt": "S.N.",
+        "label": "PT S.N.",
+        "help": "Printed prompt 'PT Details: S.N.' - serial number of the pantograph inspected on this checksheet."
+      },
+      {
+        "key": "PT_MFG",
+        "group": "PT Details",
+        "prompt": "Mfg.",
+        "label": "PT Mfg.",
+        "help": "Printed prompt 'PT Details: Mfg.' - record as marked on the pantograph."
+      },
+      {
+        "key": "PCU_SERIAL_NO",
+        "group": "PCU Details",
+        "prompt": "S.N.",
+        "label": "PCU S.N.",
+        "help": "Printed prompt 'PCU Details: S.N.' - serial number of the Pneumatic Control Unit."
+      }
+    ],
+    "HIGH_SPEED": [
+      {
+        "key": "PT_SERIAL_NO",
+        "group": "PT Details",
+        "prompt": "S.N.",
+        "label": "PT S.N.",
+        "help": "Printed prompt 'PT Details: S.N.' - serial number of the pantograph inspected on this checksheet."
+      },
+      {
+        "key": "PT_MAKE",
+        "group": "PT Details",
+        "prompt": "Make",
+        "label": "PT Make",
+        "help": "Printed prompt 'PT Details: Make' - the actual make fitted; this performa covers a model family."
+      },
+      {
+        "key": "PT_TYPE",
+        "group": "PT Details",
+        "prompt": "Type",
+        "label": "PT Type",
+        "help": "Printed prompt 'PT Details: Type' - record the pantograph type as marked."
+      }
+    ]
+  },
+  "performas": {
+    "SCHUNK_WBL85HR": {
+      "variant": "Schunk - WBL 85 HR Make HRPT",
+      "family": "HRPT",
+      "title_printed": "Check sheet for Schunk make HRPT and loco roof Inspection schedule",
+      "pages": [
+        1,
+        2
+      ],
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "page": 1,
+          "activity": "Visual inspection of carbon strips for break.",
+          "standard": "No crack/wear"
+        },
+        {
+          "sr": "2",
+          "page": 1,
+          "activity": "Measurement of carbon strip. Replace carbon strips if necessary.",
+          "standard": "Condemn limit 26 mm",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "page": 1,
+          "activity": "Visual inspection of damages/cuttings of shunt strains. Change shunts in case more than 5% of wire strains are broken. Whenever shunts are require to replace, clean contact area and apply copper content contact grease Molygraf TC -55.",
+          "standard": "Not more than 5%",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "page": 1,
+          "activity": "Visual inspection of pan Head springs/support spring in base frame condition for deformation, rusting, cracks. Exchange if necessary.",
+          "standard": "No deformation/Rusting/cracks",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "page": 1,
+          "activity": "Inspection of the parallel guide bar for free movement of the pan Head.",
+          "standard": "Free movement",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "6",
+          "page": 1,
+          "activity": "Visual inspection of steel wire cable with terminal of raising mechanism for any damage. Exchange if more than ten single wires or one single braid broken/damaged.",
+          "standard": "No damage.",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "page": 1,
+          "activity": "Functional check of Pneumatic parts, pressure Regulator, Safety Valve, Throttle Valves (Raising & Lowering). Exchange if necessary.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "8",
+          "page": 1,
+          "activity": "Inspection of all pneumatic valves for any leakages.",
+          "standard": "No leakage",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "9",
+          "page": 1,
+          "activity": "Inspection of the pneumatic components for tightness.",
+          "standard": "Should be tightened.",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "10",
+          "page": 1,
+          "activity": "Inspection of ADD valve for any leakage, if any leakage open the valve and clean diapharm and re-assemble.",
+          "standard": "No leakage",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "11",
+          "page": 1,
+          "activity": "Functional check of Air Filter. Replace the element & 'O' ring when one of the following occurs: a). Element operates for 1.5 years. b). When the filter element become brownish colour.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "12",
+          "page": 1,
+          "activity": "Functional check of Pressure regulator for any leakages. If any leakage replace with seal kit.",
+          "standard": "No leakage",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "13",
+          "page": 1,
+          "activity": "Ensure that the modified Pneumatic Control Unit (PCU) is installed (RDSO MS 511, dtd. 19.09.2025)",
+          "standard": "Modified",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "14",
+          "page": 1,
+          "activity": "Functional inspection of ADD.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "15",
+          "page": 1,
+          "activity": "Functional inspection of ORD.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "16",
+          "page": 1,
+          "activity": "Check contact force (70 N). PRV pressure setting.",
+          "standard": "3.8 to 4.2 Kg/cm2",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "17",
+          "page": 1,
+          "activity": "Check the safety valve setting.",
+          "standard": "0.4 - 0.6 kg/cm2 above the PRV pressure",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "18",
+          "page": 1,
+          "activity": "Check the Raising time.",
+          "standard": "Equal or Less than 10 sec.",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "19",
+          "page": 2,
+          "activity": "Check Lowering time.",
+          "standard": "Equal or Less than 10 sec.",
+          "sch": "IA/IB/IC",
+          "applicability_source": "inherited_from_previous_page_schedule"
+        },
+        {
+          "include": "HRPT_PANTOGRAPH_INSULATOR",
+          "rows": [
+            {
+              "sr": "20",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "21",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "22",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "23",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "sr": "24",
+          "sch": "IC",
+          "page": 2,
+          "activity": "Visual inspection of cable with terminals of raising mechanism. Grease cable if with Atul Top 2000.",
+          "standard": "Should be proper"
+        },
+        {
+          "sr": "25",
+          "page": 2,
+          "activity": "Apply ATUL TOP 2000 Grease on cable and cam groove for cable.",
+          "standard": "Should be applied.",
+          "sch": "IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "26",
+          "page": 2,
+          "activity": "Ensure tightness of all screws connection as per Torque list.",
+          "standard": "Should be tightened.",
+          "sch": "IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "roof",
+          "standard": null,
+          "activity": "Roof & Roof Bar",
+          "page": 2
+        },
+        {
+          "include": "HRPT_ROOF_AND_ROOF_BAR",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "27",
+              "sch": "IA/IB/IC",
+              "page": 2
+            },
+            {
+              "sr": "28",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "29",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "30",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "31",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "33",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "33",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "include": "SAFETY_LINE_ISOLATION",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "34",
+              "sch": "IA/IB/IC",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "pded",
+          "standard": null,
+          "activity": "Pantograph Disconnecting & earthing Device",
+          "page": 2
+        },
+        {
+          "include": "HRPT_DISCONNECTING_EARTHING",
+          "parent": "pded",
+          "rows": [
+            {
+              "sr": "35",
+              "sch": "IA/IB/IC",
+              "page": 2
+            },
+            {
+              "sr": "36",
+              "page": 2,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        }
+      ]
+    },
+    "FTRTIL_LX3600": {
+      "variant": "FTRTIL LX3600 make HRPT",
+      "family": "HRPT",
+      "title_printed": "Check sheet for FTRTIL make HRPT and loco roof Inspection schedule",
+      "pages": [
+        3,
+        4
+      ],
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "page": 3,
+          "ui": {
+            "input_type": "select",
+            "options": [
+              "No crack/No flashing",
+              "Crack/Flashing"
+            ],
+            "approved_on": "2026-09-19",
+            "rationale": "Approved technician UI control (migration 041, legacy LX3600 row 1), carried into the revised performa: same activity, same printed Standard."
+          },
+          "activity": "Inspection of Collector Head.",
+          "standard": "No crack/No flashing"
+        },
+        {
+          "sr": "2",
+          "page": 3,
+          "activity": "Measurement of carbon strip. Replace carbon strips if necessary.",
+          "standard": "Condemn limit: 26 mm",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "page": 3,
+          "activity": "Perform the visual inspection of flexible connection. Change flexible connection in case more than 5% of wire strains are broken.",
+          "standard": "Not more than 5%",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "page": 3,
+          "activity": "Functional inspection of ADD.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": null,
+          "page": 3,
+          "activity": "Functional inspection of ORD.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "page": 3,
+          "activity": "Visually inspect the lower arm, Upper Arm and Collector Head End Stops for any crack and wear.",
+          "standard": "No crack/No Wear",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "6",
+          "page": 3,
+          "activity": "Checking for air leakage from joint & fitting of PCU and its part (PRV, Air filter, Throttle valve, safety valve).",
+          "standard": "No Leakage",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "page": 3,
+          "activity": "Check contact force (70 N). PRV pressure setting.",
+          "standard": "4.8 to 5.2 kg/Cm2",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "8",
+          "page": 3,
+          "activity": "Check the safety valve setting (RDSO letter No. EL/2.2.1/high reach/Faiveley, dtd. 06.06.2026)",
+          "standard": "5.3 to 5.7 Kg/Cm2",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "9",
+          "page": 3,
+          "activity": "Check the Raising time.",
+          "standard": "6-15 Sec",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "10",
+          "page": 3,
+          "activity": "Check Lowering time.",
+          "standard": "Less than 15 Sec",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "include": "HRPT_PANTOGRAPH_INSULATOR",
+          "rows": [
+            {
+              "sr": "11",
+              "page": 3,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "12",
+              "page": 3,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "13",
+              "page": 3,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "14",
+              "page": 3,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "sr": "15",
+          "sch": "IC",
+          "page": 3,
+          "activity": "Check the horizontal position of the collector head.",
+          "standard": "Should be in horizontal"
+        },
+        {
+          "sr": "16",
+          "page": 3,
+          "activity": "Check the pneumatic parts of the pantograph for tightness.",
+          "standard": "Should be tightened.",
+          "sch": "IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "17",
+          "sch": null,
+          "kind": "group",
+          "key": "lubrication",
+          "standard": null,
+          "activity": "Perform the cleaning and Lubrication.",
+          "page": 3
+        },
+        {
+          "include": "FTRTIL_CLEANING_LUBRICATION",
+          "parent": "lubrication",
+          "rows": [
+            {
+              "sr": "18",
+              "page": 3,
+              "sch": "IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "19",
+              "page": 4,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "20",
+              "page": 4,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "21",
+              "page": 4,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "22",
+              "page": 4,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "23",
+              "page": 4,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "24",
+              "page": 4,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "25",
+              "page": 4,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "26",
+              "page": 4,
+              "parent": null,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "roof",
+          "standard": null,
+          "activity": "Roof & Roof Bar",
+          "page": 4
+        },
+        {
+          "include": "HRPT_ROOF_AND_ROOF_BAR",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "27",
+              "sch": "IA/IB/IC",
+              "page": 4
+            },
+            {
+              "sr": "28",
+              "page": 4,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "29",
+              "page": 4,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "30",
+              "page": 4,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "31",
+              "page": 4,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "32",
+              "page": 4,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "33",
+              "page": 4,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "include": "SAFETY_LINE_ISOLATION",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "34",
+              "sch": "IA/IB/IC",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "pded",
+          "standard": null,
+          "activity": "Pantograph Disconnecting & Earthing Device",
+          "page": 4
+        },
+        {
+          "include": "HRPT_DISCONNECTING_EARTHING",
+          "parent": "pded",
+          "rows": [
+            {
+              "sr": "35",
+              "sch": "IA/IB/IC",
+              "page": 4
+            },
+            {
+              "sr": "36",
+              "page": 4,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        }
+      ]
+    },
+    "FTRTIL_LX3800": {
+      "variant": "FTRTIL LX3800 make HRPT",
+      "family": "HRPT",
+      "title_printed": "Check sheet for FTRTIL make HRPT and loco roof Inspection schedule",
+      "pages": [
+        5,
+        6
+      ],
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "page": 5,
+          "activity": "Inspection of Collector Head.",
+          "standard": "No crack/No flashing"
+        },
+        {
+          "sr": "2",
+          "page": 5,
+          "activity": "Measurement of carbon strip. Replace carbon strips if necessary.",
+          "standard": "Condemn limit: 26 mm",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "page": 5,
+          "activity": "Perform the visual inspection of flexible connection. Change flexible connection in case more than 5% of wire",
+          "standard": "Not more than 5%",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "page": 5,
+          "activity": "Functional inspection of ADD.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "page": 5,
+          "activity": "Functional inspection of ORD.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "6",
+          "page": 5,
+          "activity": "Visually inspect the lower arm, Upper Arm and Collector Head End Stops for any crack and wear.",
+          "standard": "No crack/No Wear",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "page": 5,
+          "activity": "Checking for air leakage from joint & fitting of PCU and its part (PRV, Air filter, Throttle valve, safety valve).",
+          "standard": "No Leakage",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "8",
+          "page": 5,
+          "activity": "Check contact force (70 N). PRV pressure setting.",
+          "standard": "3.8 to 4.2 kg/Cm2",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "9",
+          "page": 5,
+          "activity": "Check the safety valve setting (RDSO letter No. EL/2.2.1/high reach/Faiveley, dtd. 06.06.2026)",
+          "standard": "4.3 to 4.7 Kg/Cm2",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "10",
+          "page": 5,
+          "activity": "Check the Raising time.",
+          "standard": "Max 15 sec",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "11",
+          "page": 5,
+          "activity": "Check Lowering time.",
+          "standard": "Max 20 sec",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "include": "HRPT_PANTOGRAPH_INSULATOR",
+          "rows": [
+            {
+              "sr": "12",
+              "page": 5,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "13",
+              "page": 5,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "14",
+              "page": 5,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "15",
+              "page": 5,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "sr": "16",
+          "sch": "IC",
+          "page": 5,
+          "activity": "Check the horizontal position of the collector head.",
+          "standard": "Should be in horizontal"
+        },
+        {
+          "sr": "17",
+          "page": 5,
+          "activity": "Check the pneumatic parts of the pantograph for tightness.",
+          "standard": "Should be tightened.",
+          "sch": "IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "18",
+          "sch": null,
+          "kind": "group",
+          "key": "lubrication",
+          "standard": null,
+          "activity": "Perform the cleaning and Lubrication.",
+          "page": 5
+        },
+        {
+          "include": "FTRTIL_CLEANING_LUBRICATION",
+          "parent": "lubrication",
+          "rows": [
+            {
+              "sr": "19",
+              "page": 5,
+              "sch": "IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "20",
+              "page": 5,
+              "sch": "IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "21",
+              "page": 6,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "22",
+              "page": 6,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "23",
+              "page": 6,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "24",
+              "page": 6,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "25",
+              "page": 6,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "26",
+              "page": 6,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "27",
+              "page": 6,
+              "parent": null,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "roof",
+          "standard": null,
+          "activity": "Roof & Roof Bar",
+          "page": 6
+        },
+        {
+          "include": "HRPT_ROOF_AND_ROOF_BAR",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "28",
+              "sch": "IA/IB/IC",
+              "page": 6
+            },
+            {
+              "sr": "29",
+              "page": 6,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "30",
+              "page": 6,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "31",
+              "page": 6,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "32",
+              "page": 6,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "33",
+              "page": 6,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "34",
+              "page": 6,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "include": "SAFETY_LINE_ISOLATION",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "35",
+              "sch": "IA/IB/IC",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "pded",
+          "standard": null,
+          "activity": "Pantograph Disconnecting & earthing Device",
+          "page": 6
+        },
+        {
+          "include": "HRPT_DISCONNECTING_EARTHING",
+          "parent": "pded",
+          "rows": [
+            {
+              "sr": "36",
+              "sch": "IA/IB/IC",
+              "page": 6
+            },
+            {
+              "sr": "37",
+              "page": 6,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        }
+      ]
+    },
+    "MERSEN_MPS_HR20": {
+      "variant": "MERSEN MPS HR20 make HRPT",
+      "family": "HRPT",
+      "title_printed": "Check sheet for Mersen make HRPT and loco roof Inspection schedule",
+      "pages": [
+        7,
+        8
+      ],
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "page": 7,
+          "activity": "Inspection of Collector Head.",
+          "standard": "No crack/No flashing"
+        },
+        {
+          "sr": "2",
+          "page": 7,
+          "activity": "Measurement of carbon strip. Replace carbon strips if necessary.",
+          "standard": "Condemn limit: 26 mm",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "page": 7,
+          "activity": "Perform the visual inspection of flexible connection. Change flexible connection in case more than 5% of wire strains are broken.",
+          "standard": "Not more than 5%",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "page": 7,
+          "activity": "Inspection of Horn and free movement of the pan Head.",
+          "standard": "Free movement",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "page": 7,
+          "activity": "Functional inspection of ADD.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "6",
+          "page": 7,
+          "activity": "Functional inspection of ORD.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "page": 7,
+          "activity": "Visually inspect the lower arm, Upper Arm and Collector Head End Stops for any crack and wear.",
+          "standard": "No crack/No Wear",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "8",
+          "page": 7,
+          "activity": "Checking for air leakage from joint & fitting of PCU and its part (PRV, Air filter, Throttle valve, safety valve).",
+          "standard": "No Leakage",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "9",
+          "page": 7,
+          "activity": "Check contact force (70 N). PRV pressure setting.",
+          "standard": "5.4 to 5.8 kg/Cm2",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "10",
+          "page": 7,
+          "activity": "Check the Raising time.",
+          "standard": "6 to 15 sec",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "11",
+          "page": 7,
+          "activity": "Check the Lowering time.",
+          "standard": "6 to 20 sec",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "include": "HRPT_PANTOGRAPH_INSULATOR",
+          "rows": [
+            {
+              "sr": "12",
+              "page": 7,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "13",
+              "page": 7,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "14",
+              "page": 7,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "15",
+              "page": 7,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "sr": "16",
+          "sch": "IC",
+          "page": 7,
+          "activity": "Check the horizontality of the pan Head (Adjust if required).",
+          "standard": "Should be in horizontal"
+        },
+        {
+          "include": "AIR_BELLOW_CHAIN_BEARINGS",
+          "rows": [
+            {
+              "sr": "17",
+              "page": 7,
+              "sch": "IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "18",
+              "page": 7,
+              "sch": "IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "19",
+              "page": 8,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "roof",
+          "standard": null,
+          "activity": "Roof & Roof Bar",
+          "page": 8
+        },
+        {
+          "include": "HRPT_ROOF_AND_ROOF_BAR",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "20",
+              "sch": "IA/IB/IC",
+              "page": 8
+            },
+            {
+              "sr": "21",
+              "page": 8,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "22",
+              "page": 8,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "23",
+              "page": 8,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "24",
+              "page": 8,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "25",
+              "page": 8,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "26",
+              "page": 8,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "include": "SAFETY_LINE_ISOLATION",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "27",
+              "sch": "IA/IB/IC",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "pded",
+          "standard": null,
+          "activity": "Pantograph Disconnecting & earthing Device",
+          "page": 8
+        },
+        {
+          "include": "HRPT_DISCONNECTING_EARTHING",
+          "parent": "pded",
+          "rows": [
+            {
+              "sr": "28",
+              "sch": "IA/IB/IC",
+              "page": 8
+            },
+            {
+              "sr": "29",
+              "page": 8,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        }
+      ]
+    },
+    "MINEL_HRP01_V5": {
+      "variant": "MINEL HRP01 - V5 make HRPT",
+      "family": "HRPT",
+      "title_printed": "Check sheet for Minel make HRPT and loco roof Inspection schedule",
+      "pages": [
+        9,
+        10
+      ],
+      "duplicate_scan_pages": [
+        17,
+        18
+      ],
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "page": 9,
+          "activity": "Inspection of Collector Head.",
+          "standard": "No crack/No flashing"
+        },
+        {
+          "sr": "2",
+          "page": 9,
+          "activity": "Measurement of carbon strip. Replace carbon strips if necessary.",
+          "standard": "Condemn limit: 26 mm",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "3",
+          "page": 9,
+          "activity": "Perform the visual inspection of flexible connection. Change flexible connection in case more than 5% of wire strains are broken.",
+          "standard": "Not more than 5%",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "4",
+          "page": 9,
+          "activity": "Inspection of Horn and free movement of the pan Head.",
+          "standard": "Free movement",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "5",
+          "page": 9,
+          "activity": "Visual inspection of pan head springs for deformation, rusting or cracks.",
+          "standard": "No Rusting/crak/deformation",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "6",
+          "page": 9,
+          "activity": "Visual inspection of cable with terminals of raising mechanism.",
+          "standard": "Should be proper",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "7",
+          "page": 9,
+          "activity": "Functional inspection of ADD.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "8",
+          "page": 9,
+          "activity": "Functional inspection of ORD.",
+          "standard": "Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "9",
+          "page": 9,
+          "activity": "Visually inspect the lower arm, Upper Arm and Collector Head End Stops for any crack and wear.",
+          "standard": "No crack/No Wear",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "10",
+          "page": 9,
+          "activity": "Checking for air leakage from joint & fitting of PCU and its part (PRV, Air filter, Throttle valve, safety valve).",
+          "standard": "No Leakage",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "11",
+          "page": 9,
+          "activity": "Check contact force (70 N). PRV pressure setting.",
+          "standard": "4.5 to 5.5 kg/cm2",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "12",
+          "page": 9,
+          "activity": "Check the safety valve setting",
+          "standard": "0.5 kg/cm2 above the PRV pressure",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "13",
+          "page": 9,
+          "activity": "Check the Raising time.",
+          "standard": "Less than 15 Sec",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "14",
+          "page": 9,
+          "activity": "Check the Lowering time.",
+          "standard": "Less than 20 sec",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "15",
+          "sch": "IC",
+          "page": 9,
+          "activity": "Check the horizontality of the pan Head (Adjust if required).",
+          "standard": "Should be in horizontal"
+        },
+        {
+          "sr": "16",
+          "page": 9,
+          "activity": "Grease cable with terminals of raising mechanism with Atul Top 2000.",
+          "standard": "Grease should be applied",
+          "sch": "IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "17",
+          "page": 9,
+          "activity": "Inspection of ADD valve for any leakages, if any leakage open the valve and clean diaphragm and re-assemble.",
+          "standard": "No leakage",
+          "sch": "IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "18",
+          "page": 9,
+          "activity": "Functional check of Air Filter, any leakages or not draining. If any leakage or filter element turn to brown colour, replace the filter element.",
+          "standard": "No leakage",
+          "sch": "IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "sr": "19",
+          "page": 10,
+          "activity": "Functional check of Pressure regulator for any leakages, if any leakage, replace with seal kit.",
+          "standard": "No leakage",
+          "sch": "IC",
+          "applicability_source": "inherited_from_previous_page_schedule"
+        },
+        {
+          "include": "AIR_BELLOW_CHAIN_BEARINGS",
+          "rows": [
+            {
+              "sr": "20",
+              "page": 10,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "21",
+              "page": 10,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "22",
+              "page": 10,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "include": "HRPT_PANTOGRAPH_INSULATOR",
+          "rows": [
+            {
+              "sr": "23",
+              "page": 10,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "24",
+              "page": 10,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "25",
+              "page": 10,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "26",
+              "page": 10,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "roof",
+          "standard": null,
+          "activity": "Roof & Roof Bar",
+          "page": 10
+        },
+        {
+          "include": "HRPT_ROOF_AND_ROOF_BAR",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "27",
+              "sch": "IA/IB/IC",
+              "page": 10
+            },
+            {
+              "sr": "28",
+              "page": 10,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "29",
+              "page": 10,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "30",
+              "page": 10,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "31",
+              "page": 10,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "32",
+              "page": 10,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "33",
+              "page": 10,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "include": "SAFETY_LINE_ISOLATION",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "34",
+              "sch": "IA/IB/IC",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "pded",
+          "standard": null,
+          "activity": "Pantograph Disconnecting & earthing Device",
+          "page": 10
+        },
+        {
+          "include": "HRPT_DISCONNECTING_EARTHING",
+          "parent": "pded",
+          "rows": [
+            {
+              "sr": "35",
+              "sch": "IA/IB/IC",
+              "page": 10
+            },
+            {
+              "sr": "36",
+              "page": 10,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        }
+      ]
+    },
+    "HS_IR03_AM92": {
+      "variant": "IR03, AM92 & of Similar Design make Pantograph",
+      "family": "HIGH_SPEED",
+      "title_printed": "Check sheet for High Speed and loco roof Inspection schedule",
+      "pages": [
+        11,
+        12,
+        13
+      ],
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "page": 11,
+          "activity": "Visually examine the upper arm assembly, lower arm assembly, mechanism assembly of servo motor and upper articulation assembly including panto pan assembly, horn, wear strips and support assembly, for crack and bend.",
+          "standard": "No Crack/No Bend"
+        },
+        {
+          "sr": "2",
+          "page": 11,
+          "activity": "Check for any bent or bowed pans, leakage in operating cylinder & proper functioning of Dampers and pan springs.",
+          "standard": "No bend/No leakage/Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "include": "HS_PAN_AND_SHUNTS",
+          "rows": [
+            {
+              "sr": "3",
+              "page": 11,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "4",
+              "page": 11,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "5",
+              "page": 11,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "6",
+              "page": 11,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "7",
+              "page": 11,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "8",
+              "page": 11,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "9",
+              "page": 11,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "10",
+              "page": 11,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "11",
+              "page": 11,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "12",
+              "page": 11,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "13",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "sr": "14",
+          "sch": null,
+          "kind": "group",
+          "key": "carbon_strip",
+          "standard": null,
+          "activity": "Metallised carbon strip",
+          "page": 12
+        },
+        {
+          "include": "HS_METALLISED_CARBON_STRIP",
+          "parent": "carbon_strip",
+          "rows": [
+            {
+              "sr": "15",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "16",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "17",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "18",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "19",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "20",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "21",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "22",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "23",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "24",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "25",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "26",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "27",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "28",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "29",
+              "page": 12,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "include": "HS_MECHANISM_AND_TIMES",
+          "parent": "carbon_strip",
+          "rows": [
+            {
+              "sr": "30",
+              "sch": "IC",
+              "page": 12
+            },
+            {
+              "sr": "31",
+              "page": 12,
+              "sch": "IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "32",
+              "page": 12,
+              "sch": "IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "sr": "33",
+          "sch": null,
+          "kind": "group",
+          "key": "servo_motor",
+          "standard": null,
+          "activity": "Servo motor",
+          "page": 12
+        },
+        {
+          "include": "HS_SERVO_MOTOR",
+          "parent": "servo_motor",
+          "rows": [
+            {
+              "sr": "34",
+              "page": 13,
+              "serial_source": "inferred_from_sequence_continuity",
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "35",
+              "page": 13,
+              "sch": "IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "sr": "36",
+          "sch": null,
+          "kind": "group",
+          "key": "rdpt",
+          "standard": null,
+          "activity": "Red Dye penetration testing",
+          "page": 13
+        },
+        {
+          "sr": "37",
+          "page": 13,
+          "activity": "RDPT should be carried out for detection of cracks in upper arm assembly, base frame pedestal assembly, upper articulation pedestal assembly and plunger box.",
+          "standard": "RDPT test should be done.",
+          "parent": "rdpt",
+          "sch": "IC",
+          "applicability_source": "inherited_from_previous_page_schedule"
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "roof",
+          "standard": null,
+          "activity": "Roof & Roof Bar",
+          "page": 13
+        },
+        {
+          "include": "HS_ROOF_AND_ROOF_BAR",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "38",
+              "sch": "IA/IB/IC",
+              "page": 13
+            },
+            {
+              "sr": "39",
+              "page": 13,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "40",
+              "page": 13,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "41",
+              "page": 13,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "42",
+              "page": 13,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "43",
+              "page": 13,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "44",
+              "page": 13,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "throttle",
+          "standard": null,
+          "activity": "Throttle Valve",
+          "page": 13
+        },
+        {
+          "include": "HS_THROTTLE_VALVE",
+          "parent": "throttle",
+          "rows": [
+            {
+              "sr": "45",
+              "sch": "IA/IB/IC",
+              "page": 13
+            },
+            {
+              "sr": "46",
+              "sch": "IC",
+              "page": 13
+            },
+            {
+              "sr": "47",
+              "page": 13,
+              "sch": "IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "include": "SAFETY_LINE_ISOLATION",
+          "rows": [
+            {
+              "sr": "48",
+              "sch": "IA/IB/IC",
+              "page": 13
+            }
+          ]
+        }
+      ]
+    },
+    "HS_IR01_AM12": {
+      "variant": "IR01, AM12 & of Similar Design make Pantograph",
+      "family": "HIGH_SPEED",
+      "title_printed": "Check sheet for High Speed and loco roof Inspection schedule",
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "checkpoints": [
+        {
+          "sr": "1",
+          "sch": "IA/IB/IC",
+          "page": 14,
+          "activity": "Visually examine the upper arm assembly, lower arm assembly, mechanism assembly of servo motor and upper articulation assembly including panto pan assembly, horn, wear strips and support assembly, for crack and bend.",
+          "standard": "No Crack/No Bend"
+        },
+        {
+          "sr": "2",
+          "page": 14,
+          "activity": "Check for any bent or bowed pans, leakage in operating cylinder & proper functioning of pan springs.",
+          "standard": "No bend/No leakage/Proper function",
+          "sch": "IA/IB/IC",
+          "applicability_source": "printed_on_merged_cell_above"
+        },
+        {
+          "include": "HS_PAN_AND_SHUNTS",
+          "rows": [
+            {
+              "sr": "3",
+              "page": 14,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "4",
+              "page": 14,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "5",
+              "page": 14,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "6",
+              "page": 14,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "7",
+              "page": 14,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "8",
+              "page": 14,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "9",
+              "page": 14,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "10",
+              "page": 14,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "11",
+              "page": 14,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "12",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "13",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "sr": "14",
+          "sch": null,
+          "kind": "group",
+          "key": "carbon_strip",
+          "standard": null,
+          "activity": "Metallised carbon strip",
+          "page": 15
+        },
+        {
+          "include": "HS_METALLISED_CARBON_STRIP",
+          "parent": "carbon_strip",
+          "rows": [
+            {
+              "sr": "15",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "16",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "17",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "18",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "19",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "20",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "21",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "22",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "23",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "24",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "25",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "26",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "27",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "28",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            },
+            {
+              "sr": "29",
+              "page": 15,
+              "sch": "IA/IB/IC",
+              "applicability_source": "inherited_from_previous_page_schedule"
+            }
+          ]
+        },
+        {
+          "include": "HS_MECHANISM_AND_TIMES",
+          "parent": "carbon_strip",
+          "rows": [
+            {
+              "sr": "30",
+              "sch": null,
+              "page": 16,
+              "held_from_runtime": true,
+              "held_reason": "Schedule/S.No. cells obscured in authoritative scan; applicability cannot be verified.",
+              "serial_source": "inferred_from_sequence_continuity"
+            },
+            {
+              "sr": "31",
+              "sch": null,
+              "page": 16,
+              "held_from_runtime": true,
+              "held_reason": "Schedule/S.No. cells obscured in authoritative scan; applicability cannot be verified.",
+              "serial_source": "inferred_from_sequence_continuity"
+            },
+            {
+              "sr": "32",
+              "sch": null,
+              "page": 16,
+              "held_from_runtime": true,
+              "held_reason": "Schedule/S.No. cells obscured in authoritative scan; applicability cannot be verified.",
+              "serial_source": "inferred_from_sequence_continuity"
+            }
+          ]
+        },
+        {
+          "sr": "33",
+          "sch": null,
+          "kind": "group",
+          "key": "servo_motor",
+          "standard": null,
+          "activity": "Servo motor",
+          "page": 16,
+          "held_from_runtime": true,
+          "held_reason": "Schedule/S.No. cells obscured in authoritative scan; applicability cannot be verified.",
+          "serial_source": "inferred_from_sequence_continuity"
+        },
+        {
+          "include": "HS_SERVO_MOTOR",
+          "parent": "servo_motor",
+          "rows": [
+            {
+              "sr": "34",
+              "sch": null,
+              "page": 16,
+              "held_from_runtime": true,
+              "held_reason": "Schedule/S.No. cells obscured in authoritative scan; applicability cannot be verified.",
+              "serial_source": "inferred_from_sequence_continuity"
+            },
+            {
+              "sr": "35",
+              "sch": null,
+              "page": 16,
+              "held_from_runtime": true,
+              "held_reason": "Schedule/S.No. cells obscured in authoritative scan; applicability cannot be verified."
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "roof",
+          "standard": null,
+          "activity": "Roof & Roof Bar",
+          "page": 16
+        },
+        {
+          "include": "HS_ROOF_AND_ROOF_BAR",
+          "parent": "roof",
+          "rows": [
+            {
+              "sr": "36",
+              "sch": "IA/IB/IC",
+              "page": 16
+            },
+            {
+              "sr": "37",
+              "page": 16,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "38",
+              "page": 16,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "39",
+              "page": 16,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "40",
+              "page": 16,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "41",
+              "page": 16,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            },
+            {
+              "sr": "42",
+              "page": 16,
+              "sch": "IA/IB/IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "sr": null,
+          "sch": null,
+          "kind": "group",
+          "key": "throttle",
+          "standard": null,
+          "activity": "Throttle Valve",
+          "page": 16
+        },
+        {
+          "include": "HS_THROTTLE_VALVE",
+          "parent": "throttle",
+          "rows": [
+            {
+              "sr": "43",
+              "sch": "IA/IB/IC",
+              "page": 16
+            },
+            {
+              "sr": "44",
+              "sch": "IC",
+              "page": 16
+            },
+            {
+              "sr": "45",
+              "page": 16,
+              "sch": "IC",
+              "applicability_source": "printed_on_merged_cell_above"
+            }
+          ]
+        },
+        {
+          "include": "SAFETY_LINE_ISOLATION",
+          "rows": [
+            {
+              "sr": "46",
+              "sch": "IA/IB/IC",
+              "page": 16
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ambiguities": [
+    {
+      "id": "PANTO-IR01-HELD-30-35",
+      "performa": "HS_IR01_AM12",
+      "severity": "warning",
+      "text": "IR01/AM12 page 16: the S.No. and Sch. cells of rows 30-35 (three checkpoints, the 'Servo motor' heading and its two rows) are hidden under the adjacent curled sheet. Preserved in the source and held from runtime (user decision D3); IR03 applicability is NOT copied. Serials 30-34 are inferred from sequence continuity; 35 is printed. A clearer source can activate them through a forward migration."
+    },
+    {
+      "id": "PANTO-IR03-SERIAL-34",
+      "performa": "HS_IR03_AM92",
+      "severity": "info",
+      "text": "IR03/AM92 page 13: the S.No. of 'If motor is giving abnormal sound...' is not readable; recorded as 34 with serial_source 'inferred_from_sequence_continuity' (user decision D4)."
+    },
+    {
+      "id": "PANTO-SCHUNK-SERIAL-33",
+      "performa": "SCHUNK_WBL85HR",
+      "severity": "info",
+      "text": "Schunk page 2 prints serial 33 twice (roof bolts; graphite grease) and no 32. Preserved exactly (D6)."
+    },
+    {
+      "id": "PANTO-LX3600-ORD-UNNUMBERED",
+      "performa": "FTRTIL_LX3600",
+      "severity": "info",
+      "text": "FTRTIL LX3600 page 3 prints 'Functional inspection of ORD.' with no S.No. Preserved unnumbered (D7)."
+    },
+    {
+      "id": "PANTO-LX3800-ROW3-TRUNCATED",
+      "performa": "FTRTIL_LX3800",
+      "severity": "warning",
+      "text": "FTRTIL LX3800 row 3 is printed truncated: '...Change flexible connection in case more than 5% of wire'. Kept exactly as printed; no text borrowed from another performa (D8)."
+    },
+    {
+      "id": "PANTO-PAGE-BREAK-SCHEDULES",
+      "performa": "*",
+      "severity": "info",
+      "text": "Where a performa continues onto the next page and no new Sch. label is printed, the rows inherit the running schedule block of the previous page (user decision D2) with applicability_source 'inherited_from_previous_page_schedule'. Specifically approved: Schunk 19-23 (IA/IB/IC), LX3600 19-26 (IC), LX3800 21-27 (IC), Mersen 19 (IC), Minel 19-26 (IC). The same approved rule also applies to IR03 13, 15-29 (IA/IB/IC), IR03 34, 35, 37 (IC) and IR01 12, 13, 15-29 (IA/IB/IC)."
+    },
+    {
+      "id": "PANTO-MINEL-INSULATOR-IC",
+      "performa": "MINEL_HRP01_V5",
+      "severity": "info",
+      "text": "Minel rows 23-26 (Pantograph insulator block) are IC by page-break continuation, although the analogous rows are IA/IB/IC on the other HRPT performas. The individual performa is authoritative (D2)."
+    },
+    {
+      "id": "PANTO-MINEL-DUPLICATE-SCAN",
+      "performa": "MINEL_HRP01_V5",
+      "severity": "info",
+      "text": "Pages 17-18 are a second scan of the Minel HRP01 - V5 sheets (pages 9-10): identical printed rows, Standards and schedules. One performa. Handwritten ticks/underline excluded from transcription (D13)."
+    },
+    {
+      "id": "PANTO-HEADING-CASE",
+      "performa": "*",
+      "severity": "info",
+      "text": "The disconnecting-device heading prints 'Pantograph Disconnecting & Earthing Device' on FTRTIL LX3600 and '... & earthing Device' on the other HRPT performas. Each heading is kept as printed on its own performa."
+    },
+    {
+      "id": "PANTO-HS-SAFETY-ROW-PARENT",
+      "performa": "*",
+      "severity": "info",
+      "text": "On the HRPT performas the safety/line-isolation row follows the Roof & Roof Bar rows and is grouped under that heading (legacy convention). On the High Speed performas it follows the Throttle Valve rows; it is left ungrouped there rather than being filed under 'Throttle Valve'."
+    },
+    {
+      "id": "PANTO-LUBRICATION-GROUP",
+      "performa": "*",
+      "severity": "info",
+      "text": "FTRTIL 'Perform the cleaning and Lubrication.' is a printed numbered heading (LX3600 17, LX3800 18), stored as a non-answerable group with its serial (D5). 'Replacement of Air filter Insert.' stays outside that group, as in the approved legacy transcription."
+    },
+    {
+      "id": "PANTO-PRINTED-SPELLINGS",
+      "performa": "*",
+      "severity": "info",
+      "text": "Printed spellings preserved: compund, diapharm, crak, breakge, 'Bno abnormal Sound', Avaliable, Avaliable/Intacted (IR01 wraps it as 'Intact ed'), it's. Wide printed gaps are stored as single spaces. The High Speed Sch. label is printed wrapped as 'IA/IB/I C' and stored as IA/IB/IC."
+    },
+    {
+      "id": "PANTO-SCHUNK-ROW13-READING",
+      "performa": "SCHUNK_WBL85HR",
+      "severity": "info",
+      "text": "Schunk row 13 reads '(RDSO MS 511, dtd. 19.09.2025)' on this scan; the legacy transcription (migration 032) recorded '(RDSO MS 511,.dtd. 19.09.2025)'."
+    },
+    {
+      "id": "PANTO-MERSEN-ROW19-STANDARD",
+      "performa": "MERSEN_MPS_HR20",
+      "severity": "info",
+      "text": "Mersen row 19 Standard is cut at the photo edge ('Should be do...'); read as 'Should be done.', as on the identical row of the Minel performa."
+    },
+    {
+      "id": "PANTO-NO-TB-TA-CONVENTIONAL",
+      "performa": "*",
+      "severity": "warning",
+      "text": "CONVENTIONAL still has no Test Before / Test After performa and no stage-configuration row; this revision is configuration staging for WAP-4 (no visit is created)."
+    }
+  ]
+}

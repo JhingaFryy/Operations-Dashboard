@@ -1,0 +1,2172 @@
+{
+  "source": {
+    "document": "M1HR Minor Schedule.pdf",
+    "title_printed": "ELS/BL/M1HR Check sheet for WAG9/WAP7/WAP5 for Inspection schedule",
+    "pages": 16,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-14",
+    "method": "Visual transcription of all 16 rendered scanned pages. Printed content only: equipment heading, S N, Sch., Scheduel Activities / Description, Standard. Handwritten Loco No., Sch, Date, Work done / Work carried out, Remarks, N/A strokes, PT/PCU serial numbers, staff names and signatures, and the scanner watermark are excluded.",
+    "section_hint": "M1-HR",
+    "technology": "3_PHASE",
+    "schema_version": 2,
+    "notes": [
+      "Sch. column uses merged cells: a printed label applies to every following row of the same performa until a new label is printed, including across the page break of a two-page performa.",
+      "Equipment codes are NOT printed on this performa (unlike M2-HR's A-T); codes are stable synthetic identifiers and code_is_printed=false, so they are never shown as labels.",
+      "Rows printed without a serial number keep sr=null (never renumbered). Serial numbers are preserved exactly as printed, including gaps, continuation across equipment and duplicates.",
+      "Pantograph modelling (decided by the user 2026-09-14): two REQUIRED equipment slots, HR Pantograph PT-1 and PT-2; each slot is satisfied by EITHER alternative performa - FTRTIL LX3600 make HRPT (pages 13-14) or Schunk - WBL 85 HR Make HRPT (pages 15-16). Slot names are synthetic (the performa prints 'PT Details: PT-__' for the technician to fill).",
+      "FTRTIL row 13 'Perform the cleaning and Lubrication.' is a group heading (user decision) over rows 14-21; 'Roof & Roof Bar' and 'Pantograph Disconnecting & Earthing Device' are unnumbered group headings in both pantograph performas.",
+      "Pantograph instance metadata (user decision 2026-09-14): the printed prompts 'PT Details: S.N. / Mfg.' (both makes) and 'PCU Details: S.N.' (Schunk only - not printed on the FTRTIL performa) are captured as OPTIONAL per-checksheet metadata fields, not checkpoints. The printed 'PT-__' slot prompt is represented by the equipment slot itself (PT-1 / PT-2)."
+    ]
+  },
+  "totals": {
+    "equipment": 16,
+    "optional_equipment": 2,
+    "templates": 18,
+    "template_instance_metadata_fields": 10,
+    "template_checkpoints": 193,
+    "template_common": 162,
+    "template_ic_specific": 31,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 67
+  },
+  "equipment": [
+    {
+      "source_code": "FB_PANEL_CUBICLE",
+      "code_is_printed": false,
+      "name": "FB PANEL/ CUBICLE",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 5,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Visual examination of various EPCs & EMCs fitted inside FB cubicle and ensures that there is no crack in cover of cylinder and no air leakage and manual operation."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check the mounting blocks of 8.1 & 8.2 contactors by opening side windows and check the main contactor, Pre charging contactor foundation bolt tips for looseness and overheating by removing arc-chutes from front side."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Takeout the arc-chutes of Pre-charging contactors for losseness of strips and ensure tightness of its armature locking nut by hand."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all earthing points located on equipments are proper."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Perform functional checks ensuring the main & Aux. contacts operate correctly."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 4,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 4,
+            "IA0": 5,
+            "IB": 4,
+            "IC": 5,
+            "IC0": 5
+          },
+          "standards": [
+            "Ensured",
+            "Normal"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "HB_CUBICLE_1",
+      "code_is_printed": false,
+      "name": "HB CUBICLE-1",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 7,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "2",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Cleaned Tight",
+                "Not Cleaned Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned Tight",
+              "activity": "Cleaning of all equipments and ensure its fittment intactness of base foundation bolts & body support."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure availability and its proper connection of earthing shunts of HB-1 panels."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check tighhtness of 80 A & 150 A contactors connection and condition of tips."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check the tighhtness of MCB & Contactors."
+            },
+            {
+              "source_serial_no": "6",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check the OCB cable (1121A, 1122A, 1123A) in HB1 for overheating (As per TI WAG9/07/10/107, dated 22.07.2010)."
+            },
+            {
+              "source_serial_no": "7",
+              "display_order": 6,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure proper tightness of battery box MCB 112, its connection and cover."
+            },
+            {
+              "source_serial_no": "8",
+              "display_order": 7,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all earthing points located on equipments are proper."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 7,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 7,
+            "IA0": 7,
+            "IB": 7,
+            "IC": 7,
+            "IC0": 7
+          },
+          "standards": [
+            "Cleaned Tight",
+            "Ensured",
+            "Normal"
+          ],
+          "source_serial_numbers": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "HB1-SERIAL-START",
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "HB_CUBICLE_2",
+      "code_is_printed": false,
+      "name": "HB CUBICLE-2",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 6,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Cleaned Tight",
+                "Not Cleaned Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned Tight",
+              "activity": "Cleaning of all equipments and ensure its fittment intactness of base foundation bolts & body support."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure availability and its proper connection of earthing shunts of HB-2 panels."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check tighhtness of 80 A & 150 A contactors connection and condition of tips."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check tighhtness of MCB & Contactors."
+            },
+            {
+              "source_serial_no": null,
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check the OCB cable (1121B, 1122B, 1123B) in HB2 for overheating (As per TI WAG9/07/10/107, dated 22.07.2010)."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 6,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all earthing points located on equipments are proper."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 6,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 6,
+            "IA0": 6,
+            "IB": 6,
+            "IC": 6,
+            "IC0": 6
+          },
+          "standards": [
+            "Cleaned Tight",
+            "Ensured",
+            "Normal"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            null,
+            "5"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "SB_CUBICLE_1",
+      "code_is_printed": false,
+      "name": "SB CUBICLE-1",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 8,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Check fasten lug connected on various equipments, fitment tightness."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Check intactness of base foundation bolts & body support."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all EMC contactor lug position/layout. It should not be touched with plunger."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Visually check the tightness of all MCB, contactors & its connection."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure the healthiness/proper functioning of rotating switch 152, 154, 160 & 237.1 on its various locations."
+            },
+            {
+              "source_serial_no": null,
+              "display_order": 6,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "In SB-1 bogie isolation switch 154 stopper knob to be removed (MS 426)."
+            },
+            {
+              "source_serial_no": "6",
+              "display_order": 7,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all earthing points located on equipments are proper."
+            },
+            {
+              "source_serial_no": "7",
+              "display_order": 8,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure Tightness of all fastners of connections and foundation."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 7,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 7,
+            "IA0": 8,
+            "IB": 7,
+            "IC": 8,
+            "IC0": 8
+          },
+          "standards": [
+            "Ensured",
+            "Tight"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            null,
+            "6",
+            "7"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "SB_CUBICLE_2",
+      "code_is_printed": false,
+      "name": "SB CUBICLE-2",
+      "display_order": 5,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 6,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Check fasten lug connected on various equipments, fitment tightness."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Check intactness of base foundation bolts & body support."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all EMC contactor lug position/layout. It should not be touched with plunger."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Visually check the tightness of all MCB, contactors & its connection."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all earthing points located on equipments are proper."
+            },
+            {
+              "source_serial_no": "6",
+              "display_order": 6,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure Tightness of all fastners of connections and foundation."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 5,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 5,
+            "IA0": 6,
+            "IB": 5,
+            "IC": 6,
+            "IC0": 6
+          },
+          "standards": [
+            "Ensured",
+            "Tight"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "DRIVER_DESK_PANELS_CAB_1",
+      "code_is_printed": false,
+      "name": "DRIVER DESK PANELS: CAB-1",
+      "display_order": 6,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 7,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure proper conditions & working of al switches and its interlocks."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Visualy check all Wago connections in driver desk for overheating & losseness."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Check tightness/operation/cable rubbing of connector earthing of Angle transmitter, all rubber gaskets and all equipments located on BL and its box frame inside the panel. Clean contacts, check Gap & its fitment tightness."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Ensured & Cleaned",
+                "Not Ensured & Not Cleaned"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured & Cleaned",
+              "activity": "Check the tightness of Sub D located on BL."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Check all earthing shunts located on equipments."
+            },
+            {
+              "source_serial_no": "6",
+              "display_order": 6,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all foot switches operation, connections & connection terminal not to touching with cover."
+            },
+            {
+              "source_serial_no": "7",
+              "display_order": 7,
+              "input_type": "select",
+              "options": [
+                "Working",
+                "Not Working"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Working",
+              "activity": "Check the operation of corridor tube light switch."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 7,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 7,
+            "IA0": 7,
+            "IB": 7,
+            "IC": 7,
+            "IC0": 7
+          },
+          "standards": [
+            "Ensured",
+            "Ensured & Cleaned",
+            "Tight",
+            "Working"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "DRIVER_DESK_PANELS_CAB_2",
+      "code_is_printed": false,
+      "name": "DRIVER DESK PANELS: CAB-2",
+      "display_order": 7,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 7,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure proper conditions & working of al switches and its interlocks."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Visualy check all Wago connections in driver desk for overheating & losseness."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Check tightness/operation/cable rubbing of connector earthing of Angle transmitter, all rubber gaskets and all equipments located on BL and its box frame inside the panel. Clean contacts, check Gap & its fitment tightness."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Ensured & Cleaned",
+                "Not Ensured & Not Cleaned"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured & Cleaned",
+              "activity": "Check the tightness of Sub D located on BL."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Check all earthing shunts located on equipments."
+            },
+            {
+              "source_serial_no": "6",
+              "display_order": 6,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all foot switches operation, connections & connection terminal not to touching with cover."
+            },
+            {
+              "source_serial_no": "7",
+              "display_order": 7,
+              "input_type": "select",
+              "options": [
+                "Working",
+                "Not Working"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Working",
+              "activity": "Check the operation of corridor tube light switch."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 7,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 7,
+            "IA0": 7,
+            "IB": 7,
+            "IC": 7,
+            "IC0": 7
+          },
+          "standards": [
+            "Ensured",
+            "Ensured & Cleaned",
+            "Tight",
+            "Working"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "SIGNAL_LIGHT_FOR_EXCHANGE_SYSTEM",
+      "code_is_printed": false,
+      "name": "SIGNAL LIGHT FOR EXCHANGE SYSTEM",
+      "display_order": 8,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Chec the tightness of foundation bolt of Signal Exchange unit & its cable connection."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure working of both cab LED."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all earthing points located on equipments are proper."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 3,
+            "IB": 3,
+            "IC": 3,
+            "IC0": 3
+          },
+          "standards": [
+            "Checked",
+            "Ensured"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "CAB_HEATER_CREW_FAN_CAB_1",
+      "code_is_printed": false,
+      "name": "CAB HEATER & CREW FAN: CAB-1",
+      "display_order": 9,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check fitmenttightness, cable connection & operation of cab (crew) fan, Heater, blowers & its switches."
+            },
+            {
+              "source_serial_no": null,
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Replace cab Heater/blower and crew fan if found not working."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Check fuse of heater & blower fan, if melted to be changed."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all earthing points located on equipments are proper."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 4,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 4,
+            "IA0": 4,
+            "IB": 4,
+            "IC": 4,
+            "IC0": 4
+          },
+          "standards": [
+            "Checked",
+            "Ensured",
+            "Normal"
+          ],
+          "source_serial_numbers": [
+            "1",
+            null,
+            "2",
+            "3"
+          ],
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "PAGE9-TWO-EQUIPMENT",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "CAB_HEATER_CREW_FAN_CAB_2",
+      "code_is_printed": false,
+      "name": "CAB HEATER & CREW FAN: CAB-2",
+      "display_order": 10,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check fitmenttightness, cable connection & operation of cab (crew) fan, Heater, blowers & its switches."
+            },
+            {
+              "source_serial_no": null,
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Replace cab Heater/blower and crew fan if found not working."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Check fuse of heater & blower fan, if melted to be changed."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all earthing points located on equipments are proper."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 4,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 4,
+            "IA0": 4,
+            "IB": 4,
+            "IC": 4,
+            "IC0": 4
+          },
+          "standards": [
+            "Checked",
+            "Ensured",
+            "Normal"
+          ],
+          "source_serial_numbers": [
+            "1",
+            null,
+            "2",
+            "3"
+          ],
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "HLC_1",
+      "code_is_printed": false,
+      "name": "HLC-1",
+      "display_order": 11,
+      "required": false,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Found Proper & ensured",
+                "Not Proper & Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Found Proper & ensured",
+              "activity": "Check the main contactor, pre-charging contactor foundation bolt & tips for looseness and overheating. Check and ensure tightness of pe-charging contactor armature locking nut & strips."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Found Proper & ensured",
+                "Not Proper & Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Found Proper & ensured",
+              "activity": "Check the O/P contactor foundation bolt & tips for looseness and overheating."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "standards": [
+            "Found Proper & ensured"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2"
+          ],
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "HLC_2",
+      "code_is_printed": false,
+      "name": "HLC-2",
+      "display_order": 12,
+      "required": false,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "3",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Found Proper & ensured",
+                "Not Proper & Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Found Proper & ensured",
+              "activity": "Check the main contactor, pre-charging contactor foundation bolt & tips for looseness and overheating. Check and ensure tightness of pe-charging contactor armature locking nut & strips."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Found Proper & ensured",
+                "Not Proper & Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Found Proper & ensured",
+              "activity": "Check the O/P contactor foundation bolt & tips for looseness and overheating."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "standards": [
+            "Found Proper & ensured"
+          ],
+          "source_serial_numbers": [
+            "3",
+            "4"
+          ],
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "HLC-SERIAL-CONTINUES",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "TRACTION_CONVERTER",
+      "code_is_printed": false,
+      "name": "TRACTION CONVERTER",
+      "display_order": 13,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Found Proper & ensured",
+                "Not Proper & Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Found Proper & ensured",
+              "activity": "Check the main contactor, pre-charging contactor foundation bolt & tips for looseness and overheating. Check and ensure tightness of pe-charging contactor armature locking nut & strips."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "standards": [
+            "Found Proper & ensured"
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "AUXILIARY_CONVERTER",
+      "code_is_printed": false,
+      "name": "Auxiliary Converter",
+      "display_order": 14,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Check the 52/1, 52/2 & 52/3 contactor foundation bolt & tips for looseness and overheating."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Check the auxilairy contactor of (52/1, 52/2 & 52/3 contactor) foundation bolt & tips for looseness and overheating."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check fasten lug connected on 52/1, 52/2 & 52/3 and its aux. contactor fitment tightness."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 3,
+            "IB": 3,
+            "IC": 3,
+            "IC0": 3
+          },
+          "standards": [
+            "Ensured",
+            "Tight"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "HRPT_PT_1",
+      "code_is_printed": false,
+      "name": "HR Pantograph PT-1",
+      "display_order": 15,
+      "required": true,
+      "alternative_performas": true,
+      "performas": [
+        {
+          "performa_variant": "FTRTIL LX3600 make HRPT",
+          "checkpoint_count": 32,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "No crack/No flashing",
+                "Crack/Flashing"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "No crack/No flashing",
+              "activity": "Inspection of Collector Head."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "Perform the cleaning and Lubrication.",
+            "Roof & Roof Bar",
+            "Pantograph Disconnecting & Earthing Device"
+          ],
+          "instance_metadata_fields": [
+            "PT S.N.",
+            "PT Mfg."
+          ],
+          "common_ia_ib_ic": 21,
+          "ic_specific": 11,
+          "resolved_checkpoints_by_variant": {
+            "IA": 21,
+            "IA0": 32,
+            "IB": 21,
+            "IC": 32,
+            "IC0": 32
+          },
+          "standards": [
+            "4.8 to 5.2 kg/Cm2",
+            "5.3 to 5.7 Kg/Cm2",
+            "6-15 Sec",
+            "Condemn limit: 26 mm",
+            "Less than 15 Sec",
+            "Must Change",
+            "No Leakage",
+            "No crack/No Wear",
+            "No crack/No flashing",
+            "No foreign material",
+            "No loose",
+            "Not more than 5%",
+            "Proper function",
+            "Should be Cleaned",
+            "Should be applied.",
+            "Should be cleaned.",
+            "Should be connected.",
+            "Should be done.",
+            "Should be followed.",
+            "Should be in Proper condition",
+            "Should be in horizontal",
+            "Should be tightened."
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            null,
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            null,
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            null,
+            "31",
+            "32"
+          ],
+          "pages": [
+            13,
+            14
+          ]
+        },
+        {
+          "performa_variant": "Schunk - WBL 85 HR Make HRPT",
+          "checkpoint_count": 32,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "Roof & Roof Bar",
+            "Pantograph Disconnecting & earthing Device"
+          ],
+          "instance_metadata_fields": [
+            "PT S.N.",
+            "PT Mfg.",
+            "PCU S.N."
+          ],
+          "common_ia_ib_ic": 29,
+          "ic_specific": 3,
+          "resolved_checkpoints_by_variant": {
+            "IA": 29,
+            "IA0": 32,
+            "IB": 29,
+            "IC": 32,
+            "IC0": 32
+          },
+          "standards": [
+            "3.8 to 4.2 Kg/cm2",
+            "4.3 to 4.7 Kg/cm2",
+            "Condemn limit 26 mm",
+            "Equal or Less than 10 sec.",
+            "Free movement",
+            "Modified",
+            "No crack/No flashing",
+            "No crack/wear",
+            "No damage.",
+            "No deformation/Rusting/cracks",
+            "No foreign material",
+            "No leakage",
+            "No loose",
+            "Not more than 5%",
+            "Proper function",
+            "Should be Cleaned",
+            "Should be applied.",
+            "Should be connected.",
+            "Should be followed.",
+            "Should be in Proper condition",
+            "Should be proper",
+            "Should be tightened."
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            null,
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            null,
+            "30",
+            "31"
+          ],
+          "pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SCHUNK-22-DUPLICATE",
+        "FTRTIL-22-STRIKE",
+        "PANTO-TITLE-MISMATCH",
+        "PANTO-HEADER-FIELDS",
+        "PANTO-ROOF-REPEATED",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    },
+    {
+      "source_code": "HRPT_PT_2",
+      "code_is_printed": false,
+      "name": "HR Pantograph PT-2",
+      "display_order": 16,
+      "required": true,
+      "alternative_performas": true,
+      "performas": [
+        {
+          "performa_variant": "FTRTIL LX3600 make HRPT",
+          "checkpoint_count": 32,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "No crack/No flashing",
+                "Crack/Flashing"
+              ],
+              "approved_on": "2026-09-19",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "No crack/No flashing",
+              "activity": "Inspection of Collector Head."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "Perform the cleaning and Lubrication.",
+            "Roof & Roof Bar",
+            "Pantograph Disconnecting & Earthing Device"
+          ],
+          "instance_metadata_fields": [
+            "PT S.N.",
+            "PT Mfg."
+          ],
+          "common_ia_ib_ic": 21,
+          "ic_specific": 11,
+          "resolved_checkpoints_by_variant": {
+            "IA": 21,
+            "IA0": 32,
+            "IB": 21,
+            "IC": 32,
+            "IC0": 32
+          },
+          "standards": [
+            "4.8 to 5.2 kg/Cm2",
+            "5.3 to 5.7 Kg/Cm2",
+            "6-15 Sec",
+            "Condemn limit: 26 mm",
+            "Less than 15 Sec",
+            "Must Change",
+            "No Leakage",
+            "No crack/No Wear",
+            "No crack/No flashing",
+            "No foreign material",
+            "No loose",
+            "Not more than 5%",
+            "Proper function",
+            "Should be Cleaned",
+            "Should be applied.",
+            "Should be cleaned.",
+            "Should be connected.",
+            "Should be done.",
+            "Should be followed.",
+            "Should be in Proper condition",
+            "Should be in horizontal",
+            "Should be tightened."
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            null,
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            null,
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            null,
+            "31",
+            "32"
+          ],
+          "pages": [
+            13,
+            14
+          ]
+        },
+        {
+          "performa_variant": "Schunk - WBL 85 HR Make HRPT",
+          "checkpoint_count": 32,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [
+            "Roof & Roof Bar",
+            "Pantograph Disconnecting & earthing Device"
+          ],
+          "instance_metadata_fields": [
+            "PT S.N.",
+            "PT Mfg.",
+            "PCU S.N."
+          ],
+          "common_ia_ib_ic": 29,
+          "ic_specific": 3,
+          "resolved_checkpoints_by_variant": {
+            "IA": 29,
+            "IA0": 32,
+            "IB": 29,
+            "IC": 32,
+            "IC0": 32
+          },
+          "standards": [
+            "3.8 to 4.2 Kg/cm2",
+            "4.3 to 4.7 Kg/cm2",
+            "Condemn limit 26 mm",
+            "Equal or Less than 10 sec.",
+            "Free movement",
+            "Modified",
+            "No crack/No flashing",
+            "No crack/wear",
+            "No damage.",
+            "No deformation/Rusting/cracks",
+            "No foreign material",
+            "No leakage",
+            "No loose",
+            "Not more than 5%",
+            "Proper function",
+            "Should be Cleaned",
+            "Should be applied.",
+            "Should be connected.",
+            "Should be followed.",
+            "Should be in Proper condition",
+            "Should be proper",
+            "Should be tightened."
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            null,
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            null,
+            "30",
+            "31"
+          ],
+          "pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "UNNUMBERED-ROWS",
+        "SPELLING",
+        "SCH-MERGE-BASIS"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "HB1-SERIAL-START",
+      "equipment": "HB_CUBICLE_1",
+      "severity": "info",
+      "text": "Page 2 prints S N '1' and 'IA/IB/IC' on the HB CUBICLE-1 heading row; the checkpoints are numbered 2-8. Preserved as printed (no checkpoint '1')."
+    },
+    {
+      "id": "UNNUMBERED-ROWS",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Rows printed without an S N are kept with sr=null, never renumbered: HB CUBICLE-2 OCB cable (between 4 and 5), SB CUBICLE-1 'In SB-1 bogie isolation switch 154...' (between 5 and 6), CAB HEATER & CREW FAN CAB-1/CAB-2 'Replace cab Heater/blower...' (between 1 and 2), FTRTIL 'Functional inspection of ORD.' (between 4 and 5)."
+    },
+    {
+      "id": "HLC-SERIAL-CONTINUES",
+      "equipment": "HLC_2",
+      "severity": "info",
+      "text": "Page 10 numbers HLC-1 as 1-2 and HLC-2 as 3-4 (numbering continues across the two equipment, each with its own 'SN Sch. HLC-x' heading row). Preserved as printed."
+    },
+    {
+      "id": "PAGE9-TWO-EQUIPMENT",
+      "equipment": "CAB_HEATER_CREW_FAN_CAB_1",
+      "severity": "info",
+      "text": "Page 9 holds two independently headed and independently labelled blocks, CAB HEATER & CREW FAN: CAB-1 and CAB-2 (each restarts S N at 1 and prints its own IA/IB/IC); modelled as two equipment."
+    },
+    {
+      "id": "SCHUNK-22-DUPLICATE",
+      "equipment": "HRPT_PT_1",
+      "severity": "review",
+      "text": "Schunk WBL 85 HR performa (page 16) prints S N 22 twice: the last IC row 'Ensure tightness of all screws...' and the first Roof & Roof Bar row. Both preserved as '22'; display order stays unique."
+    },
+    {
+      "id": "FTRTIL-22-STRIKE",
+      "equipment": "HRPT_PT_1",
+      "severity": "review",
+      "text": "FTRTIL page 14 row 22 'Replacement of Air filter Insert. (Must change).' has a dark horizontal scan artefact through it; text and Standard 'Must Change' are still legible. Its Sch. is blank and inherits IC from row 11's merged label; it is outside the row-13 lubrication group (not a lubrication task)."
+    },
+    {
+      "id": "PANTO-TITLE-MISMATCH",
+      "equipment": "HRPT_PT_1",
+      "severity": "review",
+      "text": "Both pantograph performas print the same title 'Check sheet for Schunk make HRPT and loco roof Inspection schedule'; the make is identified by the sub-heading ('FTRTIL LX3600 make HRPT' on page 13, 'Schunk - WBL 85 HR Make HRPT' on page 15). The sub-heading is used as the performa variant."
+    },
+    {
+      "id": "PANTO-HEADER-FIELDS",
+      "equipment": "HRPT_PT_1",
+      "severity": "resolved",
+      "text": "Printed prompts 'PT Details: PT-__ S.N.-__ Mfg.__' (both makes) and 'PCU Details: S.N.__' (Schunk only) are captured as optional instance metadata fields on the pantograph checksheet (not checkpoints; no schedule applicability; not counted; not required). PT-__ is the equipment slot. 'Mfg.' is stored under its printed label without interpretation (the historical scan shows a month-year such as 'AUG-22', i.e. likely manufacture date; the make itself is already identified by the chosen performa)."
+    },
+    {
+      "id": "PANTO-ROOF-REPEATED",
+      "equipment": "HRPT_PT_1",
+      "severity": "review",
+      "text": "Roof & Roof Bar and Pantograph Disconnecting & Earthing Device checks are printed inside each pantograph performa, so with PT-1 and PT-2 both required they are recorded once per pantograph slot (source-faithful)."
+    },
+    {
+      "id": "SPELLING",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Source spellings preserved verbatim, e.g. 'losseness', 'tighhtness', 'fittment', 'fitmenttightness', 'al switches', 'Visualy', 'Chec', 'fastners', 'auxilairy', 'pe-charging', 'compund', 'diapharm', 'RDSO MS 511,.dtd.'. Not corrected."
+    },
+    {
+      "id": "SCH-MERGE-BASIS",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Every performa prints IA/IB/IC once at its first row and IC once at its first IC row; unlabelled rows inherit the most recent printed label within the same performa, including across the page 13->14 and 15->16 breaks. Roof & Roof Bar and Earthing Device rows reprint IA/IB/IC. Group headings without a printed Sch. take the union of their rows' schedules."
+    }
+  ]
+}

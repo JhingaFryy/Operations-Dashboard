@@ -1,0 +1,73 @@
+{
+  "source": {
+    "document": "CPA_MAJOR_COMMON.pdf",
+    "title_printed": "OVER HAULING & TESTNG OF AUXILIARY COMPRESSOR TYPE CRC150",
+    "pages": 1,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-21",
+    "schedule_family": "MAJOR",
+    "schedules": ["IOH", "TOH"],
+    "section_code": "M35-CP",
+    "technologies": ["3_PHASE", "CONVENTIONAL"],
+    "method": "Direct reading of the single scanned page (no text layer). Printed black content only. Handwritten marks ('CPA -', a circled '15', pen strokes) and the scanner watermark are excluded. Printed wording is kept as source truth: 'TESTNG', 'kg/sqcm.', 'kg/cm2', 'Set of gasket.'.",
+    "notes": [
+      "MAJOR schedule only. The current Major architecture has no IOH/TOH template scoping (work_type is header metadata only), so this checksheet applies to both IOH and TOH.",
+      "Common to both technologies: this ONE definition is materialised into two technology-scoped Major templates, because the Major resolver matches template technology exactly (a COMMON template would never be offered as work).",
+      "New physical equipment identities in M35-CP: CPA (3-Phase) and CPA_Conv (Conventional), 'Auxiliary Compressor CRC150'. The existing M35-CP 'Compressor' (CP / CP_Conv) is the ELGI main compressor and is not reused; the M35-Aux MCPA / MCPA-3Ph records and template 21 are untouched.",
+      "maintenance_type is NULL: each new equipment has exactly one active Major template, and maintenance_type is used only to disambiguate several templates on one equipment.",
+      "Not seeded: 'PROVIDED LOCO NO. & DATE' (visit / submission context), 'NAME OF TECH' (the authenticated technician) and 'SIGNATURE OF SUPERVISOR' (the existing supervisor approval and digital-signature workflow, printed on the PDF automatically).",
+      "Printed references are Standards, never readings: '5.0 minutes', '8.5 amp.'. Motor RPM prints no reference and gets none - no invented Standard or unit. OEM rows carry their printed New (mm) and, only where printed, Max (mm); the printed Max is a SOFT limit (Android asks to confirm an out-of-range reading, it never blocks one)."
+    ]
+  },
+  "equipment_name": "Auxiliary Compressor CRC150",
+  "fields": [
+    {"key": "equipment_sr_no", "label": "(A) EQUIPMENT SR. NO.", "type": "text", "required": false},
+    {"key": "mcpa_sr_no_make", "label": "MCPA SR. NO./MAKE", "type": "text", "required": false},
+    {"key": "testing_53_ltr_tank", "label": "Testing – 53 Ltr. Tank", "type": "group", "children": [
+      {"key": "time_taken_0_to_8_0", "label": "Time Taken 0 to 8.0 kg/sqcm.", "type": "group", "standard": "5.0 minutes", "children": [
+        {"key": "time_taken_0_to_8_0_pre_testing", "label": "Pre-testing", "type": "number", "required": true, "unit": "minutes"},
+        {"key": "time_taken_0_to_8_0_final_testing", "label": "Final testing", "type": "number", "required": true, "unit": "minutes"}
+      ]},
+      {"key": "current_dc", "label": "Current (DC)", "type": "group", "standard": "8.5 amp.", "children": [
+        {"key": "current_dc_pre_testing", "label": "Pre-testing", "type": "number", "required": true, "unit": "amp."},
+        {"key": "current_dc_final_testing", "label": "Final testing", "type": "number", "required": true, "unit": "amp."}
+      ]},
+      {"key": "motor_rpm_at_8_5", "label": "Motor RPM at 8.5 kg/cm2", "type": "group", "children": [
+        {"key": "motor_rpm_at_8_5_pre_testing", "label": "Pre-testing", "type": "number", "required": true},
+        {"key": "motor_rpm_at_8_5_final_testing", "label": "Final testing", "type": "number", "required": true}
+      ]}
+    ]},
+    {"key": "data_as_per_oem_manual", "label": "Data as per OEM Manual", "type": "group", "children": [
+      {"key": "cylinder_dia", "label": "01 Cylinder dia", "type": "numeric_range", "required": true, "unit": "mm", "decimal_precision": 3,
+       "standard": "New 60-60.01 mm / Max 60.127 mm", "max": 60.127, "help": "Reading Obtained", "printed": {"sr": "01", "new_mm": "60-60.01", "max_mm": "60.127"}},
+      {"key": "piston_dia", "label": "02 Piston dia", "type": "number", "required": true, "unit": "mm", "decimal_precision": 3,
+       "standard": "New 59.92-59.94 mm", "help": "Reading Obtained", "printed": {"sr": "02", "new_mm": "59.92-59.94", "max_mm": null}},
+      {"key": "difference", "label": "03 Difference", "type": "numeric_range", "required": true, "unit": "mm", "decimal_precision": 3,
+       "standard": "New 0.06 to 0.09 mm / Max 0.20 mm", "max": 0.20, "help": "Reading Obtained", "printed": {"sr": "03", "new_mm": "0.06 to 0.09", "max_mm": "0.20"}},
+      {"key": "top_dead_center", "label": "04 Top dead center", "type": "number", "required": true, "unit": "mm", "decimal_precision": 3,
+       "standard": "New 0.1-0.2 mm", "help": "Reading Obtained", "printed": {"sr": "04", "new_mm": "0.1-0.2", "max_mm": null}}
+    ]},
+    {"key": "must_changed_item", "label": "Must changed item :", "type": "group", "children": [
+      {"key": "set_of_gasket", "label": "1) Set of gasket. PL No. 25-97-4798", "type": "select", "required": true, "options": ["Replaced", "Not Replaced"]},
+      {"key": "plain_compression_ring_set", "label": "2) Plain compression ring set. PL No. 23-51-4814", "type": "select", "required": true, "options": ["Replaced", "Not Replaced"]}
+    ]}
+  ],
+  "materialize": [
+    {"technology": "3_PHASE", "map_technology": "3-Phase", "equipment_code": "CPA", "template_code": "144",
+     "template_name": "Checksheet for Auxiliary Compressor CRC150 3 Phase",
+     "description": "Overhauling and Testing Performa of Auxiliary Compressor CRC150 - 3-Phase - M35-CP section. Printed title: OVER HAULING & TESTNG OF AUXILIARY COMPRESSOR TYPE CRC150"},
+    {"technology": "CONVENTIONAL", "map_technology": "Conventional", "equipment_code": "CPA_Conv", "template_code": "145",
+     "template_name": "Checksheet for Auxiliary Compressor CRC150 Conventional",
+     "description": "Overhauling and Testing Performa of Auxiliary Compressor CRC150 - Conventional - M35-CP section. Printed title: OVER HAULING & TESTNG OF AUXILIARY COMPRESSOR TYPE CRC150"}
+  ],
+  "excluded_printed_prompts": ["PROVIDED LOCO NO. & DATE :", "NAME OF TECH :", "SIGNATURE OF SUPERVISOR :"],
+  "ambiguities": [
+    {"id": "CPA-TITLE-TESTNG", "severity": "info", "text": "The title prints 'TESTNG' (no I). Kept exactly as printed."},
+    {"id": "CPA-UNITS-MIXED", "severity": "info", "text": "The page prints both 'kg/sqcm.' and 'kg/cm2'. Both kept as printed."},
+    {"id": "CPA-TEST-COLUMN-HEADINGS", "severity": "info", "text": "'Pre-testing' / 'Final testing' are printed inside the first testing row's cells rather than in a separate header row; they are read as the column headings of all three testing rows."},
+    {"id": "CPA-5-0-8-0", "severity": "info", "text": "'5.0' and '8.0' may be typed with a letter o ('5.o'); read as 5.0 and 8.0."},
+    {"id": "CPA-OEM-MAX-BLANK", "severity": "info", "text": "Max (mm) is blank for 02 Piston dia and 04 Top dead center; no Max is invented. A pen dash in row 04's Max cell is a handwritten mark, not printed content."},
+    {"id": "CPA-STRAY-MARKS", "severity": "info", "text": "Stray marks before '53 Ltr. Tank' and 'READING OBTAINED' are scan/pen artefacts and are ignored."},
+    {"id": "CPA-HANDWRITING", "severity": "info", "text": "Handwritten 'CPA -', a circled '15' and pen strokes are excluded from the transcription."}
+  ]
+}

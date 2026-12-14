@@ -1,0 +1,1527 @@
+{
+  "source": {
+    "document": "M7-HR 3Phase Minor Checksheet.pdf",
+    "pages_used": "1-4",
+    "pages": 4,
+    "title_printed": "INSPECTION CHECKSHEET [Ref: - RDSO Lt. no. EL/3.1.35/16 dt. 07.02.12 (Update on 31.07.2024)] Section- M7 HR",
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-24",
+    "technology": "3_PHASE",
+    "schema_version": 2,
+    "standard_column_printed": false,
+    "applicability_mode": "variant_aware",
+    "original_language": "en",
+    "translation_source": "printed",
+    "source_nature": "filled_register_page",
+    "method": "Visual transcription of the scanned English performa (Sr. No. / Nature of Inspection / schedule cell / Remark). The page images are the authority.",
+    "notes": [
+      "FOUR separate checksheets: PNEUMATIC (source 1 - 18.3), FIRE_EXTINGUISHER (19.x), DPWCS (20.x), SAND_INJECTORS (21.x). They are never merged.",
+      "Schedule: every row prints 'IA/IB/IC' except rows 13 and 15, which print 'IC' -> IC family (IA0, IC, IC0). Sub-rows under a numbered heading inherit that heading's printed schedule (inherited_from_parent_row).",
+      "Two printed cells carry several labelled readings and become reading tables: 9.4 (BP Drop, FP Drop, RS Drop) and 19.7 (the CO2 grid, 8 children - Cab 1 and Cab 2 x 22.5kg pressure/date and 2kg weight/date). Readings stay TEXT with the printed target in standard_value.",
+      "21.2 prints two lines inside ONE result cell ('Pre testing existing sander' / 'Outgoing working sander') and stays ONE field, both lines preserved in the activity text.",
+      "Points 18, 18.1, 18.2 and 18.3 are genuinely applicable only to WAP-5. They stay VISIBLE to every eligible 3_PHASE model and carry the approved select OK / Not OK / N/A; required_for_loco_models = ['WAP5'] refuses N/A for a WAP-5 only. loco_models is deliberately NOT used - nothing is hidden.",
+      "Filled-record data excluded: every handwritten Remark, the technician and supervisor names and signatures."
+    ],
+    "standards_printed_in_activity_text": true
+  },
+  "totals": {
+    "equipment": 4,
+    "optional_equipment": 0,
+    "templates": 4,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 72,
+    "template_common": 70,
+    "template_ic_specific": 2,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 4
+  },
+  "equipment": [
+    {
+      "source_code": "PNEUMATIC",
+      "code_is_printed": true,
+      "name": "Pneumatic",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 51,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "18",
+              "display_order": 61,
+              "input_type": "select",
+              "options": [
+                "OK",
+                "Not OK",
+                "N/A"
+              ],
+              "approved_on": "2026-09-24",
+              "rationale": "Points 18-18.3 are genuinely applicable only to WAP-5. Every eligible 3_PHASE model still sees the rows; WAP-7 and the WAG9 family answer N/A. The sheet prints no answer vocabulary, so OK / Not OK / N/A is an approved operational control, not a rewrite of the instruction.",
+              "printed_standard": null,
+              "activity": "Ensure the brake cylinder actuator is functioning properly"
+            },
+            {
+              "source_serial_no": "18.1",
+              "display_order": 62,
+              "input_type": "select",
+              "options": [
+                "OK",
+                "Not OK",
+                "N/A"
+              ],
+              "approved_on": "2026-09-24",
+              "rationale": "Points 18-18.3 are genuinely applicable only to WAP-5. Every eligible 3_PHASE model still sees the rows; WAP-7 and the WAG9 family answer N/A. The sheet prints no answer vocabulary, so OK / Not OK / N/A is an approved operational control, not a rewrite of the instruction.",
+              "printed_standard": null,
+              "activity": "Check the brake cylinder actuator unit for external bruises or damage."
+            },
+            {
+              "source_serial_no": "18.2",
+              "display_order": 63,
+              "input_type": "select",
+              "options": [
+                "OK",
+                "Not OK",
+                "N/A"
+              ],
+              "approved_on": "2026-09-24",
+              "rationale": "Points 18-18.3 are genuinely applicable only to WAP-5. Every eligible 3_PHASE model still sees the rows; WAP-7 and the WAG9 family answer N/A. The sheet prints no answer vocabulary, so OK / Not OK / N/A is an approved operational control, not a rewrite of the instruction.",
+              "printed_standard": null,
+              "activity": "Check the proper functioning of the parking brake cylinder and service brake cylinder."
+            },
+            {
+              "source_serial_no": "18.3",
+              "display_order": 64,
+              "input_type": "select",
+              "options": [
+                "OK",
+                "Not OK",
+                "N/A"
+              ],
+              "approved_on": "2026-09-24",
+              "rationale": "Points 18-18.3 are genuinely applicable only to WAP-5. Every eligible 3_PHASE model still sees the rows; WAP-7 and the WAG9 family answer N/A. The sheet prints no answer vocabulary, so OK / Not OK / N/A is an approved operational control, not a rewrite of the instruction.",
+              "printed_standard": null,
+              "activity": "Check manual release of parking brake."
+            }
+          ],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": "8.1",
+              "activity": "Examine the brake hoses at the ends of the loco to make sure that they are not chafed or damaged. Check coupling cocks for correct operation.",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "8.2",
+              "activity": "Check CP & CPA hose pipe damage and leakage.",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BP Drop",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "FP Drop",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "RS Drop",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "17.1",
+              "activity": "Control Electronics Pneumatic Manifold",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "17.2",
+              "activity": "Pilot brake controller (A-9) of Cab 1 & 2",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "AIR DRYER (RDSO/2011/EL+/TC/0108, Rev.'0' dtd. 7.3.11)",
+            "BRAKE SYSTEM",
+            "BRAKE CONTROLLER (AUTO AND DIRECT)",
+            "PNEUMATIC PANEL",
+            "AIR RESERVOIRs (MR 1,2 & AR)",
+            "HORN & HORN SWITCH",
+            "EMERGENCY EXHAUST VALVE",
+            "BRAKE HOSES",
+            "ANGLE COCKS & BRAKE ISOLATING COCKS",
+            "Measure and record BP, FP & RS (Panto & VCB pipe line) air leakage/drop. (RDSO/TC/0113 (Rev.'0') Dt. 29.03.12.)",
+            "CCB BRAKE SYSTEM",
+            "WASHER / WIPER",
+            "3 Phase Earthing Shunts Ensure Intactness"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 49,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 49,
+            "IA0": 51,
+            "IB": 49,
+            "IC": 51,
+            "IC0": 51
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null,
+            "0.15 kg/cm2 in 5 min.",
+            "0.7 kg/cm2 in 5 min.",
+            "COC-74, COC-70, COC-136 Open",
+            "GREEN for BP, WHITE for FP",
+            "Max. MR leakage 1 kg/cm2 in 15 min.",
+            "POP at 1.1 times the set pressure"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.4",
+            "1.5",
+            "1.6",
+            "1.7",
+            "2",
+            "2.1",
+            "2.2",
+            "3",
+            "3.1",
+            "3.2",
+            "4",
+            "4.1",
+            "4.2",
+            "4.3",
+            "4.4",
+            "4.5",
+            "4.6",
+            "5",
+            "5.1",
+            "5.2",
+            "5.3",
+            "5.4",
+            "5.5",
+            "6",
+            "6.1",
+            "6.2",
+            "7",
+            "7.1",
+            "8",
+            "8.1",
+            "8.2",
+            "9",
+            "9.1",
+            "9.2",
+            "9.3",
+            "9.4",
+            null,
+            null,
+            null,
+            "10",
+            "10.1",
+            "10.2",
+            "10.3",
+            "11",
+            "11.1",
+            "11.2",
+            "11.3",
+            "11.4",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "17.1",
+            "17.2",
+            "18",
+            "18.1",
+            "18.2",
+            "18.3"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "printed_block_number": "1-18",
+      "ambiguity_flags": [
+        "M7HR3-INHERITED-SCHEDULE",
+        "M7HR3-ROW-18",
+        "M7HR3-MODEL-RULE",
+        "M7HR3-READING-CELLS"
+      ]
+    },
+    {
+      "source_code": "FIRE_EXTINGUISHER",
+      "code_is_printed": true,
+      "name": "Fire Extinguisher",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 14,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": "19.1",
+              "activity": "Ensure that fire extinguisher are available and not expired on loco.",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "19.2",
+              "activity": "Check for rust and damage.",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "19.3",
+              "activity": "Check the condition of the fire hose and fire system outlet steel nozzle.",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "19.4",
+              "activity": "Ensure all the fire extinguisher are properly sealed and stored in their designated location.",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "19.5",
+              "activity": "Check the condition of the CO2 gas cylinder, its regulator and pressure gauge in both cab",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "19.6",
+              "activity": "Check and record the gas pressure, weight and expiry date. Refill as needed (CO2 fire extinguishers have a code life of 15 years, as per IS 2190:2010)",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Cab 1 - 22.5kg CO2 pressure",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Cab 1 - 22.5kg CO2 date",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Cab 1 - 2kg CO2 weight",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Cab 1 - 2kg CO2 date",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Cab 2 - 22.5kg CO2 pressure",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Cab 2 - 22.5kg CO2 date",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Cab 2 - 2kg CO2 weight",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "Cab 2 - 2kg CO2 date",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "Fire Extinguisher",
+            "Fire Extinguisher record table: 22.5kg CO2 pressure (kg/cm2) & date, and 2kg CO2 weight and date, for Cab 1 and Cab 2."
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 14,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 14,
+            "IA0": 14,
+            "IB": 14,
+            "IC": 14,
+            "IC0": 14
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null,
+            "Code life 15 years (IS 2190:2010)",
+            "kg/cm2"
+          ],
+          "source_serial_numbers": [
+            "19",
+            "19.1",
+            "19.2",
+            "19.3",
+            "19.4",
+            "19.5",
+            "19.6",
+            "19.7",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "printed_block_number": "19",
+      "ambiguity_flags": [
+        "M7HR3-INHERITED-SCHEDULE",
+        "M7HR3-READING-CELLS"
+      ]
+    },
+    {
+      "source_code": "DPWCS",
+      "code_is_printed": true,
+      "name": "Distributed Power Wireless Control System",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 5,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": "20.1",
+              "activity": "Antenna on rooftop cleaned and antenna connector verified",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "20.2",
+              "activity": "Check tightness of All connectors of CCU, DIU and BIU units",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "20.3",
+              "activity": "All pneumatic connections were checked for air leakage and condition of pressure sensors.",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "20.4",
+              "activity": "The touch functionality of the DIU of both driving cabs were checked",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "20.5",
+              "activity": "Electric connection and MCB of DPWCS were checked as per SMI no. 0295 Amendment 0 dated 16.08.2026",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "DISTRIBUTED POWER WIRELESS CONTROL SYSTEM (DPWCS)"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 5,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 5,
+            "IA0": 5,
+            "IB": 5,
+            "IC": 5,
+            "IC0": 5
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "20",
+            "20.1",
+            "20.2",
+            "20.3",
+            "20.4",
+            "20.5"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "printed_block_number": "20",
+      "ambiguity_flags": [
+        "M7HR3-INHERITED-SCHEDULE",
+        "M7HR3-READING-CELLS"
+      ]
+    },
+    {
+      "source_code": "SAND_INJECTORS",
+      "code_is_printed": true,
+      "name": "Sand Injectors",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": "21.1",
+              "activity": "Ensure the availability and damage of sand injectors and air pipes",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": "21.2",
+              "activity": "Pre testing existing sander / Outgoing working sander",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "Sand injectors"
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "21",
+            "21.1",
+            "21.2"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "printed_block_number": "21",
+      "ambiguity_flags": [
+        "M7HR3-INHERITED-SCHEDULE",
+        "M7HR3-READING-CELLS"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M7HR3-INHERITED-SCHEDULE",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Sub-rows under a numbered heading (8.1/8.2, 17.1/17.2, 19.x, 20.x, 21.x) print no schedule cell of their own and inherit the heading's printed 'IA/IB/IC' (inherited_from_parent_row)."
+    },
+    {
+      "id": "M7HR3-ROW-18",
+      "equipment": "PNEUMATIC",
+      "severity": "info",
+      "text": "Row 18 carries both a heading-like instruction and its own printed Remark cell, so it stays a result row in its own right alongside 18.1-18.3."
+    },
+    {
+      "id": "M7HR3-MODEL-RULE",
+      "equipment": "PNEUMATIC",
+      "severity": "warning",
+      "text": "Points 18, 18.1, 18.2 and 18.3 are genuinely applicable only to WAP-5. They remain visible to every eligible 3_PHASE model with the approved select OK / Not OK / N/A; required_for_loco_models = ['WAP5'] refuses N/A for a WAP-5 only. loco_models is deliberately not used, so nothing is hidden."
+    },
+    {
+      "id": "M7HR3-READING-CELLS",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Printed cells 9.4 (BP/FP/RS drop) and 19.7 (the CO2 grid) carry several labelled readings and are transcribed as reading tables; 21.2 prints two lines in ONE cell and stays one field."
+    }
+  ],
+  "translation_mapping": [
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 1,
+      "source_serial_no": "1",
+      "kind": "group",
+      "original": "AIR DRYER (RDSO/2011/EL+/TC/0108, Rev.'0' dtd. 7.3.11)",
+      "operational_en": "AIR DRYER (RDSO/2011/EL+/TC/0108, Rev.'0' dtd. 7.3.11)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 2,
+      "source_serial_no": "1.1",
+      "kind": "checkpoint",
+      "original": "Inspect the air dryer for any damage and its mounting for any damage, crack in mounting plate, intactness of fasteners.",
+      "operational_en": "Inspect the air dryer for any damage and its mounting for any damage, crack in mounting plate, intactness of fasteners."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 3,
+      "source_serial_no": "1.2",
+      "kind": "checkpoint",
+      "original": "Check for any air leakage in the air dryer-CP pneumatic pipeline.",
+      "operational_en": "Check for any air leakage in the air dryer-CP pneumatic pipeline."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 4,
+      "source_serial_no": "1.3",
+      "kind": "checkpoint",
+      "original": "Check the integrity of the Bolt and welding of the hanging support.",
+      "operational_en": "Check the integrity of the Bolt and welding of the hanging support."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 5,
+      "source_serial_no": "1.4",
+      "kind": "checkpoint",
+      "original": "Drain after filter through cock below. Check the correct operation of the purge valve.",
+      "operational_en": "Drain after filter through cock below. Check the correct operation of the purge valve."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 6,
+      "source_serial_no": "1.5",
+      "kind": "checkpoint",
+      "original": "Check for proper position of the air dryer cocks. Ensure its colour Yellow to open cocks and Red to cut off cock.",
+      "operational_en": "Check for proper position of the air dryer cocks. Ensure its colour Yellow to open cocks and Red to cut off cock."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 7,
+      "source_serial_no": "1.6",
+      "kind": "checkpoint",
+      "original": "Check humidity indicators for blue color. White indication means the air dryer is not operating effectively. Desiccant shall be changed, if needed ask to replace desiccant if found contaminated with either water or oil.",
+      "operational_en": "Check humidity indicators for blue color. White indication means the air dryer is not operating effectively. Desiccant shall be changed, if needed ask to replace desiccant if found contaminated with either water or oil."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 8,
+      "source_serial_no": "1.7",
+      "kind": "checkpoint",
+      "original": "Check the electrical and pneumatic connection of the air dryer and confirm to be in satisfactory operation.",
+      "operational_en": "Check the electrical and pneumatic connection of the air dryer and confirm to be in satisfactory operation."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 9,
+      "source_serial_no": "2",
+      "kind": "group",
+      "original": "BRAKE SYSTEM",
+      "operational_en": "BRAKE SYSTEM"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 10,
+      "source_serial_no": "2.1",
+      "kind": "checkpoint",
+      "original": "Auto Drain Valve: Check for proper functioning of both ADVs, its leakage.",
+      "operational_en": "Auto Drain Valve: Check for proper functioning of both ADVs, its leakage."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 11,
+      "source_serial_no": "2.2",
+      "kind": "checkpoint",
+      "original": "Check for any damage due to any external hitting. Ensure availability of clamp in underframe ADV pipe.",
+      "operational_en": "Check for any damage due to any external hitting. Ensure availability of clamp in underframe ADV pipe."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 12,
+      "source_serial_no": "3",
+      "kind": "group",
+      "original": "BRAKE CONTROLLER (AUTO AND DIRECT)",
+      "operational_en": "BRAKE CONTROLLER (AUTO AND DIRECT)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 13,
+      "source_serial_no": "3.1",
+      "kind": "checkpoint",
+      "original": "Check the functioning of the pilot's direct air brake & automatic train brake. Check the free movement of the brake controller.",
+      "operational_en": "Check the functioning of the pilot's direct air brake & automatic train brake. Check the free movement of the brake controller."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 14,
+      "source_serial_no": "3.2",
+      "kind": "checkpoint",
+      "original": "Perform repeated application and release of brakes with both auto and direct brake controller from both cabs and ensures that BP & BC pressure build-up & drop is proper on the gauge.",
+      "operational_en": "Perform repeated application and release of brakes with both auto and direct brake controller from both cabs and ensures that BP & BC pressure build-up & drop is proper on the gauge."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 15,
+      "source_serial_no": "4",
+      "kind": "group",
+      "original": "PNEUMATIC PANEL",
+      "operational_en": "PNEUMATIC PANEL"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 16,
+      "source_serial_no": "4.1",
+      "kind": "checkpoint",
+      "original": "Visually inspect the pneumatic panel noting any sign of air leakages and rectify accordingly.",
+      "operational_en": "Visually inspect the pneumatic panel noting any sign of air leakages and rectify accordingly."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 17,
+      "source_serial_no": "4.2",
+      "kind": "checkpoint",
+      "original": "Clean the pneumatic panel externally.",
+      "operational_en": "Clean the pneumatic panel externally."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 18,
+      "source_serial_no": "4.3",
+      "kind": "checkpoint",
+      "original": "Check for the correct position of the cut out/ isolating cocks. Ensure FB cock standardization.",
+      "operational_en": "Check for the correct position of the cut out/ isolating cocks. Ensure FB cock standardization."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 19,
+      "source_serial_no": "4.4",
+      "kind": "checkpoint",
+      "original": "Ensure provisioning and proper functioning of RS gauge on pneumatic panel. Ensure availability of Pneumatic Panel RS drain coc & extension pipe. Ensure draining of panel moisture. Ensure availability and proper condition of Pneumatic panel rain protection sheet.",
+      "operational_en": "Ensure provisioning and proper functioning of RS gauge on pneumatic panel. Ensure availability of Pneumatic Panel RS drain coc & extension pipe. Ensure draining of panel moisture. Ensure availability and proper condition of Pneumatic panel rain protection sheet."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 20,
+      "source_serial_no": "4.5",
+      "kind": "checkpoint",
+      "original": "Check the tightness of the brake electronics control cards holding screws. And its health through LED.",
+      "operational_en": "Check the tightness of the brake electronics control cards holding screws. And its health through LED."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 21,
+      "source_serial_no": "4.6",
+      "kind": "checkpoint",
+      "original": "Ensure working of E-70, FP & FB pressure regulators",
+      "operational_en": "Ensure working of E-70, FP & FB pressure regulators"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 22,
+      "source_serial_no": "5",
+      "kind": "group",
+      "original": "AIR RESERVOIRs (MR 1,2 & AR)",
+      "operational_en": "AIR RESERVOIRs (MR 1,2 & AR)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 23,
+      "source_serial_no": "5.1",
+      "kind": "checkpoint",
+      "original": "Blow down and drain the reservoir until exhaust of complete water and oil. Ensure all drain cocks are closed on draining.",
+      "operational_en": "Blow down and drain the reservoir until exhaust of complete water and oil. Ensure all drain cocks are closed on draining."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 24,
+      "source_serial_no": "5.2",
+      "kind": "checkpoint",
+      "original": "Ensure intactness/ tightness of main reservoir foundation bolts. Ensure no wear/ chaffing on pipe due to base plate near MR.",
+      "operational_en": "Ensure intactness/ tightness of main reservoir foundation bolts. Ensure no wear/ chaffing on pipe due to base plate near MR."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 25,
+      "source_serial_no": "5.3",
+      "kind": "checkpoint",
+      "original": "Check the rubber gasket at the inspection cover of the air reservoir for any damage/leakage. Check for signs of leakage.",
+      "operational_en": "Check the rubber gasket at the inspection cover of the air reservoir for any damage/leakage. Check for signs of leakage."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 26,
+      "source_serial_no": "5.4",
+      "kind": "checkpoint",
+      "original": "Ensure & attend MR leakage points and ensure MR leakage to be within prescribed limits. Max. MR leakage- 1 kg/cm2 in 15 min. (RDSO/TC/0113 (Rev.'0') Dt. 29.03.2012.)",
+      "operational_en": "Ensure & attend MR leakage points and ensure MR leakage to be within prescribed limits. Max. MR leakage- 1 kg/cm2 in 15 min. (RDSO/TC/0113 (Rev.'0') Dt. 29.03.2012.)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 27,
+      "source_serial_no": "5.5",
+      "kind": "checkpoint",
+      "original": "Ensure MR & CP safety valve proper functioning if leakage found attend. S/V (FTIL) operates in 4 steps. Safety valve is expected to POP (full open position) at 1.1 times the set pressure. S/V continues to leak until the reset pressure is reached. (as per OEM)",
+      "operational_en": "Ensure MR & CP safety valve proper functioning if leakage found attend. S/V (FTIL) operates in 4 steps. Safety valve is expected to POP (full open position) at 1.1 times the set pressure. S/V continues to leak until the reset pressure is reached. (as per OEM)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 28,
+      "source_serial_no": "6",
+      "kind": "group",
+      "original": "HORN & HORN SWITCH",
+      "operational_en": "HORN & HORN SWITCH"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 29,
+      "source_serial_no": "6.1",
+      "kind": "checkpoint",
+      "original": "Check the condition of the horn handle for any damage. Check for proper operation of the horn. If dull sound, replace Horn Diaphragm.",
+      "operational_en": "Check the condition of the horn handle for any damage. Check for proper operation of the horn. If dull sound, replace Horn Diaphragm."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 30,
+      "source_serial_no": "6.2",
+      "kind": "checkpoint",
+      "original": "Check the condition of horn boots and replace if required. Ensure availability of Horn covers on top. Check its stand bolt intactness.",
+      "operational_en": "Check the condition of horn boots and replace if required. Ensure availability of Horn covers on top. Check its stand bolt intactness."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 31,
+      "source_serial_no": "7",
+      "kind": "group",
+      "original": "EMERGENCY EXHAUST VALVE",
+      "operational_en": "EMERGENCY EXHAUST VALVE"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 32,
+      "source_serial_no": "7.1",
+      "kind": "checkpoint",
+      "original": "Test for correct operation. Provide modified locking arrangement in RS handle also check for Signs of leakage.",
+      "operational_en": "Test for correct operation. Provide modified locking arrangement in RS handle also check for Signs of leakage."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 33,
+      "source_serial_no": "8",
+      "kind": "group",
+      "original": "BRAKE HOSES",
+      "operational_en": "BRAKE HOSES"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 34,
+      "source_serial_no": "8.1",
+      "kind": "checkpoint",
+      "original": "Examine the brake hoses at the ends of the loco to make sure that they are not chafed or damaged. Check coupling cocks for correct operation.",
+      "operational_en": "Examine the brake hoses at the ends of the loco to make sure that they are not chafed or damaged. Check coupling cocks for correct operation."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 35,
+      "source_serial_no": "8.2",
+      "kind": "checkpoint",
+      "original": "Check CP & CPA hose pipe damage and leakage.",
+      "operational_en": "Check CP & CPA hose pipe damage and leakage."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 36,
+      "source_serial_no": "9",
+      "kind": "group",
+      "original": "ANGLE COCKS & BRAKE ISOLATING COCKS",
+      "operational_en": "ANGLE COCKS & BRAKE ISOLATING COCKS"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 37,
+      "source_serial_no": "9.1",
+      "kind": "checkpoint",
+      "original": "Check for correct operations of BP & FP angle cocks. Check for Signs of leakage. Check the condition of BP/ FP pipe, cock & isolating handle for any hit mark or crack. Ensure sealing of Additional BP/FP cock. Also Ensure availability of BP-FP safety cage and its intactness.",
+      "operational_en": "Check for correct operations of BP & FP angle cocks. Check for Signs of leakage. Check the condition of BP/ FP pipe, cock & isolating handle for any hit mark or crack. Ensure sealing of Additional BP/FP cock. Also Ensure availability of BP-FP safety cage and its intactness."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 38,
+      "source_serial_no": "9.2",
+      "kind": "checkpoint",
+      "original": "Ensure proper color coding of all the angle cocks. GREEN for BP & WHITE for FP angle cocks.",
+      "operational_en": "Ensure proper color coding of all the angle cocks. GREEN for BP & WHITE for FP angle cocks."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 39,
+      "source_serial_no": "9.3",
+      "kind": "checkpoint",
+      "original": "Ensure proper functioning of BP & FP angle cocks of both cabs in open & close position with the help of a dummy having calibrated BP/FP gauge. Check the angle cock and flexible holes of BP & FP for any air leakage. Provide washer in flexible pipe compulsorily.",
+      "operational_en": "Ensure proper functioning of BP & FP angle cocks of both cabs in open & close position with the help of a dummy having calibrated BP/FP gauge. Check the angle cock and flexible holes of BP & FP for any air leakage. Provide washer in flexible pipe compulsorily."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 40,
+      "source_serial_no": "9.4",
+      "kind": "group",
+      "original": "Measure and record BP, FP & RS (Panto & VCB pipe line) air leakage/drop. (RDSO/TC/0113 (Rev.'0') Dt. 29.03.12.)",
+      "operational_en": "Measure and record BP, FP & RS (Panto & VCB pipe line) air leakage/drop. (RDSO/TC/0113 (Rev.'0') Dt. 29.03.12.)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 41,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "BP Drop",
+      "operational_en": "BP Drop"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 42,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "FP Drop",
+      "operational_en": "FP Drop"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 43,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "RS Drop",
+      "operational_en": "RS Drop"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 44,
+      "source_serial_no": "10",
+      "kind": "group",
+      "original": "CCB BRAKE SYSTEM",
+      "operational_en": "CCB BRAKE SYSTEM"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 45,
+      "source_serial_no": "10.1",
+      "kind": "checkpoint",
+      "original": "FTIL:- Ensure position of these coc in normal condition. COC-74 Emergency / vigilance exhaust cock. (Open) COC-70 = BP charging cock. (Open) COC-136 = FP charging cock. (Open)",
+      "operational_en": "FTIL:- Ensure position of these coc in normal condition. COC-74 Emergency / vigilance exhaust cock. (Open) COC-70 = BP charging cock. (Open) COC-136 = FP charging cock. (Open)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 46,
+      "source_serial_no": "10.2",
+      "kind": "checkpoint",
+      "original": "Ensure cleaning and proper functioning of ACCV, CV, MREP CV & MRCV during every inspection schedule. And Ensure PER-COS and SIFA coc is sealed properly.",
+      "operational_en": "Ensure cleaning and proper functioning of ACCV, CV, MREP CV & MRCV during every inspection schedule. And Ensure PER-COS and SIFA coc is sealed properly."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 47,
+      "source_serial_no": "10.3",
+      "kind": "checkpoint",
+      "original": "Ensure availability of Pneumatic Panel RS drain coc & extension pipe. Ensure draining of panel moisture.",
+      "operational_en": "Ensure availability of Pneumatic Panel RS drain coc & extension pipe. Ensure draining of panel moisture."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 48,
+      "source_serial_no": "11",
+      "kind": "group",
+      "original": "WASHER / WIPER",
+      "operational_en": "WASHER / WIPER"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 49,
+      "source_serial_no": "11.1",
+      "kind": "checkpoint",
+      "original": "Check the operation of windscreen wipers using the manual handles. Rectify any fault found. Check the condition of windscreen wiper blades. Replace if required.",
+      "operational_en": "Check the operation of windscreen wipers using the manual handles. Rectify any fault found. Check the condition of windscreen wiper blades. Replace if required."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 50,
+      "source_serial_no": "11.2",
+      "kind": "checkpoint",
+      "original": "Check the wiper and parallel arm assembly for wear and damage. Replace the arm or any part if there is excessive wear or damage.",
+      "operational_en": "Check the wiper and parallel arm assembly for wear and damage. Replace the arm or any part if there is excessive wear or damage."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 51,
+      "source_serial_no": "11.3",
+      "kind": "checkpoint",
+      "original": "Clean the washer nozzle jet.",
+      "operational_en": "Clean the washer nozzle jet."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 52,
+      "source_serial_no": "11.4",
+      "kind": "checkpoint",
+      "original": "Check the water level in the reservoir at Cab No.1 & No.-2 end. Top up if required. Check wipers for proper operation. Condition of Metric water pump. If leakage found, attend/ replace.",
+      "operational_en": "Check the water level in the reservoir at Cab No.1 & No.-2 end. Top up if required. Check wipers for proper operation. Condition of Metric water pump. If leakage found, attend/ replace."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 53,
+      "source_serial_no": "12",
+      "kind": "checkpoint",
+      "original": "Under Frame Isolating Cock- Check the bogie isolating cock, should be in proper position.",
+      "operational_en": "Under Frame Isolating Cock- Check the bogie isolating cock, should be in proper position."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 54,
+      "source_serial_no": "13",
+      "kind": "checkpoint",
+      "original": "Ensure both Trap chambers are opened for cleaning. (MS 465 Rev.0)",
+      "operational_en": "Ensure both Trap chambers are opened for cleaning. (MS 465 Rev.0)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 55,
+      "source_serial_no": "14",
+      "kind": "checkpoint",
+      "original": "NRV and unloader valves fail due to ingress of Carbon which is extracted from CP. Ensure proper functioning during inspection.",
+      "operational_en": "NRV and unloader valves fail due to ingress of Carbon which is extracted from CP. Ensure proper functioning during inspection."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 56,
+      "source_serial_no": "15",
+      "kind": "checkpoint",
+      "original": "IN LINE FILTER: -Remove the filter element and clean thoroughly. Check & attend leakage.",
+      "operational_en": "IN LINE FILTER: -Remove the filter element and clean thoroughly. Check & attend leakage."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 57,
+      "source_serial_no": "16",
+      "kind": "checkpoint",
+      "original": "Check all the pipes for leakage of damage. Check all the clamps for any damage and looseness.",
+      "operational_en": "Check all the pipes for leakage of damage. Check all the clamps for any damage and looseness."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 58,
+      "source_serial_no": "17",
+      "kind": "group",
+      "original": "3 Phase Earthing Shunts Ensure Intactness",
+      "operational_en": "3 Phase Earthing Shunts Ensure Intactness"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 59,
+      "source_serial_no": "17.1",
+      "kind": "checkpoint",
+      "original": "Control Electronics Pneumatic Manifold",
+      "operational_en": "Control Electronics Pneumatic Manifold"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 60,
+      "source_serial_no": "17.2",
+      "kind": "checkpoint",
+      "original": "Pilot brake controller (A-9) of Cab 1 & 2",
+      "operational_en": "Pilot brake controller (A-9) of Cab 1 & 2"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 61,
+      "source_serial_no": "18",
+      "kind": "checkpoint",
+      "original": "Ensure the brake cylinder actuator is functioning properly",
+      "operational_en": "Ensure the brake cylinder actuator is functioning properly"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 62,
+      "source_serial_no": "18.1",
+      "kind": "checkpoint",
+      "original": "Check the brake cylinder actuator unit for external bruises or damage.",
+      "operational_en": "Check the brake cylinder actuator unit for external bruises or damage."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 63,
+      "source_serial_no": "18.2",
+      "kind": "checkpoint",
+      "original": "Check the proper functioning of the parking brake cylinder and service brake cylinder.",
+      "operational_en": "Check the proper functioning of the parking brake cylinder and service brake cylinder."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 64,
+      "source_serial_no": "18.3",
+      "kind": "checkpoint",
+      "original": "Check manual release of parking brake.",
+      "operational_en": "Check manual release of parking brake."
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 1,
+      "source_serial_no": "19",
+      "kind": "group",
+      "original": "Fire Extinguisher",
+      "operational_en": "Fire Extinguisher"
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 2,
+      "source_serial_no": "19.1",
+      "kind": "checkpoint",
+      "original": "Ensure that fire extinguisher are available and not expired on loco.",
+      "operational_en": "Ensure that fire extinguisher are available and not expired on loco."
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 3,
+      "source_serial_no": "19.2",
+      "kind": "checkpoint",
+      "original": "Check for rust and damage.",
+      "operational_en": "Check for rust and damage."
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 4,
+      "source_serial_no": "19.3",
+      "kind": "checkpoint",
+      "original": "Check the condition of the fire hose and fire system outlet steel nozzle.",
+      "operational_en": "Check the condition of the fire hose and fire system outlet steel nozzle."
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 5,
+      "source_serial_no": "19.4",
+      "kind": "checkpoint",
+      "original": "Ensure all the fire extinguisher are properly sealed and stored in their designated location.",
+      "operational_en": "Ensure all the fire extinguisher are properly sealed and stored in their designated location."
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 6,
+      "source_serial_no": "19.5",
+      "kind": "checkpoint",
+      "original": "Check the condition of the CO2 gas cylinder, its regulator and pressure gauge in both cab",
+      "operational_en": "Check the condition of the CO2 gas cylinder, its regulator and pressure gauge in both cab"
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 7,
+      "source_serial_no": "19.6",
+      "kind": "checkpoint",
+      "original": "Check and record the gas pressure, weight and expiry date. Refill as needed (CO2 fire extinguishers have a code life of 15 years, as per IS 2190:2010)",
+      "operational_en": "Check and record the gas pressure, weight and expiry date. Refill as needed (CO2 fire extinguishers have a code life of 15 years, as per IS 2190:2010)"
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 8,
+      "source_serial_no": "19.7",
+      "kind": "group",
+      "original": "Fire Extinguisher record table: 22.5kg CO2 pressure (kg/cm2) & date, and 2kg CO2 weight and date, for Cab 1 and Cab 2.",
+      "operational_en": "Fire Extinguisher record table: 22.5kg CO2 pressure (kg/cm2) & date, and 2kg CO2 weight and date, for Cab 1 and Cab 2."
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 9,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "Cab 1 - 22.5kg CO2 pressure",
+      "operational_en": "Cab 1 - 22.5kg CO2 pressure"
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 10,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "Cab 1 - 22.5kg CO2 date",
+      "operational_en": "Cab 1 - 22.5kg CO2 date"
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 11,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "Cab 1 - 2kg CO2 weight",
+      "operational_en": "Cab 1 - 2kg CO2 weight"
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 12,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "Cab 1 - 2kg CO2 date",
+      "operational_en": "Cab 1 - 2kg CO2 date"
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 13,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "Cab 2 - 22.5kg CO2 pressure",
+      "operational_en": "Cab 2 - 22.5kg CO2 pressure"
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 14,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "Cab 2 - 22.5kg CO2 date",
+      "operational_en": "Cab 2 - 22.5kg CO2 date"
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 15,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "Cab 2 - 2kg CO2 weight",
+      "operational_en": "Cab 2 - 2kg CO2 weight"
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 16,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "Cab 2 - 2kg CO2 date",
+      "operational_en": "Cab 2 - 2kg CO2 date"
+    },
+    {
+      "equipment": "DPWCS",
+      "display_order": 1,
+      "source_serial_no": "20",
+      "kind": "group",
+      "original": "DISTRIBUTED POWER WIRELESS CONTROL SYSTEM (DPWCS)",
+      "operational_en": "DISTRIBUTED POWER WIRELESS CONTROL SYSTEM (DPWCS)"
+    },
+    {
+      "equipment": "DPWCS",
+      "display_order": 2,
+      "source_serial_no": "20.1",
+      "kind": "checkpoint",
+      "original": "Antenna on rooftop cleaned and antenna connector verified",
+      "operational_en": "Antenna on rooftop cleaned and antenna connector verified"
+    },
+    {
+      "equipment": "DPWCS",
+      "display_order": 3,
+      "source_serial_no": "20.2",
+      "kind": "checkpoint",
+      "original": "Check tightness of All connectors of CCU, DIU and BIU units",
+      "operational_en": "Check tightness of All connectors of CCU, DIU and BIU units"
+    },
+    {
+      "equipment": "DPWCS",
+      "display_order": 4,
+      "source_serial_no": "20.3",
+      "kind": "checkpoint",
+      "original": "All pneumatic connections were checked for air leakage and condition of pressure sensors.",
+      "operational_en": "All pneumatic connections were checked for air leakage and condition of pressure sensors."
+    },
+    {
+      "equipment": "DPWCS",
+      "display_order": 5,
+      "source_serial_no": "20.4",
+      "kind": "checkpoint",
+      "original": "The touch functionality of the DIU of both driving cabs were checked",
+      "operational_en": "The touch functionality of the DIU of both driving cabs were checked"
+    },
+    {
+      "equipment": "DPWCS",
+      "display_order": 6,
+      "source_serial_no": "20.5",
+      "kind": "checkpoint",
+      "original": "Electric connection and MCB of DPWCS were checked as per SMI no. 0295 Amendment 0 dated 16.08.2026",
+      "operational_en": "Electric connection and MCB of DPWCS were checked as per SMI no. 0295 Amendment 0 dated 16.08.2026"
+    },
+    {
+      "equipment": "SAND_INJECTORS",
+      "display_order": 1,
+      "source_serial_no": "21",
+      "kind": "group",
+      "original": "Sand injectors",
+      "operational_en": "Sand injectors"
+    },
+    {
+      "equipment": "SAND_INJECTORS",
+      "display_order": 2,
+      "source_serial_no": "21.1",
+      "kind": "checkpoint",
+      "original": "Ensure the availability and damage of sand injectors and air pipes",
+      "operational_en": "Ensure the availability and damage of sand injectors and air pipes"
+    },
+    {
+      "equipment": "SAND_INJECTORS",
+      "display_order": 3,
+      "source_serial_no": "21.2",
+      "kind": "checkpoint",
+      "original": "Pre testing existing sander / Outgoing working sander",
+      "operational_en": "Pre testing existing sander / Outgoing working sander"
+    }
+  ]
+}

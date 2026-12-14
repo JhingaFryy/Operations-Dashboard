@@ -1,0 +1,2052 @@
+{
+  "source": {
+    "document": "M6HR_3Phase Minor Schedule.pdf",
+    "pages_used": "1-4",
+    "pages": 4,
+    "title_printed": "ELECTRIC LOCOSHED VALSAD - Check sheet for WAG9/WAP7/WAP5 of M6-HR",
+    "reference_printed": "Ref :- RDSO Lt.- EL/3.1.35/16 dt- 07/02/12 (Updated- 17-07-26)",
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-25",
+    "technology": "3_PHASE",
+    "schema_version": 2,
+    "standard_column_printed": true,
+    "applicability_mode": "variant_aware",
+    "source_nature": "filled_register_page",
+    "method": "Visual transcription of the four scanned pages (Sr No | Sch. | Schedule Activity | Standard | Remarks). Block letters A-S are printed in the Sr No column and are used as the equipment source codes. The page images are the authority, not OCR.",
+    "notes": [
+      "NINETEEN separate checksheets, one per printed block A-S. They are never merged: each block prints its own heading and its own serial sequence restarting at 1.",
+      "Block S prints the letter and a single unnumbered row, so its one checkpoint carries sr null rather than a serial the sheet does not print. Its name 'Cab Floor' is descriptive - the sheet prints no heading text for S - and source_code_is_printed stays true for the letter.",
+      "Schedule: every row prints 'IA/IB/IC' except M/3, N/3 and Q/2, which print 'IC' (-> IA0, IC, IC0), and K/14 and L/7, which print 'IA0/IC0/P/M' - see runtime_schedule on those two rows.",
+      "P/M is not a schedule this application models. MINOR_RUNTIME_VARIANTS is IA, IA0, IB, IC, IC0 and nothing in the codebase interprets 'P/M'. User decision 2026-09-25: K/14 and L/7 run on IA0 and IC0; the printed label 'IA0/IC0/P/M' is stored verbatim as the source label so the P/M part stays in provenance, and no P/M occasion is scheduled.",
+      "Every row prints a Standard, so every select's first option is that Standard exactly and the second is its negation - the vocabulary already used by every other Minor Inspection source (Ensured / Not Ensured, Tight / Not Tight, Normal / Abnormal ...). No technician-answer field is a boolean, and no Standard is paraphrased.",
+      "One printed result cell = one field throughout. P/1 prints several bulleted clauses inside a single result cell and stays ONE field, every clause preserved in the activity text. No reading grids and no measurements are printed anywhere on this sheet.",
+      "loco_models is deliberately unset on every block: the header reads 'WAG9/WAP7/WAP5', which is the entire 3-phase fleet this shed works on (WAG9HC/WAG9H, WAP-7, WAP-5/WAP5AB), so the documented default - absent = every model of the technology - is exactly right.",
+      "Filled-record data excluded: Loco No. 41688, Sch. IB, Date 12-8-26, every handwritten Remark, the staff names (Raju, Bharesh, Vinod, Ravindra) and the Supervisor signature."
+    ]
+  },
+  "totals": {
+    "equipment": 19,
+    "optional_equipment": 0,
+    "templates": 19,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 65,
+    "template_common": 60,
+    "template_ic_specific": 5,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 65
+  },
+  "equipment": [
+    {
+      "source_code": "A",
+      "code_is_printed": true,
+      "name": "HB Cubicle",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check 1000 V /415V /110 V transformer connections for overheating and tightness of foundation bolts and checking of fuses for healthy condition."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Normal"
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "B",
+      "code_is_printed": true,
+      "name": "SB Cubicle",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensuring of PT circuit fuse (2Amp.) & check available of 2 No's spare PT fuse. (By MS-377)"
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Ensured"
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "C",
+      "code_is_printed": true,
+      "name": "Driver Desk Panels",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Cleaned and checked",
+                "Not Cleaned and checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned and checked",
+              "activity": "Clean the surfaces of the driver's desk with a soap solution and cloth, taking care not to allow water to enter electrical cubicles."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Cleaned and checked"
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "D",
+      "code_is_printed": true,
+      "name": "VCB & Main Bushing",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Same",
+                "Not Same"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Same",
+              "activity": "Maintenance of earthing system in 3-phase locomotives type WAP5, WAP7 & WAG9 (As per RDSO/2007/EL/SMI/248 Rev.'0' dtd. 22.11.2007)"
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Same"
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "E",
+      "code_is_printed": true,
+      "name": "Lighting Unit",
+      "display_order": 5,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 9,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Proper",
+                "Not Proper"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Proper",
+              "activity": "Check UIC socket near head light bulb."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check fitment and operation of spot light bulb and holder."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured & secured",
+                "Not Ensured & Not Secured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured & secured",
+              "activity": "Check fitment, tightness and assembly fitment of flasher unit, head light bulb connection and cable rubbing."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check all earthing points located on equipments are proper."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check proper connection & tightness of Cab light and no cable rubbing."
+            },
+            {
+              "source_serial_no": "6",
+              "display_order": 6,
+              "input_type": "select",
+              "options": [
+                "Cleaned",
+                "Not Cleaned"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned",
+              "activity": "Clean the glasses of the headlight lamp and Ensure working."
+            },
+            {
+              "source_serial_no": "7",
+              "display_order": 7,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure that there is no entry of water through head light lamps"
+            },
+            {
+              "source_serial_no": "8",
+              "display_order": 8,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Check for crack or breakage of the aluminium casing of headlight beams."
+            },
+            {
+              "source_serial_no": "9",
+              "display_order": 9,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check proper connection & working of machine room light and no cable rubbing."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 9,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 9,
+            "IA0": 9,
+            "IB": 9,
+            "IC": 9,
+            "IC0": 9
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Cleaned",
+            "Ensured",
+            "Ensured & secured",
+            "Proper"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "F",
+      "code_is_printed": true,
+      "name": "Water-less Urinal",
+      "display_order": 6,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure the working of all LED, Light, Exhaust Fan and Emergency Push Button."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Checked the connection of Control Box and its MCB."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "In BHEL Propulsion SA-9 release condition door may be locked, SA-9 apply condition door may be open."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "In BT propulsion in loco stand condition door may be open, in 596 node door must be closed."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 4,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 4,
+            "IA0": 4,
+            "IB": 4,
+            "IC": 4,
+            "IC0": 4
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Ensured"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "G",
+      "code_is_printed": true,
+      "name": "Main Transformer",
+      "display_order": 7,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 4,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Intact",
+                "Not Intact"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Intact",
+              "activity": "Examine the flange joints of the pipe couplings and flexible hose that link the transformer and conservator."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "No leakage & Proper",
+                "Leakage & Not Proper"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "No leakage & Proper",
+              "activity": "Visually inspect for oil leakage, damage, burning/overheat signs and all fixing clamps condition of oil cooling metallic pipes, Prismatic level gauge, TFP bushing, HV Bushing, Hosepipe etc."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check the availability of hosepipe over the oil pipe compensator and Check stoochi coupling pipes for proper layout/fitment."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Proper",
+                "Not Proper"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Proper",
+              "activity": "Coolant and transformer oil Top-up. Check the deformity of TFP drain cock cover guard, if deformed, replace it."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 4,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 4,
+            "IA0": 4,
+            "IB": 4,
+            "IC": 4,
+            "IC0": 4
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Ensured",
+            "Intact",
+            "No leakage & Proper",
+            "Proper"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "H",
+      "code_is_printed": true,
+      "name": "Traction Converter (SR)",
+      "display_order": 8,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "No Leakage",
+                "Leakage Found"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "No Leakage",
+              "activity": "Check for any leakage from Oil pipe joints, two flange joints, wire breaded pipe, valve set vent plug, stoochi coupling, top-Bottom oil pipe, back body of valve set, etc."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "No Leakage"
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "I",
+      "code_is_printed": true,
+      "name": "Battery Box & Battery Box MCB",
+      "display_order": 9,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Proper",
+                "Not Proper"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Proper",
+              "activity": "Check cable layout, hose fittings and no cable rubbing inside & outside"
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Both Battery Box airduct hosepipe for any damage / Uncoupled."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Ensured",
+            "Proper"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2"
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "J",
+      "code_is_printed": true,
+      "name": "Cleaning of Machine Room",
+      "display_order": 10,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Cleaned",
+                "Not Cleaned"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned",
+              "activity": "Clean the complete machine room with vacuum cleaner to remove all the dust particles."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Cleaned"
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "K",
+      "code_is_printed": true,
+      "name": "HOG IV Coupler",
+      "display_order": 11,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 14,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Check properly both cab side HOG IV coupler's cover's spring tension and body, ensure to replace it, if it is damaged."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Lubricate",
+                "Not Lubricated"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Lubricate",
+              "activity": "After cleaning each coupler, lubricate it's moveable part."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure in each inspection that locking and unlocking of IV coupler's ratchet assembly is working properly."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Intact",
+                "Not Intact"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Intact",
+              "activity": "Ensure that both small Hexa bolt (Bearing Screw) are intact."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Intact",
+                "Not Intact"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Intact",
+              "activity": "Ensure that all coupler's Hex Big bolt (Bearing pivot screw) are intact."
+            },
+            {
+              "source_serial_no": "6",
+              "display_order": 6,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure that locking and unlocking bolt are working properly."
+            },
+            {
+              "source_serial_no": "7",
+              "display_order": 7,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure that Allen screw in all IV coupler are in place."
+            },
+            {
+              "source_serial_no": "8",
+              "display_order": 8,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Check all the foundation bolts of the base of the coupler and it's tightness."
+            },
+            {
+              "source_serial_no": "9",
+              "display_order": 9,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Check lever tie bow assembly properly and it's gap with 'No Go Guage'."
+            },
+            {
+              "source_serial_no": "10",
+              "display_order": 10,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Check the condition of 'O' ring Type gasket in all coupler, & replace it if needed."
+            },
+            {
+              "source_serial_no": "11",
+              "display_order": 11,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Push all the IV coupler & mobile contact pin (Phase and Control) & check the spring tension & replace it in case of any damage & Mark, Pin Flat etc)"
+            },
+            {
+              "source_serial_no": "12",
+              "display_order": 12,
+              "input_type": "select",
+              "options": [
+                "Cleaned",
+                "Not Cleaned"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned",
+              "activity": "Clean IV coupler mobile tips only with ORION 77."
+            },
+            {
+              "source_serial_no": "13",
+              "display_order": 13,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Always keep the cover of the IV coupler closed when it is not in use so that there is no accumulation of water, dust or foreign objects inside the coupler."
+            },
+            {
+              "source_serial_no": "14",
+              "display_order": 14,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "During Inspection, open all HOG IV coupler and carefully check the condition of all cables, connection, tightness and Lug, Ensure colour code of the cable."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 13,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 13,
+            "IA0": 14,
+            "IB": 13,
+            "IC": 13,
+            "IC0": 14
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Cleaned",
+            "Ensured",
+            "Intact",
+            "Lubricate",
+            "Normal"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "L",
+      "code_is_printed": true,
+      "name": "HOG UIC Coupler",
+      "display_order": 12,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 7,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check the tension of the cover of both cab side HOG UIC Coupler, if the tension is less then replace it."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure Intactness of all foundation bolt of each inspection HOG UIC Coupler & proper locking/unlocking."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Check the connection of all HOG UIC Coupler female contact pin and oxidation/ Flashing should be checked."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Always keep the cover of HOG UIC Coupler closed when not in use so that water and dust do not get inside."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Must ensure continuity coupler to coupler of all PIN of HOG UIC Coupler."
+            },
+            {
+              "source_serial_no": "6",
+              "display_order": 6,
+              "input_type": "select",
+              "options": [
+                "Normal",
+                "Abnormal"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Normal",
+              "activity": "Check the condition of the Red colour gasket fitted in the HOG UIC Coupler."
+            },
+            {
+              "source_serial_no": "7",
+              "display_order": 7,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "During Inspection open all HOG UIC Coupler and carefully check the condition of all cable's connection tightness and Lug."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 6,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 6,
+            "IA0": 7,
+            "IB": 6,
+            "IC": 6,
+            "IC0": 7
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Ensured",
+            "Normal"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "M",
+      "code_is_printed": true,
+      "name": "Loco Body / Cab - Body Structure",
+      "display_order": 13,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Body structure, door handles, lookout glass mesh, front railing rod, front footrest Check for damage and evidence of rust."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Roof hatches, doors, and areas around windows Check for leaks and rectify."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Locomotive and bogie inspection Inspect to check if there are any paint chips, scratches, or other damages. Repair paint as required."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 3,
+            "IB": 2,
+            "IC": 3,
+            "IC0": 3
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Ensured"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "N",
+      "code_is_printed": true,
+      "name": "Doors and Steps",
+      "display_order": 14,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "Main doors and machine room door locks, hinges, stoppers, locking patty bolts Check them and inspect for damage to their seals and gaskets. Check proper operation of interior doors (HB, SB, FB) latches/locks. Repair the latch if necessary."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Lubricate",
+                "Not Lubricated"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Lubricate",
+              "activity": "Outer door hinges Apply general oil. Apply a small amount of general-purpose grease on locks. Lubricate machine room door hinges with general oil and wipe off excess oil."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Tread plate Remove the tread plate and clean the water drainage channels. If necessary, check and adjust the door-operating rod."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 3,
+            "IB": 2,
+            "IC": 3,
+            "IC0": 3
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Ensured",
+            "Lubricate"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "O",
+      "code_is_printed": true,
+      "name": "Lookout Glass and Side Window",
+      "display_order": 15,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 6,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Lookout glass Ensure proper visibility through the lookout glass. Also, check the availability of sheet glass for sun protection."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Cleaned",
+                "Not Cleaned"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned",
+              "activity": "Cab-sliding window Clean the dirt/debris accumulated in the channel below the window. Clean the sliding window drain hole in the opening section of the door."
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Windscreen and side window Check for cracks and leaks. Ensure availability of stoppers and latch. Check the condition of the sliding window seal. Check the condition of the windscreen grill and tighten the retaining bolts."
+            },
+            {
+              "source_serial_no": "4",
+              "display_order": 4,
+              "input_type": "select",
+              "options": [
+                "Cleaned",
+                "Not Cleaned"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned",
+              "activity": "Blinds (BLINDS): Clean the blind material. Check the condition of rollers on the blinds for smooth operation."
+            },
+            {
+              "source_serial_no": "5",
+              "display_order": 5,
+              "input_type": "select",
+              "options": [
+                "Checked",
+                "Not Checked"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked",
+              "activity": "OCB Bellow and Scavenger Blower Duct Check the structural integrity of the foundation plate."
+            },
+            {
+              "source_serial_no": "6",
+              "display_order": 6,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Roof stand Check the strength of the stand and tightness of bolts."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 6,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 6,
+            "IA0": 6,
+            "IB": 6,
+            "IC": 6,
+            "IC0": 6
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked",
+            "Cleaned",
+            "Ensured",
+            "Tight"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "P",
+      "code_is_printed": true,
+      "name": "Crew Seat",
+      "display_order": 16,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Checked & Ensured",
+                "Not Checked & Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Checked & Ensured",
+              "activity": "Seat components Check all components, inspect for wear, looseness, cracks, etc. Ensure the availability and repair of seat footrest, rotation locking mechanism, and height adjustment mechanism. • Check the integrity of seat-mounting points and their base bolts and ensure they are fully tightened. • Check the condition of the seat cover & foam, ensuring they are fully comfortable for the crew. Repair by placing a plate on the seat base or replace if defective."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Tools for crew Ensure the availability of tools in the toolbox for the crew. T-Spanner with Box Head-1, Insulated Screwdriver-1, Combination Pliers-1, Multi-Purpose Spanner-1, Hammer-1, Pin Punch-5 (Qty-7 No.)"
+            },
+            {
+              "source_serial_no": "3",
+              "display_order": 3,
+              "input_type": "select",
+              "options": [
+                "Tight",
+                "Not Tight"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Tight",
+              "activity": "Machine room foot plate Ensure the condition of the plate and tightness of the bolts."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 3,
+            "IB": 3,
+            "IC": 3,
+            "IC0": 3
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Checked & Ensured",
+            "Ensured",
+            "Tight"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "Q",
+      "code_is_printed": true,
+      "name": "External Finish",
+      "display_order": 17,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Cleaned",
+                "Not Cleaned"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned",
+              "activity": "Wash the exterior part of the loco. Remove all dirt and debris. Clean the lookout glass and other glasses using Colin liquid."
+            },
+            {
+              "source_serial_no": "2",
+              "display_order": 2,
+              "input_type": "select",
+              "options": [
+                "Cleaned",
+                "Not Cleaned"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned",
+              "activity": "Check all louvre panels to ensure they are clean and free of debris. To remove dirt, wash the vent with a detergent and water solution, and scrub it thoroughly with a stiff, non-metallic brush."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 2,
+            "IB": 1,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Cleaned"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "R",
+      "code_is_printed": true,
+      "name": "Roof and Side Body Filter",
+      "display_order": 18,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": "1",
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Cleaned",
+                "Not Cleaned"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Cleaned",
+              "activity": "Clean all roof and side body filters (OCB, TMB, MRB, HLC) with a water jet. (RDSO/2009/EL/SMI/0255 Rev.0 Dt. 06.05.09)"
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Cleaned"
+          ],
+          "source_serial_numbers": [
+            "1"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH"
+      ]
+    },
+    {
+      "source_code": "S",
+      "code_is_printed": true,
+      "name": "Cab Floor",
+      "display_order": 19,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [
+            {
+              "source_serial_no": null,
+              "display_order": 1,
+              "input_type": "select",
+              "options": [
+                "Ensured",
+                "Not Ensured"
+              ],
+              "approved_on": "2026-09-25",
+              "rationale": "Approved technician UI control; maintenance text unchanged.",
+              "printed_standard": "Ensured",
+              "activity": "Ensure cleaning and vacuuming of the cab floor."
+            }
+          ],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            "Ensured"
+          ],
+          "source_serial_numbers": [
+            null
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "M6HR3-BLOCK-SPAN-SCH",
+        "M6HR3-S-NO-HEADING"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M6HR3-PM-SCHEDULE",
+      "equipment": "K,L",
+      "severity": "blocking-resolved",
+      "text": "The cell prints 'IA0/IC0/P/M'. IA0 and IC0 are Minor runtime variants; 'P/M' names no variant this application models (MINOR_RUNTIME_VARIANTS is IA, IA0, IB, IC, IC0) and nothing in the codebase interprets it. User decision 2026-09-25: run the row on IA0 and IC0, and carry the printed label through unchanged so the P/M part is never lost from provenance. The row is NOT scheduled for any P/M occasion."
+    },
+    {
+      "id": "M6HR3-BLOCK-SPAN-SCH",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Most blocks print the Sch. cell once, vertically spanning every row of the block. Each row is transcribed with that spanned value as its own printed schedule, which is what the cell asserts; applicability_source stays the default printed_on_row."
+    },
+    {
+      "id": "M6HR3-S-NO-HEADING",
+      "equipment": "S",
+      "severity": "info",
+      "text": "Block S prints no heading text, only the letter S and one row. The name 'Cab Floor' is taken from that row's own activity and is descriptive, not a printed title."
+    }
+  ],
+  "runtime_schedule_overrides": [
+    {
+      "equipment": "K",
+      "display_order": 14,
+      "source_serial_no": "14",
+      "printed_sch": "IA0/IC0/P/M",
+      "runtime_schedule": "IA0/IC0",
+      "rule": "literal_runtime_variant",
+      "note": "The cell prints 'IA0/IC0/P/M'. IA0 and IC0 are Minor runtime variants; 'P/M' names no variant this application models (MINOR_RUNTIME_VARIANTS is IA, IA0, IB, IC, IC0) and nothing in the codebase interprets it. User decision 2026-09-25: run the row on IA0 and IC0, and carry the printed label through unchanged so the P/M part is never lost from provenance. The row is NOT scheduled for any P/M occasion.",
+      "variants": [
+        "IA0",
+        "IC0"
+      ]
+    },
+    {
+      "equipment": "L",
+      "display_order": 7,
+      "source_serial_no": "7",
+      "printed_sch": "IA0/IC0/P/M",
+      "runtime_schedule": "IA0/IC0",
+      "rule": "literal_runtime_variant",
+      "note": "The cell prints 'IA0/IC0/P/M'. IA0 and IC0 are Minor runtime variants; 'P/M' names no variant this application models (MINOR_RUNTIME_VARIANTS is IA, IA0, IB, IC, IC0) and nothing in the codebase interprets it. User decision 2026-09-25: run the row on IA0 and IC0, and carry the printed label through unchanged so the P/M part is never lost from provenance. The row is NOT scheduled for any P/M occasion.",
+      "variants": [
+        "IA0",
+        "IC0"
+      ]
+    }
+  ]
+}

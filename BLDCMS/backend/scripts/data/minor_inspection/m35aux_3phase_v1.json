@@ -1,0 +1,208 @@
+{
+ "source": {
+  "document": "M35-Aux.pdf",
+  "title_printed": "Schedule Activity (AUX. work center)",
+  "pages": 1,
+  "transcription_version": 1,
+  "transcribed_on": "2026-09-17",
+  "technology": "3_PHASE",
+  "schema_version": 2,
+  "method": "Visual transcription of the attached one-page scan. Printed content only; handwritten loco no., schedule, date, observations/remarks, names, signatures and the scanner watermark are excluded.",
+  "notes": [
+   "Equipment codes A-E are the printed block letters (code_is_printed=true, M2-HR convention); ordering A, B, C, D, E as printed.",
+   "Blank Sch. cells are merged with the label printed above within the same block (user decision 2026-09-17): A1-A2, B1, C1-C9, D1-D2, E = IA/IB/IC; B2-B3, C10-C11 = IC. Rows taking their label from the merged cell carry sch_from_merged_cell_above=true. C8 '(in every 6 month)' follows the printed merged cell (user decision), not its wording.",
+   "Row E prints no block title; 'EARTHING POINTS' is the user-approved descriptive name (2026-09-17). Its printed serial is 'E' - no row number is printed and none is invented.",
+   "Handwritten loco no., schedule, date and Observations are not seeded; no Standard or default is taken from them."
+  ]
+ },
+ "equipment": [
+  {
+   "code": "A",
+   "name": "CPA + MCPA",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/ IB/ IC",
+     "activity": "Clean the commutator of CPA motor. Check carbon brush and its holding assembly and replace worn out / defective carbon brushes.",
+     "standard": "Cleaned and ensured"
+    },
+    {
+     "sr": "2",
+     "sch": "IA/ IB/ IC",
+     "activity": "Check tightness of foundation bolts, cable connections & brush holder assemblies.",
+     "standard": "Tight",
+     "sch_from_merged_cell_above": true
+    }
+   ]
+  },
+  {
+   "code": "B",
+   "name": "OIL CIRCULATING PUMPS (SR & TFP)",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/ IB/ IC",
+     "activity": "Visually examine all SR & TFP oil pumps for any oil leakage /any abnormal sound and take needful action.",
+     "standard": "Normal"
+    },
+    {
+     "sr": "2",
+     "sch": "IC",
+     "activity": "Check the mechanical support, fasteners and electrical connections of all four oil pumps.",
+     "standard": "Normal"
+    },
+    {
+     "sr": "3",
+     "sch": "IC",
+     "activity": "Measured the current of all four oil pump.",
+     "standard": "Checked",
+     "sch_from_merged_cell_above": true
+    }
+   ]
+  },
+  {
+   "code": "C",
+   "name": "AUXILIARY MOTOR",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/ IB/ IC",
+     "activity": "Check for any external damage of the Main Compressor's motors.",
+     "standard": "No damage"
+    },
+    {
+     "sr": "2",
+     "sch": "IA/ IB/ IC",
+     "activity": "Check the condition of motors, impellers, ducts and its foundation bolt tightness.",
+     "standard": "Normal & Tight",
+     "sch_from_merged_cell_above": true
+    },
+    {
+     "sr": "3",
+     "sch": "IA/ IB/ IC",
+     "activity": "Ensure tightness of cable connections at SB ( External terminal box).",
+     "standard": "Ensured",
+     "sch_from_merged_cell_above": true
+    },
+    {
+     "sr": "4",
+     "sch": "IA/ IB/ IC",
+     "activity": "Check the condition of cables and its layout of various auxiliary motors. Ensure, no cables are cut, rubbing, pressing etc. at anywhere.",
+     "standard": "Normal",
+     "sch_from_merged_cell_above": true
+    },
+    {
+     "sr": "5",
+     "sch": "IA/ IB/ IC",
+     "activity": "Ensure that all the terminal box covers of various auxiliary motor are intact and water tight. Special attention needs to be given to Main Compressor, OCB, TMB.",
+     "standard": "Ensured",
+     "sch_from_merged_cell_above": true
+    },
+    {
+     "sr": "6",
+     "sch": "IA/ IB/ IC",
+     "activity": "Check all the auxiliary motors for free movement and any abnormal sound.",
+     "standard": "Normal",
+     "sch_from_merged_cell_above": true
+    },
+    {
+     "sr": "7",
+     "sch": "IA/ IB/ IC",
+     "activity": "Visual examination / RDPT of impeller of OCB.",
+     "standard": "No crack",
+     "sch_from_merged_cell_above": true
+    },
+    {
+     "sr": "8",
+     "sch": "IA/ IB/ IC",
+     "activity": "Ensure tightness of cable connections at SB (Internal terminal box) (in every 6 month).",
+     "standard": "Ensured",
+     "sch_from_merged_cell_above": true
+    },
+    {
+     "sr": "9",
+     "sch": "IA/ IB/ IC",
+     "activity": "Check the condition of all flexible hoses connected with various auxiliary blowers and replace, if required.",
+     "standard": "Checked",
+     "sch_from_merged_cell_above": true
+    },
+    {
+     "sr": "10",
+     "sch": "IC",
+     "activity": "Measured the current of all Auxiliary motor.",
+     "standard": "Checked"
+    },
+    {
+     "sr": "11",
+     "sch": "IC",
+     "activity": "Greasing of all motors with RR-3 (SHC 120 Grease) ( in every 6 months)",
+     "standard": "Done",
+     "sch_from_merged_cell_above": true
+    }
+   ]
+  },
+  {
+   "code": "D",
+   "name": "OIL COOLING UNIT RADIATOR",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/ IB/ IC",
+     "activity": "Check the mechanical support fasteners of all four oil pumps.",
+     "standard": "Checked"
+    },
+    {
+     "sr": "2",
+     "sch": "IA/ IB/ IC",
+     "activity": "Measured vibration of OCU using vibration Analyzer.",
+     "standard": "Tight",
+     "sch_from_merged_cell_above": true
+    }
+   ]
+  },
+  {
+   "code": "E",
+   "name": "EARTHING POINTS",
+   "page": 1,
+   "name_is_descriptive": true,
+   "checkpoints": [
+    {
+     "sr": "E",
+     "sch": "IA/IB /IC",
+     "activity": "Check all earthing points located on equipments (Auxiliary motors) are proper.",
+     "standard": "Ensured"
+    }
+   ]
+  }
+ ],
+ "ambiguities": [
+  {
+   "id": "AUX-SERIAL-PUNCH-HOLES",
+   "equipment": "*",
+   "severity": "info",
+   "text": "The printed serial digits of B3 and C8 are covered by binder punch holes; read as 3 and 8 from the uninterrupted printed sequence."
+  },
+  {
+   "id": "AUX-HEADING-MARGIN",
+   "equipment": "*",
+   "severity": "info",
+   "text": "The block letters of headings A ('A . CPA + MCPA') and D ('. OIL COOLING UNIT RADIATOR') are partly cut at the scan margin; read from the A-E sequence."
+  },
+  {
+   "id": "AUX-C11-RR3",
+   "equipment": "C",
+   "severity": "info",
+   "text": "C11 'RR-3' is partly overwritten by handwriting; the printed characters read 'RR-3'."
+  },
+  {
+   "id": "AUX-SOURCE-QUIRKS",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Preserved as printed: D1 refers to 'all four oil pumps' under OIL COOLING UNIT RADIATOR; D2 Standard 'Tight' for a vibration measurement; C3 '( External'; B1 'leakage /any'; B3 'oil pump.' (singular); C11 has no final full stop; E Sch. printed 'IA/IB /IC'."
+  }
+ ]
+}

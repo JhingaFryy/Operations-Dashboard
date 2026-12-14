@@ -1,0 +1,673 @@
+{
+  "source": {
+    "document": "M7-HR_Conventional_Minor_Checksheet_English.pdf",
+    "pages_used": "1-2",
+    "pages": 2,
+    "title_printed": "ELECTRIC LOCO SHED, VALSAD / WAP-4 Inspection Checksheet / Section: M7 HR INSPECTION (updated 24/07/26)",
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-24",
+    "technology": "CONVENTIONAL",
+    "schema_version": 2,
+    "standard_column_printed": false,
+    "applicability_mode": "variant_aware",
+    "original_language": "en",
+    "translation_source": "printed",
+    "source_nature": "filled_register_page",
+    "method": "Transcription of the printed English performa (Sr. / activity / Remarks). The sheet prints no Sch. column; three rows carry an inline '(IC)' marker, which is the only schedule the document states.",
+    "notes": [
+      "FOUR separate checksheets, one per printed block: PNEUMATIC (1.x), STRAINER (2.x), FIRE_EXTINGUISHER (3.x), SANDER (4.x). They are never merged.",
+      "Two printed result cells carry several labelled readings and become reading tables (a group heading plus one child per printed label), exactly as M4-HR's reading tables do: 1.4 (SA-9, A-9) and 1.6 (SA-9, A-9 (P), A-9 (G), BPSW).",
+      "Readings stay TEXT with the printed target in standard_value - the existing Minor Inspection convention. No number/numeric_range field is introduced.",
+      "Schedule: inline '(IC)' on 1.2, 1.18 and 2.1 -> IC family (IA0, IC, IC0). Every other row has no printed schedule restriction and applies to all five variants under the existing approved_no_schedule_column_rule precedent (M35-CP CONVENTIONAL).",
+      "No answer vocabulary is printed anywhere on this sheet, so no row becomes a dropdown.",
+      "Filled-record data excluded: Loco No. 22324, Schedule IC, Date 12/08/26, every handwritten Remarks entry, and the technician / supervisor names and signatures.",
+      "'O/H' against 1.1 and 1.2 is the handwritten Remark of the filled record, not a printed target, and is excluded like every other handwritten entry."
+    ],
+    "standards_printed_in_activity_text": true
+  },
+  "totals": {
+    "equipment": 4,
+    "optional_equipment": 0,
+    "templates": 4,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 32,
+    "template_common": 29,
+    "template_ic_specific": 3,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 0
+  },
+  "equipment": [
+    {
+      "source_code": "PNEUMATIC",
+      "code_is_printed": true,
+      "name": "Pneumatic",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 25,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_parent_row",
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [
+            {
+              "source_serial_no": null,
+              "activity": "SA-9",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "A-9",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "SA-9",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "A-9 (P)",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "A-9 (G)",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            },
+            {
+              "source_serial_no": null,
+              "activity": "BPSW",
+              "reading_of_serial": null,
+              "variants": [
+                "IA",
+                "IA0",
+                "IB",
+                "IC",
+                "IC0"
+              ]
+            }
+          ],
+          "group_headings": [
+            "Check the brake cylinder pressure through the SA-9 / A-9 valves; adjust if required. SA-9: 3.5 kg/cm², A-9: 1.8 kg/cm².",
+            "Check the braking with SA-9 and A-9 and note the time. Ensure that with MR built up to 9.6 kg/cm² and a 7.5 mm test plate fitted, pressure rises to 4.4 kg/cm² when the BPSW switch is pressed."
+          ],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 23,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 23,
+            "IA0": 25,
+            "IB": 23,
+            "IC": 25,
+            "IC0": 25
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null,
+            "1.8 kg/cm²",
+            "3.5 kg/cm²",
+            "4.4 kg/cm² (MR 9.6 kg/cm², 7.5 mm test plate)",
+            "5 kg/cm²",
+            "FTIL - 120 sec / SIL - 1800 sec"
+          ],
+          "source_serial_numbers": [
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.4",
+            null,
+            null,
+            "1.5",
+            "1.6",
+            null,
+            null,
+            null,
+            null,
+            "1.7",
+            "1.8",
+            "1.9",
+            "1.10",
+            "1.11",
+            "1.12",
+            "1.13",
+            "1.14",
+            "1.15",
+            "1.16",
+            "1.17",
+            "1.18",
+            "1.19",
+            "1.20",
+            "1.21"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "1",
+      "ambiguity_flags": [
+        "M7HRC-READING-CELLS",
+        "M7HRC-NO-SCHEDULE-COLUMN",
+        "M7HRC-OH-REMARK"
+      ]
+    },
+    {
+      "source_code": "STRAINER",
+      "code_is_printed": true,
+      "name": "Strainer",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 2,
+            "IB": 1,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "2.1",
+            "2.2"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "2",
+      "ambiguity_flags": [
+        "M7HRC-NO-SCHEDULE-COLUMN"
+      ]
+    },
+    {
+      "source_code": "FIRE_EXTINGUISHER",
+      "code_is_printed": true,
+      "name": "Fire Extinguisher",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 3,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 3,
+            "IA0": 3,
+            "IB": 3,
+            "IC": 3,
+            "IC0": 3
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null,
+            "Pressure gauge in the green range; codal life 10 years (IS 2190:2010)"
+          ],
+          "source_serial_numbers": [
+            "3.1",
+            "3.2",
+            "3.3"
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "printed_block_number": "3",
+      "ambiguity_flags": [
+        "M7HRC-NO-SCHEDULE-COLUMN"
+      ]
+    },
+    {
+      "source_code": "SANDER",
+      "code_is_printed": true,
+      "name": "Sander",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            "4.1",
+            "4.2"
+          ],
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "printed_block_number": "4",
+      "ambiguity_flags": [
+        "M7HRC-NO-SCHEDULE-COLUMN"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M7HRC-READING-CELLS",
+      "equipment": "PNEUMATIC",
+      "severity": "info",
+      "text": "Printed cells 1.4 and 1.6 each carry several labelled readings (1.4: SA-9, A-9; 1.6: SA-9, A-9 (P), A-9 (G), BPSW). They are transcribed as reading tables - a heading plus one child per printed label - so each printed blank gets its own result."
+    },
+    {
+      "id": "M7HRC-NO-SCHEDULE-COLUMN",
+      "equipment": "*",
+      "severity": "info",
+      "text": "The sheet prints no Sch. column. Only the inline '(IC)' markers on 1.2, 1.18 and 2.1 state a schedule; every other row applies to all five variants under the existing approved_no_schedule_column_rule precedent."
+    },
+    {
+      "id": "M7HRC-OH-REMARK",
+      "equipment": "PNEUMATIC",
+      "severity": "info",
+      "text": "'O/H' against 1.1 and 1.2 is the handwritten Remark of the filled record, not a printed target, and is excluded."
+    }
+  ],
+  "translation_mapping": [
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 1,
+      "source_serial_no": "1.1",
+      "kind": "checkpoint",
+      "original": "Fit the overhauled A-9 valve.",
+      "operational_en": "Fit the overhauled A-9 valve."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 2,
+      "source_serial_no": "1.2",
+      "kind": "checkpoint",
+      "original": "Fit the overhauled SA-9 and C2 relay valves. (IC)",
+      "operational_en": "Fit the overhauled SA-9 and C2 relay valves. (IC)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 3,
+      "source_serial_no": "1.3",
+      "kind": "checkpoint",
+      "original": "Check the working of all other valves.",
+      "operational_en": "Check the working of all other valves."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 4,
+      "source_serial_no": "1.4",
+      "kind": "group",
+      "original": "Check the brake cylinder pressure through the SA-9 / A-9 valves; adjust if required. SA-9: 3.5 kg/cm², A-9: 1.8 kg/cm².",
+      "operational_en": "Check the brake cylinder pressure through the SA-9 / A-9 valves; adjust if required. SA-9: 3.5 kg/cm², A-9: 1.8 kg/cm²."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 5,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "SA-9",
+      "operational_en": "SA-9"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 6,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "A-9",
+      "operational_en": "A-9"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 7,
+      "source_serial_no": "1.5",
+      "kind": "checkpoint",
+      "original": "Adjust BP to 5 kg/cm² and seal the A-9 valve.",
+      "operational_en": "Adjust BP to 5 kg/cm² and seal the A-9 valve."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 8,
+      "source_serial_no": "1.6",
+      "kind": "group",
+      "original": "Check the braking with SA-9 and A-9 and note the time. Ensure that with MR built up to 9.6 kg/cm² and a 7.5 mm test plate fitted, pressure rises to 4.4 kg/cm² when the BPSW switch is pressed.",
+      "operational_en": "Check the braking with SA-9 and A-9 and note the time. Ensure that with MR built up to 9.6 kg/cm² and a 7.5 mm test plate fitted, pressure rises to 4.4 kg/cm² when the BPSW switch is pressed."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 9,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "SA-9",
+      "operational_en": "SA-9"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 10,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "A-9 (P)",
+      "operational_en": "A-9 (P)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 11,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "A-9 (G)",
+      "operational_en": "A-9 (G)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 12,
+      "source_serial_no": null,
+      "kind": "checkpoint",
+      "original": "BPSW",
+      "operational_en": "BPSW"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 13,
+      "source_serial_no": "1.7",
+      "kind": "checkpoint",
+      "original": "Ensure the working of all magnet valves and check the tightness of electrical connections. (VEPT-1, 2, CP ULV 1, 2, 3, IP magnet valve & VESA-1, 2)",
+      "operational_en": "Ensure the working of all magnet valves and check the tightness of electrical connections. (VEPT-1, 2, CP ULV 1, 2, 3, IP magnet valve & VESA-1, 2)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 14,
+      "source_serial_no": "1.8",
+      "kind": "checkpoint",
+      "original": "Check the working of the horns. If the horn sound is weak, replace the diaphragm; rectify any leakage.",
+      "operational_en": "Check the working of the horns. If the horn sound is weak, replace the diaphragm; rectify any leakage."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 15,
+      "source_serial_no": "1.9",
+      "kind": "checkpoint",
+      "original": "Check the working of the wipers. Check the wiper servomotor, arm and blade; replace if defective.",
+      "operational_en": "Check the working of the wipers. Check the wiper servomotor, arm and blade; replace if defective."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 16,
+      "source_serial_no": "1.10",
+      "kind": "checkpoint",
+      "original": "Check all hose and flexible pipe connections; replace if required.",
+      "operational_en": "Check all hose and flexible pipe connections; replace if required."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 17,
+      "source_serial_no": "1.11",
+      "kind": "checkpoint",
+      "original": "Check the BP / FP rubber pipes and angle cocks; replace if leaking or broken.",
+      "operational_en": "Check the BP / FP rubber pipes and angle cocks; replace if leaking or broken."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 18,
+      "source_serial_no": "1.12",
+      "kind": "checkpoint",
+      "original": "Check the safety bracket of the BP angle cock.",
+      "operational_en": "Check the safety bracket of the BP angle cock."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 19,
+      "source_serial_no": "1.13",
+      "kind": "checkpoint",
+      "original": "Check all air pipes for leakage; replace the gasket if defective. Rectify any pipe that is cracked or rubbing. Check the clamp fitting of all pipelines.",
+      "operational_en": "Check all air pipes for leakage; replace the gasket if defective. Rectify any pipe that is cracked or rubbing. Check the clamp fitting of all pipelines."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 20,
+      "source_serial_no": "1.14",
+      "kind": "checkpoint",
+      "original": "Check the colour of the air dryer moisture indicator. With the CP working, ensure purging of the air dryer (FTIL - 120 sec / SIL - 1800 sec), and check the tower change-over time and rising of the red indicator.",
+      "operational_en": "Check the colour of the air dryer moisture indicator. With the CP working, ensure purging of the air dryer (FTIL - 120 sec / SIL - 1800 sec), and check the tower change-over time and rising of the red indicator."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 21,
+      "source_serial_no": "1.15",
+      "kind": "checkpoint",
+      "original": "Check for leakage from the fine filter or air dryer. With the air dryer in service, both yellow cocks should be open and the red cock closed.",
+      "operational_en": "Check for leakage from the fine filter or air dryer. With the air dryer in service, both yellow cocks should be open and the red cock closed."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 22,
+      "source_serial_no": "1.16",
+      "kind": "checkpoint",
+      "original": "Check the mounting bracket of the air dryer.",
+      "operational_en": "Check the mounting bracket of the air dryer."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 23,
+      "source_serial_no": "1.17",
+      "kind": "checkpoint",
+      "original": "Check the aftercooler for leakage and check its foundation.",
+      "operational_en": "Check the aftercooler for leakage and check its foundation."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 24,
+      "source_serial_no": "1.18",
+      "kind": "checkpoint",
+      "original": "Overhaul the non-return valves of all compressors. (IC)",
+      "operational_en": "Overhaul the non-return valves of all compressors. (IC)"
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 25,
+      "source_serial_no": "1.19",
+      "kind": "checkpoint",
+      "original": "Adjust the safety valve of each CP; overhaul if leaking.",
+      "operational_en": "Adjust the safety valve of each CP; overhaul if leaking."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 26,
+      "source_serial_no": "1.20",
+      "kind": "checkpoint",
+      "original": "Check the compressor delivery pipe and pipe connections. Replace the wire-mesh flexible pipe or delivery pipe if leaking.",
+      "operational_en": "Check the compressor delivery pipe and pipe connections. Replace the wire-mesh flexible pipe or delivery pipe if leaking."
+    },
+    {
+      "equipment": "PNEUMATIC",
+      "display_order": 27,
+      "source_serial_no": "1.21",
+      "kind": "checkpoint",
+      "original": "Check all drain cocks; replace a drain cock if leaking or missing.",
+      "operational_en": "Check all drain cocks; replace a drain cock if leaking or missing."
+    },
+    {
+      "equipment": "STRAINER",
+      "display_order": 1,
+      "source_serial_no": "2.1",
+      "kind": "checkpoint",
+      "original": "Clean the panto circuit strainers of both cabs, the SA-9 / A-9 valve circuit strainers and the D.J. / VCB strainers; rectify / replace if defective. Ensure cleaning of the PT, VEAS, PRV, VCB, RGCP and ADV strainers. Clean the auto drain valve strainer. (IC)",
+      "operational_en": "Clean the panto circuit strainers of both cabs, the SA-9 / A-9 valve circuit strainers and the D.J. / VCB strainers; rectify / replace if defective. Ensure cleaning of the PT, VEAS, PRV, VCB, RGCP and ADV strainers. Clean the auto drain valve strainer. (IC)"
+    },
+    {
+      "equipment": "STRAINER",
+      "display_order": 2,
+      "source_serial_no": "2.2",
+      "kind": "checkpoint",
+      "original": "Rectify or replace any strainer in the loco air circuit that is defective / leaking.",
+      "operational_en": "Rectify or replace any strainer in the loco air circuit that is defective / leaking."
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 1,
+      "source_serial_no": "3.1",
+      "kind": "checkpoint",
+      "original": "Ensure the availability, seal and non-expiry of the fire extinguishers. Check for rust and damage.",
+      "operational_en": "Ensure the availability, seal and non-expiry of the fire extinguishers. Check for rust and damage."
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 2,
+      "source_serial_no": "3.2",
+      "kind": "checkpoint",
+      "original": "Check the fire extinguisher hose. Check the availability of the fire extinguisher clamp in the cab for proper fixing at the designated place.",
+      "operational_en": "Check the fire extinguisher hose. Check the availability of the fire extinguisher clamp in the cab for proper fixing at the designated place."
+    },
+    {
+      "equipment": "FIRE_EXTINGUISHER",
+      "display_order": 3,
+      "source_serial_no": "3.3",
+      "kind": "checkpoint",
+      "original": "Check the condition of the DCP-type gas cylinders in both cabs and their pressure gauge (should be in the green range). (The codal life of a DCP-type fire extinguisher is 10 years, IS 2190:2010)",
+      "operational_en": "Check the condition of the DCP-type gas cylinders in both cabs and their pressure gauge (should be in the green range). (The codal life of a DCP-type fire extinguisher is 10 years, IS 2190:2010)"
+    },
+    {
+      "equipment": "SANDER",
+      "display_order": 1,
+      "source_serial_no": "4.1",
+      "kind": "checkpoint",
+      "original": "Clean the sander injector.",
+      "operational_en": "Clean the sander injector."
+    },
+    {
+      "equipment": "SANDER",
+      "display_order": 2,
+      "source_serial_no": "4.2",
+      "kind": "checkpoint",
+      "original": "Check the sander working. Check the gasket; replace if required.",
+      "operational_en": "Check the sander working. Check the gasket; replace if required."
+    }
+  ]
+}

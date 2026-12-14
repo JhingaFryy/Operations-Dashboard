@@ -1,0 +1,513 @@
+{
+  "source": {
+    "document": "M6-HR_Conventional_Minor_Checksheet_English.pdf",
+    "title_printed": "ELECTRIC LOCO SHED, VALSAD / Check Sheet for WAP-4 of M6-HR",
+    "reference_printed": "Ref: RDSO Lt. EL/3.1.35/16 dt. 07/02/12 (Updated: 17-07-26)",
+    "pages": 2,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-22",
+    "technology": "CONVENTIONAL",
+    "schema_version": 2,
+    "standard_column_printed": false,
+    "applicability_mode": "variant_aware",
+    "source_nature": "english_rendering_of_filled_register_page",
+    "method": "Printed layout: Sr. No. | Equipment for Inspection (with its schedule) | Work to be Done | Remarks. Rows carry no serial of their own; each equipment block prints its schedule under its name. Only the black printed content is transcribed, verbatim.",
+    "notes": [
+      "SOURCE NATURE: an English rendering of a FILLED register page. Excluded as filled-record data: Loco No. 22324, Sch. IC, Date 12-08-26, every blue Remarks value (e.g. 'Checked OK', 'Ensured', 'Tightness OK', 'No damage', 'Working OK', 'Secured', 'Not fused', 'Checked, Ensured, Working, Good condition'), Name of Staff, Supervisor Sign and '(Signed)'. The black header reference '(Updated: 17-07-26)' is document identity and is kept in reference_printed.",
+      "No Standard column is printed (standard_column_printed=false): every row has standard null. Filled Remarks are never used as Standards. All results are free text; no dropdowns.",
+      "Codes are derived (code_is_printed=false, D5); printed_block_number keeps the printed Sr. No. 1-8.",
+      "Schedules: 'IA / IC' -> IA, IA0, IC, IC0 (never IB); 'IC' -> IA0, IC, IC0; 'IA / IB / IC' -> all five. Applicability is variant-aware: a slot exists only on variants where it has an applicable row.",
+      "SB 1, 2 (block 2) is ONE slot: the Equipment column prints 'SB 1, 2 (IA / IC)' over two rows and 'SB 1, 2 (IC)' over the third; the schedules are per row.",
+      "TM DDS (block 6) prints no schedule and is HELD (D1): kept here and in the audit's held_equipment, seeding no equipment, template or applicability until an authoritative schedule is provided.",
+      "CAB WORK (block 8) spans the page break (D4): page 1 prints 'Cab Work IA / IB / IC' over six rows with its Sr./Equipment cells open at the page foot; page 2 repeats the column header and continues with two rows whose Sr./Equipment cells are empty. Those two rows are the same slot and take IA / IB / IC with applicability_source 'inherited_from_previous_page_equipment_block' - page 2 does not print a schedule. Crew Seat stays ONE checkpoint (one printed row, one Remarks cell) including its dash sub-points."
+    ]
+  },
+  "totals": {
+    "equipment": 7,
+    "optional_equipment": 0,
+    "templates": 7,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 26,
+    "template_common": 8,
+    "template_ic_specific": 18,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 0
+  },
+  "equipment": [
+    {
+      "source_code": "FUSE",
+      "code_is_printed": false,
+      "name": "Fuse",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 5,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 5,
+          "resolved_checkpoints_by_variant": {
+            "IA": 5,
+            "IA0": 5,
+            "IB": 0,
+            "IC": 5,
+            "IC0": 5
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "1",
+      "ambiguity_flags": [
+        "M6HRC-SOURCE-NATURE",
+        "M6HRC-TM-DDS-NO-SCHEDULE",
+        "M6HRC-TEXT-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "SB_1_2",
+      "code_is_printed": false,
+      "name": "SB 1, 2",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 3,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 3,
+            "IB": 0,
+            "IC": 3,
+            "IC0": 3
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "2",
+      "ambiguity_flags": [
+        "M6HRC-SOURCE-NATURE",
+        "M6HRC-TM-DDS-NO-SCHEDULE",
+        "M6HRC-SB12-PARENS",
+        "M6HRC-TEXT-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "SB_CAB",
+      "code_is_printed": false,
+      "name": "SB Cab",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 0,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "3",
+      "ambiguity_flags": [
+        "M6HRC-SOURCE-NATURE",
+        "M6HRC-TM-DDS-NO-SCHEDULE",
+        "M6HRC-TEXT-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "HEAD_LIGHT_DC_DC_CONVERTER",
+      "code_is_printed": false,
+      "name": "Head Light (DC-DC Converter)",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 5,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 5,
+          "resolved_checkpoints_by_variant": {
+            "IA": 5,
+            "IA0": 5,
+            "IB": 0,
+            "IC": 5,
+            "IC0": 5
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "4",
+      "ambiguity_flags": [
+        "M6HRC-SOURCE-NATURE",
+        "M6HRC-TM-DDS-NO-SCHEDULE",
+        "M6HRC-TEXT-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "CAB_CORRIDOR_LIGHT",
+      "code_is_printed": false,
+      "name": "Cab Corridor Light",
+      "display_order": 5,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 0,
+            "IC": 2,
+            "IC0": 2
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "5",
+      "ambiguity_flags": [
+        "M6HRC-SOURCE-NATURE",
+        "M6HRC-TM-DDS-NO-SCHEDULE",
+        "M6HRC-TEXT-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "PNEUMATIC_VALVE",
+      "code_is_printed": false,
+      "name": "Pneumatic Valve",
+      "display_order": 6,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 1,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 0,
+            "IC": 1,
+            "IC0": 1
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "7",
+      "ambiguity_flags": [
+        "M6HRC-SOURCE-NATURE",
+        "M6HRC-TM-DDS-NO-SCHEDULE",
+        "M6HRC-TEXT-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "CAB_WORK",
+      "code_is_printed": false,
+      "name": "Cab Work",
+      "display_order": 7,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 8,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "inherited_from_previous_page_equipment_block",
+            "printed_on_equipment_block"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 8,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 8,
+            "IA0": 8,
+            "IB": 8,
+            "IC": 8,
+            "IC0": 8
+          },
+          "applicable_variants": [
+            "IA",
+            "IA0",
+            "IB",
+            "IC",
+            "IC0"
+          ],
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "printed_block_number": "8",
+      "ambiguity_flags": [
+        "M6HRC-SOURCE-NATURE",
+        "M6HRC-TM-DDS-NO-SCHEDULE",
+        "M6HRC-CAB-WORK-PAGE-BREAK",
+        "M6HRC-CREW-SEAT-ONE-ROW",
+        "M6HRC-TEXT-QUIRKS"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M6HRC-SOURCE-NATURE",
+      "equipment": "*",
+      "severity": "info",
+      "text": "English rendering of a filled register page (loco 22324, IC, 12-08-26); filled entries excluded."
+    },
+    {
+      "id": "M6HRC-TM-DDS-NO-SCHEDULE",
+      "equipment": "*",
+      "severity": "warning",
+      "text": "Block 6 'TM DDS' prints no schedule; held from runtime (D1) until an authoritative schedule is provided. Not merged with M2-HR TMDDS or M35-TM TM_DDS: a different section is a different requirement."
+    },
+    {
+      "id": "M6HRC-SB12-PARENS",
+      "equipment": "SB_1_2",
+      "severity": "info",
+      "text": "Block 2 prints its schedules in parentheses - '(IA / IC)' and '(IC)' - unlike every other block; the parentheses are layout and the labels are stored as 'IA / IC' and 'IC'."
+    },
+    {
+      "id": "M6HRC-CAB-WORK-PAGE-BREAK",
+      "equipment": "CAB_WORK",
+      "severity": "info",
+      "text": "Page 2 rows (Crew Seat; cab water drainage / winter gasket) continue block 8 across the page break and inherit its printed IA / IB / IC (D4); page 2 prints no schedule of its own."
+    },
+    {
+      "id": "M6HRC-CREW-SEAT-ONE-ROW",
+      "equipment": "CAB_WORK",
+      "severity": "info",
+      "text": "Crew Seat prints a bold lead-in and two '–' sub-points in ONE row with ONE Remarks cell; kept as one checkpoint, sub-points not split."
+    },
+    {
+      "id": "M6HRC-TEXT-QUIRKS",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Kept verbatim: 'trip switch' in single quotes, 'BL make', valve list '(UEPT, UESA, UEUC, VEF)', '03 nos. hinges', TM DDS reference \"(MS-496 Rev '0' dt. 01.12.2023)\" (printed bold)."
+    }
+  ],
+  "held_equipment": [
+    {
+      "source_code": "TM_DDS",
+      "code_is_printed": false,
+      "name": "TM DDS",
+      "printed_block_number": "6",
+      "reason": "M6-HR CONVENTIONAL (user decision D1, 2026-09-22): block 6 'TM DDS' prints NO schedule. Its applicability is unverified and is not inferred (not all five variants, not IA / IC, not a neighbouring block's schedule). Kept in source and audit; seeds no equipment, template or applicability until an authoritative schedule is provided.",
+      "rows": [
+        {
+          "source_serial_no": null,
+          "activity": "Check cables and connections. (MS-496 Rev '0' dt. 01.12.2023)",
+          "printed_sch": null,
+          "page": 1
+        }
+      ]
+    }
+  ]
+}

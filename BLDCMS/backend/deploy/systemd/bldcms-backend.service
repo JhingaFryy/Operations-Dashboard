@@ -1,0 +1,86 @@
+[Unit]
+Description=BL-DCMS Backend (Gunicorn + Uvicorn workers)
+Documentation=file:///home/elsbl/Checksheet/Documentation/DEPLOYMENT.md
+After=network.target postgresql.service
+Wants=postgresql.service
+# Restart-loop guard. These belong in [Unit]: under [Service] systemd ignores StartLimitIntervalSec
+# ('Unknown key ... ignoring'), so for as long as they sat there the guard never applied and the
+# 5s RestartSec below could loop forever against a persistently broken configuration - which, now
+# that DATABASE_URL and JWT_SECRET_KEY have no built-in fallback, includes a missing EnvironmentFile.
+# Here: at most 10 starts per 300s, then systemd stops trying and the unit shows as failed.
+StartLimitIntervalSec=300
+StartLimitBurst=10
+
+[Service]
+Type=simple
+User=elsbl
+Group=elsbl
+WorkingDirectory=/home/elsbl/Checksheet/backend
+
+# Module 45: production values. DATABASE_URL/JWT_SECRET_KEY/CORS_ORIGINS were already
+# environment-variable-driven as of Module 43.6 (see app/database/database.py,
+# app/security/jwt.py, main.py) specifically so a real deployment could set them here without
+# touching source code. CORS_ORIGINS matters less now that Nginx serves the Dashboard and proxies
+# the API on the same origin (same-origin requests never trigger CORS at all) - it remains set as
+# defense-in-depth for any client that talks to the backend on a different origin.
+# SECRETS ARE NOT IN THIS FILE. They live in a root-owned file outside the repository:
+#
+#     /etc/bldcms/bldcms-backend.env      owner root:root, mode 600
+#
+# systemd (PID 1, running as root) reads it BEFORE dropping to User=elsbl, so the service user never
+# needs read access to it - 600 root:root is correct even though the service is not root.
+# It must define at least:
+#     DATABASE_URL=postgresql://<user>:<password>@<host>:5432/rdcms
+#     JWT_SECRET_KEY=<64 hex chars: python3 -c "import secrets; print(secrets.token_hex(32))">
+# and, where the Operations Dashboard integration is enabled:
+#     BLDCMS_INTERNAL_API_KEY=<shared with Operations Dashboard>
+#     OPERATIONS_INTERNAL_API_KEY=<shared with Operations Dashboard>
+# See backend/.env.example for the full list. A value set in that file overrides an Environment=
+# line of the same name here, so never define a secret in both places.
+#
+# app/database/database.py refuses to start without DATABASE_URL - there is no built-in fallback.
+EnvironmentFile=/etc/bldcms/bldcms-backend.env
+Environment="CORS_ORIGINS=http://10.94.36.10,http://localhost"
+Environment="DEBUG=false"
+# Module 46.1: independent of DEBUG (log verbosity only, see app/services/otp_service.py). This
+# shed deployment has no SMS gateway, so the OTP Logs admin screen is the only way a technician's
+# OTP ever reaches anyone - set true here deliberately, not as a leftover dev default.
+Environment="SHOW_OTP_PLAINTEXT=true"
+
+# BL-DCMS Integration Phase 5B.4B: outbound notification to Operations Dashboard after a checksheet
+# reaches APPROVED (see app/services/operations_dashboard_client.py). Commented out deliberately -
+# this key has not been generated/exchanged with Operations Dashboard yet. Until these three are
+# uncommented and set, every APPROVED-integrated-checksheet callback attempt is a safe no-op (fails
+# closed, logs a warning, never blocks signing) - see that module's own docstring.
+#
+# Must be the SAME value Operations Dashboard has configured as its own OPERATIONS_INTERNAL_API_KEY
+# (inbound auth for its /api/internal/shed-visits/{id}/reconcile-checksheet-stages route) - a
+# distinct secret from BLDCMS_INTERNAL_API_KEY above, which is the other direction (Dashboard
+# calling into this backend).
+# Environment="OPERATIONS_DASHBOARD_BASE_URL=http://127.0.0.1:8321"
+# OPERATIONS_INTERNAL_API_KEY is a SECRET: set it in /etc/bldcms/bldcms-backend.env, never here.
+# Environment="OPERATIONS_DASHBOARD_TIMEOUT_SECONDS=5"
+
+ExecStart=/home/elsbl/Checksheet/backend/venv/bin/gunicorn -c gunicorn.conf.py main:app
+ExecReload=/bin/kill -s HUP $MAINPID
+KillMode=mixed
+TimeoutStopSec=30
+
+# Crash recovery: restart unconditionally (covers clean exit, crash, and OOM-kill alike) after a
+# short fixed delay - see Documentation/DEPLOYMENT.md for the reasoning and the burst-loop guard
+# (StartLimitIntervalSec/StartLimitBurst, in [Unit] above) that prevents this from spinning forever against a
+# persistently broken config (e.g. database unreachable).
+Restart=always
+RestartSec=5
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=bldcms-backend
+
+# Modest hardening that doesn't require restructuring the app's existing file layout (it still
+# needs write access to Backend/logs, Backend/storage/pdfs, and the mounted backup HDD).
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

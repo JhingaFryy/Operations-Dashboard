@@ -1,0 +1,112 @@
+# Module 45.5: this repo had no .gitignore at all, which meant runtime-generated and
+# environment-specific content (logs, backups, the venv, compiled bytecode) was sitting
+# untracked rather than deliberately excluded - a single `git add -A` away from being committed.
+
+# Python virtual environment - never portable across machines, always regenerated from
+# requirements.txt (see Documentation/INSTALLATION.md).
+venv/
+
+# Python bytecode cache - regenerated automatically on every run.
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime-generated data - backups, archives, and diagnostics bundles are all produced by
+# app/backup_system and app/admin_cli on demand (see Documentation/BACKUP_AND_RESTORE.md and
+# AUTOMATED_BACKUP_SYSTEM.md); none of it belongs in source control.
+logs/
+backups/
+archives/
+diagnostics/*
+# ...but the read-only audit QUERIES in diagnostics/*.sql are source, not generated
+# bundles, and must stay in version control.
+!diagnostics/*.sql
+
+# Signed checksheet PDFs are real per-installation application data (referenced by
+# checksheet_header.pdf_path in the database), not source - never commit them.
+storage/pdfs/*
+!storage/pdfs/.gitkeep
+
+# Local-only credentials file some installs use alongside DATABASE_URL/JWT_SECRET_KEY
+# environment variables (see Documentation/DEPLOYMENT.md) - never commit secrets.
+.env
+.environ*
+
+# ==============================================================================================
+# Added during GitHub push preparation (2026-10-07). Everything above is kept unchanged.
+# ==============================================================================================
+
+# --- secrets ---
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Broad name-based secret patterns. They are deliberately followed by re-includes for SOURCE
+# file types, because `*password*` alone would silently hide app/security/password.py (the
+# password-hashing module) and tests/test_password_login_device_registration.py - and any
+# future token_service.py / secret_rotation.py would vanish the same way, with no error.
+# Result: a stray `db_password`, `secret.txt` or `api_token` file is ignored; code never is.
+*secret*
+*token*
+*password*
+!*.py
+!*.sql
+!*.json
+!*.md
+
+# --- Python ---
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+
+# --- build / generated ---
+build/
+dist/
+coverage/
+node_modules/
+uploads/
+media/
+reports/
+generated/
+
+# --- runtime data ---
+# storage/pdfs is handled above (contents ignored, .gitkeep kept); this covers anything else
+# that appears under storage/ without disturbing that .gitkeep re-include.
+storage/*
+!storage/pdfs/
+*.log
+*.pdf
+*.zip
+*.deb
+
+# --- local audit / runtime report output (the QUERIES live in diagnostics/*.sql) ---
+*_audit.txt
+*_audit_*.txt
+*_state.txt
+*_state_*.txt
+*_extract.txt
+*_post*.txt
+*_pre*.txt
+m2hr_*rollback*.txt
+m2hr_*audit*.txt
+minor_tab.txt
+pantograph_*.txt
+signoff_state*.txt
+schema_sync_report.txt
+
+# Empty file left by a mistyped shell command (redirect target named "all").
+/all
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

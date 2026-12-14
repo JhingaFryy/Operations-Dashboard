@@ -1,0 +1,329 @@
+{
+  "source": {
+    "document": "M35-Aux.pdf",
+    "title_printed": "Schedule Activity (AUX. work center)",
+    "pages": 1,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-17",
+    "technology": "3_PHASE",
+    "schema_version": 2,
+    "method": "Visual transcription of the attached one-page scan. Printed content only; handwritten loco no., schedule, date, observations/remarks, names, signatures and the scanner watermark are excluded.",
+    "notes": [
+      "Equipment codes A-E are the printed block letters (code_is_printed=true, M2-HR convention); ordering A, B, C, D, E as printed.",
+      "Blank Sch. cells are merged with the label printed above within the same block (user decision 2026-09-17): A1-A2, B1, C1-C9, D1-D2, E = IA/IB/IC; B2-B3, C10-C11 = IC. Rows taking their label from the merged cell carry sch_from_merged_cell_above=true. C8 '(in every 6 month)' follows the printed merged cell (user decision), not its wording.",
+      "Row E prints no block title; 'EARTHING POINTS' is the user-approved descriptive name (2026-09-17). Its printed serial is 'E' - no row number is printed and none is invented.",
+      "Handwritten loco no., schedule, date and Observations are not seeded; no Standard or default is taken from them."
+    ]
+  },
+  "totals": {
+    "equipment": 5,
+    "optional_equipment": 0,
+    "templates": 5,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 19,
+    "template_common": 15,
+    "template_ic_specific": 4,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 0
+  },
+  "equipment": [
+    {
+      "source_code": "A",
+      "code_is_printed": true,
+      "name": "CPA + MCPA",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "standards": [
+            "Cleaned and ensured",
+            "Tight"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "AUX-SERIAL-PUNCH-HOLES",
+        "AUX-HEADING-MARGIN",
+        "AUX-SOURCE-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "B",
+      "code_is_printed": true,
+      "name": "OIL CIRCULATING PUMPS (SR & TFP)",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 3,
+            "IB": 1,
+            "IC": 3,
+            "IC0": 3
+          },
+          "standards": [
+            "Checked",
+            "Normal"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "AUX-SERIAL-PUNCH-HOLES",
+        "AUX-HEADING-MARGIN",
+        "AUX-SOURCE-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "C",
+      "code_is_printed": true,
+      "name": "AUXILIARY MOTOR",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 11,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 9,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 9,
+            "IA0": 11,
+            "IB": 9,
+            "IC": 11,
+            "IC0": 11
+          },
+          "standards": [
+            "Checked",
+            "Done",
+            "Ensured",
+            "No crack",
+            "No damage",
+            "Normal",
+            "Normal & Tight"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "AUX-SERIAL-PUNCH-HOLES",
+        "AUX-HEADING-MARGIN",
+        "AUX-C11-RR3",
+        "AUX-SOURCE-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "D",
+      "code_is_printed": true,
+      "name": "OIL COOLING UNIT RADIATOR",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 2,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 2,
+            "IC": 2,
+            "IC0": 2
+          },
+          "standards": [
+            "Checked",
+            "Tight"
+          ],
+          "source_serial_numbers": [
+            "1",
+            "2"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "AUX-SERIAL-PUNCH-HOLES",
+        "AUX-HEADING-MARGIN",
+        "AUX-SOURCE-QUIRKS"
+      ]
+    },
+    {
+      "source_code": "E",
+      "code_is_printed": true,
+      "name": "EARTHING POINTS",
+      "display_order": 5,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 1,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_row"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 1,
+          "ic_specific": 0,
+          "resolved_checkpoints_by_variant": {
+            "IA": 1,
+            "IA0": 1,
+            "IB": 1,
+            "IC": 1,
+            "IC0": 1
+          },
+          "standards": [
+            "Ensured"
+          ],
+          "source_serial_numbers": [
+            "E"
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "ambiguity_flags": [
+        "AUX-SERIAL-PUNCH-HOLES",
+        "AUX-HEADING-MARGIN",
+        "AUX-SOURCE-QUIRKS"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "AUX-SERIAL-PUNCH-HOLES",
+      "equipment": "*",
+      "severity": "info",
+      "text": "The printed serial digits of B3 and C8 are covered by binder punch holes; read as 3 and 8 from the uninterrupted printed sequence."
+    },
+    {
+      "id": "AUX-HEADING-MARGIN",
+      "equipment": "*",
+      "severity": "info",
+      "text": "The block letters of headings A ('A . CPA + MCPA') and D ('. OIL COOLING UNIT RADIATOR') are partly cut at the scan margin; read from the A-E sequence."
+    },
+    {
+      "id": "AUX-C11-RR3",
+      "equipment": "C",
+      "severity": "info",
+      "text": "C11 'RR-3' is partly overwritten by handwriting; the printed characters read 'RR-3'."
+    },
+    {
+      "id": "AUX-SOURCE-QUIRKS",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Preserved as printed: D1 refers to 'all four oil pumps' under OIL COOLING UNIT RADIATOR; D2 Standard 'Tight' for a vibration measurement; C3 '( External'; B1 'leakage /any'; B3 'oil pump.' (singular); C11 has no final full stop; E Sch. printed 'IA/IB /IC'."
+    }
+  ]
+}

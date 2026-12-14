@@ -1,0 +1,15 @@
+{
+  "//": "Compiles the pure utility modules and their node:test suites to .test-build/ so `npm test` can run them with Node's built-in test runner (this deployment has no network access to install a browser test runner, and these utilities are pure TypeScript with no DOM dependency).",
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": ".test-build",
+    "rootDir": "src",
+    "verbatimModuleSyntax": false
+  },
+  "include": ["src/utils/formatDate.ts", "src/utils/logLineParser.ts", "src/utils/minorReview.ts", "src/utils/__tests__/**/*.ts"]
+}

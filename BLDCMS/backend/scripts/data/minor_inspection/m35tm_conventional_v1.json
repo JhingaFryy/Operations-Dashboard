@@ -1,0 +1,277 @@
+{
+  "source": {
+    "document": "M35_TM_Conventional_Minor_Checksheet_English.pdf",
+    "title_printed": "Conventional Loco Inspection Proforma — M3TM",
+    "page_label_printed": "Page 57",
+    "pages": 1,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-21",
+    "technology": "CONVENTIONAL",
+    "schema_version": 2,
+    "standard_column_printed": true,
+    "source_nature": "english_rendering_of_filled_register_page",
+    "method": "Printed columns: Sr. No. | Equipment | Work to be Done for Inspection | Standard | Remarks. The Standard column is printed (black) and transcribed; Remarks are filled entries and excluded. The printed schedule sits in each block's merged Equipment cell and applies to every row beside it.",
+    "standard_classification": {
+      "rule": "Review-only classification of the printed Standards for a later UI-control decision (D10).",
+      "values": {
+        "condition": [
+          "Normal",
+          "Condition Normal",
+          "No Flashing",
+          "Tight",
+          "Checked"
+        ],
+        "ensured_or_performed": [
+          "Cleaned",
+          "Done",
+          "Ensured",
+          "Record"
+        ],
+        "measurement_numeric": [],
+        "compound": []
+      },
+      "row_counts": {
+        "condition": 13,
+        "ensured_or_performed": 9,
+        "measurement_numeric": 0,
+        "compound": 0
+      }
+    },
+    "notes": [
+      "SOURCE NATURE (user decision D9): this PDF is an English rendering / re-typeset of a FILLED register page (loco 22324, Sch. IC, 12.8.26), not a blank printed performa.",
+      "Only the black printed content is transcribed. Every blue filled entry - Remarks values, loco number, schedule, date, technician and signature names - is excluded and nothing filled in is seeded.",
+      "'IA / IC' is read literally (D1): IA, IA0, IC, IC0 - never IB. Every row is IA / IC or IC, so neither TM slot applies to IB; the seed uses variant-aware applicability.",
+      "ONE Traction Motor slot, as printed (D3): the 3_PHASE split 'TM 1, 2 & 3' / 'TM 4, 5 & 6' is NOT imitated.",
+      "Measurement-like rows (carbon brush size, brush-holder clearance 2.0 to 4.0 mm, C/B size) stay text checkpoints with their printed categorical Standard; no measurement table is printed and none is invented (D8).",
+      "No dropdowns in this source (D10)."
+    ]
+  },
+  "equipment": [
+    {
+      "code": "TRACTION_MOTOR",
+      "code_is_printed": false,
+      "name": "Traction Motor",
+      "printed_block_number": "1",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Check the traction motor commutator surface for groove marks and flashover.",
+          "standard": "Normal",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Check the depth of mica undercutting and chamfering.",
+          "standard": "Normal",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Measure the size of all carbon brushes and record in a separate book.",
+          "standard": "Record",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Check positive and negative leads for any crack, overheating or broken strands.",
+          "standard": "Normal",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Check interpole and main pole bolts. Check the condition of pinion and commutator side bearings. Check the condition of the arcing horn.",
+          "standard": "Condition Normal",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Clean the V-cone.",
+          "standard": "Cleaned",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Check the inspection cover gasket; replace if required.",
+          "standard": "Checked",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Check the tightness of the wooden skid.",
+          "standard": "Tight",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Check cables for any movement or flashing.",
+          "standard": "No Flashing",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Check the condition of the inspection cover and terminal box cover.",
+          "standard": "Normal",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Check rocker ring rotation and gear, locking of the rocker ring and its play.",
+          "standard": "Checked",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Clean the stator body and side mesh.",
+          "standard": "Cleaned",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Check bolt tightness and end seals.",
+          "standard": "Tight",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IC",
+          "activity": "Clean the commutator with a dry cloth.",
+          "standard": "Cleaned",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IC",
+          "activity": "Measure the clearance between carbon brush holder and commutator; adjust if required and record (2.0 to 4.0 mm).",
+          "standard": "Normal",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IC",
+          "activity": "Check the tightness of connections in the junction box.",
+          "standard": "Tight",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IC",
+          "activity": "Grease both PE and CE sides and send a sample to the lab.",
+          "standard": "Done",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IC",
+          "activity": "Measure and note the C/B (carbon brush) size. If split, check the wear rate.",
+          "standard": "Normal",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        }
+      ]
+    },
+    {
+      "code": "TM_DDS",
+      "code_is_printed": false,
+      "name": "TM DDS",
+      "printed_block_number": "2",
+      "page": 1,
+      "checkpoints": [
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Clean the outer surface of the foot switch.",
+          "standard": "Cleaned",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Ensure free movement of the foot switches.",
+          "standard": "Ensured",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Ensure the condition and integrity of the welded portion of the TM lifting lug adapter.",
+          "standard": "Ensured",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        },
+        {
+          "sr": null,
+          "sch": "IA / IC",
+          "activity": "Ensure glowing of LSTM with buzzer in the driver cabin. (MS-487 Rev. '0' dt. 08.08.2025)",
+          "standard": "Ensured",
+          "page": 1,
+          "applicability_source": "printed_on_block_heading"
+        }
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M35TMC-SOURCE-NATURE",
+      "equipment": "*",
+      "severity": "info",
+      "text": "English rendering of a filled register page (loco 22324, IC, 12-8-26); filled entries excluded."
+    },
+    {
+      "id": "M35TMC-IA-IC-LITERAL",
+      "equipment": "*",
+      "severity": "info",
+      "text": "'IA / IC' read literally: IA, IA0, IC, IC0 and not IB (D1). No TM slot applies to IB."
+    },
+    {
+      "id": "M35TMC-ONE-TM-SLOT",
+      "equipment": "TRACTION_MOTOR",
+      "severity": "info",
+      "text": "One Traction Motor block is printed; one slot is seeded. The 3_PHASE 'TM 1, 2 & 3' / 'TM 4, 5 & 6' split is not imitated (D3)."
+    },
+    {
+      "id": "M35TMC-MEASUREMENT-ROWS",
+      "equipment": "TRACTION_MOTOR",
+      "severity": "info",
+      "text": "Three rows ask to measure (carbon brush size; brush-holder clearance 2.0 to 4.0 mm; C/B size) but print a categorical Standard ('Record' / 'Normal') and no reading table; they stay text (D8)."
+    },
+    {
+      "id": "M35TMC-LSTM-OTHER-SECTION",
+      "equipment": "TM_DDS",
+      "severity": "info",
+      "text": "The LSTM-glow row (MS-487 Rev. '0' dt. 08.08.2025) resembles M2-HR G1 (MS-496 REV '0' dt: 01.12.2023); different sections and references - no shared identity."
+    }
+  ]
+}

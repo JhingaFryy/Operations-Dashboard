@@ -1,0 +1,1060 @@
+{
+ "source": {
+  "document": "M2HR- Minor Schedule.pdf",
+  "title_printed": "Inspection performa of M2HR",
+  "pages": 3,
+  "transcription_version": 1,
+  "transcribed_on": "2026-09-14",
+  "method": "Visual transcription of the rendered scanned pages. Printed content only: equipment letter, equipment name, Sr. No., Sch., Schedule Activity, Standard. Handwritten Loco No., SCH, Date, Remarks, signatures and the scanner watermark are deliberately excluded.",
+  "section_hint": "M2HR",
+  "technology": "3_PHASE",
+  "notes": [
+   "Sch. column uses merged cells: a label printed once applies to every following row of the same equipment until a new label is printed. Continuation across page breaks (H: p1->p2, M: p2->p3) keeps the last printed label.",
+   "Page 2's right margin shows a strip of the neighbouring page (fragments such as 'QFL relay & V', 'OCR relay', 'MEMOTEL', 'X'Mer', 'RMS', 'CVV', 'HO', 'marks', 'Sig'). That strip is not page-2 content and was ignored; the same rows are transcribed from page 3.",
+   "Source spelling is preserved verbatim, including apparent typos (see ambiguities). Only line-wrap hyphenation/line breaks were joined with single spaces."
+  ]
+ },
+ "equipment": [
+  {
+   "code": "A",
+   "name": "VCD",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure the proper function of VCD.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check the connection in main unit and ensure the tightness of foundation bolt.",
+     "standard": "Checked",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "B",
+   "name": "FL UNIT & Marker Light",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition and clean FL LED dome and marker light.",
+     "standard": "Ensured & Cleaned",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured & Cleaned",
+       "Not Ensured & Not Cleaned"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check all earthing points located on equipments are proper.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Clean the glasses of the marker light.",
+     "standard": "Cleaned",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned",
+       "Not Cleaned"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IC",
+     "activity": "Check and ensure all equipments cable connections & foundation connector tightness.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "C",
+   "name": "GAUGES AND PRESSURE SWITCHES",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure proper position of guages and no difference in both cab's.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check and ensure no Zero error",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure proper tightness, working and its setting of pressure switches.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "No air leakage from inside pressure switch and also its connections.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check the electrical connectors condition and its tightness.",
+     "standard": "Proper",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Proper",
+       "Not Proper"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "D",
+   "name": "Meter panel",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure proper condition and working of all meters Check and ensure no Zero error and no flashings. if required to be calibrated on Test bench",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IC",
+     "activity": "Check the tightness of all connections",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "E",
+   "name": "Driver Display Unit & Buzzer",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Visually check the condition and working of touch pad, Ensure the parameters like Loco No. Wheel Dia, Date & time with GPS time DDU back side cleaning, Buzzer connection and working checking",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IC",
+     "activity": "Check the tightness of DDU and buzzer foundation and its connections",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "F",
+   "name": "TMDDS",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure glowing of LSTM with buzzer on driver cab.(ms-496 REV '0' dt=01.12.2023)",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "G",
+   "name": "CENTRAL ELECTRONICS RACK",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Visually check all the cards conditions and its lockings etc, all Sub-D connection tightness (carefully), all optical fiber cable connectors condition and its displacement from its locking, proper layouts etc.. Check tightness of cubical doors safety locks.",
+     "standard": "Checked",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check the free movement of all churning fans.",
+     "standard": "Checked",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "H",
+   "name": "AUXILIARY CONVERTER 1, 2 & 3",
+   "page": "1-2",
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check the tightness of foundation bolts and side supports for crackness. Check tightness of cubical doors safety locks.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Clean all dirt and dust deposited. Cleaning is by means of blowing out, brushing off with a non-metallic brush or by wiping with a cloth.",
+     "standard": "Cleaned",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned",
+       "Not Cleaned"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check the tightness of Siechem coupler and earthing point.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check all wirings are secured and insulations are not damaged, burnt or eroded. Visually inspect all components for physical damage.",
+     "standard": "Normal",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check the free movement of all churning fans.",
+     "standard": "Checked",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Auxiliary rectifier & Inverter: Check the security of larger bolted terminals and mechanical mounting of larger components.",
+     "standard": "Normal",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "7",
+     "sch": "IC",
+     "activity": "Check the connections of 25, 50 & 70 Sq. mm cables for their tightness.",
+     "standard": "Checked",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "8",
+     "sch": "IC",
+     "activity": "Ensure tightness of connections, Sub equipment foundations and its accessable fasteners. Ensure proper marking on all fasteners.",
+     "standard": "Tightened",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tightened",
+       "Not Tightened"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "11",
+     "sch": "IC",
+     "activity": "Check the tightness of connections of control cards.",
+     "standard": "Tightened",
+     "page": 2,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tightened",
+       "Not Tightened"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "I",
+   "name": "TRACTION CONVERTER (SR)",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Examine all electrical equipment of traction converter for signs of dirt, corrosion, damage etc. Remove all dust/dirt by vacuum cleaner deposits from the connection insulators. Check the tightness of foundation supports and side supports. Check tightness of cubical doors safety locks.",
+     "standard": "Cleaned and Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned and Ensured",
+       "Not Cleaned and Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check all connected fast on lug, bus bar connection, CTs, all LEM sensor connections, gate unit connections, , its earth fault resistance, tightness and overheating.",
+     "standard": "Found proper",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Found proper",
+       "Found Damaged/Broken/Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure proper connection of earth fault relay, DC link sensor and all the earthing points of SR1, SR2.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of all power modules and its connections",
+     "standard": "Found proper",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Found proper",
+       "Found Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IA/IB/IC",
+     "activity": "Check the cable connection of Siechem connectors of all equipments",
+     "standard": "Checked",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "6",
+     "sch": "IA/IB/IC",
+     "activity": "Check the cable connection of Siechem connectors of differential amplifier provided below SR oil pump.",
+     "standard": "Checked",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "7",
+     "sch": "IC",
+     "activity": "Check incoming cable gland of control card by visually & manually to avoid dust entry. Check tightness of all cards locking, all Sub-D connection, optic fiber cable tightness for proper layouts and ensure intactness of various PCB cards in SR electronics rack.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "8",
+     "sch": "IC",
+     "activity": "Check the operation of all fans for free movements/ventilation/blower fan.",
+     "standard": "Checked",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked",
+       "Not Checked"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "J",
+   "name": "FIRE DETECTION UNIT",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure the milli volt settings are in between range as per make.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Calibrate the unit & set up the value as per make (in every 6 month).",
+     "standard": "Calibrated",
+     "ambiguity": "J-1-SPLIT",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Calibrated",
+       "Not Calibrated"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "K",
+   "name": "FB PANEL / CUBICLE",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check the condition of earth fault relay, resistance LEM sensors etc. for overheating.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IC",
+     "activity": "Ensure tightness of various electrical connections and foundation bolts in FB Cubicles.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "L",
+   "name": "HB Cubicle",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Cleaning of all equipments related to M2 (i.e. Earth Fault Realy and ensure its fitment, intactness of base foundation bolts & body support.",
+     "standard": "Cleaned & Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Cleaned & Tight",
+       "Not Cleaned & Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check the tightness and condition of LEM sensor below HB panel, earth fault relay & resistance connection.",
+     "standard": "Normal",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IC",
+     "activity": "Check and ensure all equipments cable connections & Siemen connector tightness.",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "M",
+   "name": "SB Cubicle",
+   "page": "2-3",
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check fasten lug connected on various equipments, fitment tightness.",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check intactness of base foundation bolts & body support.",
+     "standard": "Tight",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check tightness of DC-DC converter 24/48V & Siemen connector for overheating.",
+     "standard": "Normal",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Normal",
+       "Abnormal"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IB/IC",
+     "activity": "Visually check the tightness of Minimum Voltage relay, earth fault relay & resistance connection, OCR resistance connections, Train bus & its resistance, VCU reset relay & it's connections and temperature sensor also.",
+     "standard": "Tight",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "5",
+     "sch": "IC",
+     "activity": "Ensure tightness of all fastners of connections and foundation",
+     "standard": "Ensured",
+     "page": 3,
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "N",
+   "name": "QFL relay & Voltage transducer",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure proper condition and working of QFL relay 1 & 2 & Voltage transducer 1 & 2",
+     "standard": "Ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Ensured",
+       "Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check the tightness of connections and foundation",
+     "standard": "Tight",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Tight",
+       "Not Tight"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "O",
+   "name": "OCR relay",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Calibrate the relay on test bench and ensure proper sealing after final fitting.",
+     "standard": "Calibrated and sealed",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Calibrated and sealed",
+       "Not Calibrated and sealed"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    }
+   ]
+  },
+  {
+   "code": "P",
+   "name": "MEMOTEL (SPEEDOMETER)",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Vissually check and clean the MEMOTEL units PG, J/BOX for any abnormality and send the memory card to section for data retriving.",
+     "standard": "Checked & ensured",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "Checked & ensured",
+       "Not Checked & Not Ensured"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Check for any damage to the pulse generator, cable and coupler.",
+     "standard": "No damage",
+     "ui": {
+      "input_type": "select",
+      "options": [
+       "No damage",
+       "Damaged"
+      ],
+      "approved_on": "2026-09-19",
+      "rationale": "Approved technician UI control; maintenance text unchanged."
+     }
+    },
+    {
+     "sr": "3",
+     "sch": "IA/IB/IC",
+     "activity": "Check & adjust wheel dia. accordingly to actual wheel dia.",
+     "standard": "Checked"
+    },
+    {
+     "sr": "4",
+     "sch": "IC",
+     "activity": "Check for proper display of date, time, km. earned. Adjust the clock time if necessary.",
+     "standard": "Checked"
+    },
+    {
+     "sr": "5",
+     "sch": "IC",
+     "activity": "Open the PG from axle box cover & check intactness of the fork bolt.",
+     "standard": "Ensured"
+    },
+    {
+     "sr": "6",
+     "sch": "IC",
+     "activity": "Calibrate Master and Slave unit and PG by speed simulator on test bench.",
+     "standard": "Calibrated"
+    }
+   ]
+  },
+  {
+   "code": "Q",
+   "name": "X'Mer Temp & pressure sensor",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure no leakage from X'mer Temp. & Pr. sensors Ensure cables are properly secured",
+     "standard": "Ensured"
+    },
+    {
+     "sr": "2",
+     "sch": "IC",
+     "activity": "Check the tightness of couplers",
+     "standard": "Ensured"
+    }
+   ]
+  },
+  {
+   "code": "R",
+   "name": "RMS (REMOTE MONITORING SYSTEM)",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "To check RMS power supply unit and their connection.",
+     "standard": "Checked"
+    },
+    {
+     "sr": "2",
+     "sch": "IA/IB/IC",
+     "activity": "Clean & check roof antenna assembly.",
+     "standard": "Cleaned & Checked"
+    }
+   ]
+  },
+  {
+   "code": "S",
+   "name": "CVVRS",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Ensure the proper condition of all camera, main unit and interconnecting cables and its connectors",
+     "standard": "Ensured"
+    }
+   ]
+  },
+  {
+   "code": "T",
+   "name": "HOTEL LOAD CONVERTOR (HLC)",
+   "page": 3,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IB/IC",
+     "activity": "Check the LEM condition and connections, Earth fault relays and its resistances",
+     "standard": "Ensured"
+    },
+    {
+     "sr": "2",
+     "sch": "IC",
+     "activity": "Check the tightness of LEM condition and connections, Earth fault relays and its resistances",
+     "standard": "Ensured"
+    }
+   ]
+  }
+ ],
+ "ambiguities": [
+  {
+   "id": "H-SERIAL-GAP",
+   "equipment": "H",
+   "severity": "info",
+   "text": "Printed Sr. No. runs 1-8 then 11 (no 9 or 10) on page 2. Preserved as printed; display_order stays contiguous. Needs confirmation whether two checkpoints are missing from the source performa."
+  },
+  {
+   "id": "H-PAGE2-TOP",
+   "equipment": "H",
+   "severity": "review",
+   "text": "Top of page 2 is skewed and the first line of H-4 is partly cut ('...insulations are not'). Wording reconstructed from the visible lines only; the Standard column order (Normal, Checked, Normal, Checked, Tightened, Tightened) was matched to rows 4,5,6,7,8,11 by vertical position. Confirm against the paper original."
+  },
+  {
+   "id": "J-1-SPLIT",
+   "equipment": "J",
+   "severity": "review",
+   "text": "Only one Sr. No. (1) is printed for J, but the activity cell holds two separate instructions with two separate printed Standards (Ensured / Calibrated). Modelled as two checkpoints that both carry source_serial_no '1'. Confirm whether this should be one checkpoint or two."
+  },
+  {
+   "id": "SPELLING",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Source spellings preserved verbatim: 'guages' (C-1), 'Realy' and unmatched '(' (L-1), 'Vissually', 'retriving' (P-1), 'fastners' (M-5), 'accessable' (H-8), 'crackness' (H-1), 'Siechem' (H-3, I-5, I-6) vs 'Siemen' (L-3, M-3), 'CONVERTOR' (T), double comma ', ,' (I-2), 'it's' (M-4). Not corrected."
+  },
+  {
+   "id": "P-NAME-SPACING",
+   "equipment": "P",
+   "severity": "info",
+   "text": "Heading printed as 'MEMOTEL ( SPEEDOMETER)' with a stray space; stored as 'MEMOTEL (SPEEDOMETER)' (whitespace artefact only)."
+  },
+  {
+   "id": "T-NAME-SPACING",
+   "equipment": "T",
+   "severity": "info",
+   "text": "Heading printed as 'HOTEL LOAD CONVERTOR(HLC)' without a space before '('; stored as 'HOTEL LOAD CONVERTOR (HLC)' to match the supplied manifest (whitespace artefact only)."
+  },
+  {
+   "id": "SCH-MERGE-BASIS",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Merged Sch. scope was read from the printed cell borders: every unlabelled row inherits the most recent printed label within the same equipment. Rows with their own printed label: A1,B1,B4,C1,D1,D2,E1,E2,F1,G1,H1,H7,I1,I2,I7,J1,K1,K2,L1,L3,M1,M5,N1,O1,P1,P4,Q1,Q2,R1,S1,T1,T2."
+  }
+ ]
+}

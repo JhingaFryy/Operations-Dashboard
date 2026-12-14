@@ -1,0 +1,67 @@
+# BL-DCMS application logs - system logrotate owns rotation for every file in
+# /home/elsbl/Checksheet/backend/logs.
+#
+# Install (as root):
+#   install -m 0644 deploy/logrotate/bldcms-logs /etc/logrotate.d/bldcms-logs
+#   logrotate --debug /etc/logrotate.d/bldcms-logs     # dry run, writes nothing
+#
+# WHY logrotate AND NOT RotatingFileHandler
+# The API runs under Gunicorn with several Uvicorn workers, so each log file is open in several
+# processes at once. A RotatingFileHandler rotates from inside one process while the others keep
+# writing to the file it just renamed: lines are lost and the ".1" generations collide. logrotate
+# rotates once, from outside, and the application uses logging.handlers.WatchedFileHandler, which
+# notices the path now points at a new inode and reopens it on the next record.
+#
+# That is also why `copytruncate` is NOT used here: copytruncate exists for processes that cannot
+# reopen their log, and it can lose whatever is written between the copy and the truncate. With
+# `create`, logrotate renames the old file and makes a fresh one; every worker reopens it by
+# itself, with no signal and no restart.
+#
+# Ownership matches the running service (User=elsbl) and the logs directory's group.
+
+/home/elsbl/Checksheet/backend/logs/application.log
+/home/elsbl/Checksheet/backend/logs/api.log
+/home/elsbl/Checksheet/backend/logs/activity.log
+{
+    su elsbl bldcms-admin
+    size 100M
+    rotate 14
+    missingok
+    notifempty
+    compress
+    delaycompress
+    create 0664 elsbl bldcms-admin
+    sharedscripts
+}
+
+/home/elsbl/Checksheet/backend/logs/auth.log
+/home/elsbl/Checksheet/backend/logs/security.log
+{
+    su elsbl bldcms-admin
+    size 50M
+    rotate 14
+    missingok
+    notifempty
+    compress
+    delaycompress
+    create 0664 elsbl bldcms-admin
+    sharedscripts
+}
+
+/home/elsbl/Checksheet/backend/logs/database.log
+/home/elsbl/Checksheet/backend/logs/error.log
+/home/elsbl/Checksheet/backend/logs/digital_signature.log
+/home/elsbl/Checksheet/backend/logs/uvicorn.log
+/home/elsbl/Checksheet/backend/logs/vite_connection.log
+/home/elsbl/Checksheet/backend/logs/backup_cron.log
+{
+    su elsbl bldcms-admin
+    size 50M
+    rotate 14
+    missingok
+    notifempty
+    compress
+    delaycompress
+    create 0664 elsbl bldcms-admin
+    sharedscripts
+}

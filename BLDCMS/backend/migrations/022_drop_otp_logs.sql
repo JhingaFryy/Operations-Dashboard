@@ -1,0 +1,25 @@
+-- Removes the obsolete OTP (one-time-password) implementation's database table.
+--
+-- The OTP login flow (POST /mobile-auth/login + /mobile-auth/verify-otp, and the equivalent
+-- POST /auth/request-otp + /auth/verify-otp on the Dashboard's own auth router, plus the
+-- GET /otp-logs Dashboard admin screen) has been removed from the backend application code
+-- (app/api/mobile_auth.py, app/api/otp_log.py, app/services/otp_service.py,
+-- app/models/otp_log.py, app/schemas/otp_log.py's OTP-only schemas all deleted; the OTP-only
+-- request-otp/verify-otp routes removed from app/api/auth.py). The Android app has never called
+-- this flow in production - it authenticates exclusively via POST /auth/login
+-- (app/services/auth_service.dashboard_login), which never touched otp_logs.
+--
+-- Pre-drop verification performed before writing this migration (see scripts/apply_migration_022.py
+-- and the accompanying operator report for full detail):
+--   - otp_logs had 76 rows at the time of this migration.
+--   - Zero inbound foreign keys reference otp_logs (confirmed via pg_constraint).
+--   - No views, functions, or triggers (other than otp_logs' own FK-enforcement triggers to
+--     `users`) reference otp_logs (confirmed via pg_views/pg_proc).
+--   - Table is owned by elsbladmin (confirmed via pg_tables) - no ownership blocker.
+--   - A full daily backup (app.backup_system) completed successfully most recently before this
+--     migration, and a standalone `pg_dump -Fc -t otp_logs` targeted backup of the table's 76 rows
+--     was additionally taken immediately before this migration ran.
+--
+-- This is destructive and irreversible without restoring from the pg_dump taken beforehand.
+
+DROP TABLE IF EXISTS otp_logs;

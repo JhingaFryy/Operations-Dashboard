@@ -1,0 +1,249 @@
+{
+  "performa_family": "BOGIE_AND_UNDERFRAME",
+  "technology": "CONVENTIONAL",
+  "template_code": "CONV-BOGIE-TBTA",
+  "template_name": "Conventional Loco Bogie & Under Frame Test Before / Test After",
+  "section_id": 18,
+  "section_name": "SHIFT",
+  "equipment_id": null,
+  "source_document": "TA TB Bogie Conv.pdf",
+  "transcription_version": "v1",
+  "workflow_stage_types": [
+    "TEST_BEFORE",
+    "TEST_AFTER"
+  ],
+  "schedule_family": "MINOR",
+  "schedule_variants": [
+    "IA",
+    "IA0",
+    "IB",
+    "IC",
+    "IC0"
+  ],
+  "notes": [
+    "One source field -> one template_fields row -> one TEST_BEFORE and one TEST_AFTER checksheet instance.",
+    "The source's Remarks column is printed blank: no observation vocabulary, so every result cell is text except the two numeric temperature readings.",
+    "No unit and no min/max is printed for either temperature; none is invented.",
+    "10 numbered sections. 18 PRINTED result cells; 19 RUNTIME fields, because section 1's single printed Remarks cell carries two independent readings (Axle Box, TM bearing) and is split into two numeric fields per the approved decision. 18 + 1 = 19."
+  ],
+  "printed_result_cells": 18,
+  "groups": [
+    {
+      "group_key": "sec_01",
+      "title_en": "Temperature on arrival of loco in shed",
+      "title_hi": "लोको के शेड में आने पर तापमान",
+      "source_section": "1"
+    },
+    {
+      "group_key": "sec_05",
+      "title_en": "Check the condition of following",
+      "title_hi": "निम्नांकित की अवस्था की जाँच करें",
+      "source_section": "5"
+    },
+    {
+      "group_key": "sec_06",
+      "title_en": "Brake Gearing",
+      "title_hi": "ब्रेक गियरिंग",
+      "source_section": "6"
+    },
+    {
+      "group_key": "sec_07",
+      "title_en": "Traction motor and gear case",
+      "title_hi": "ट्रैक्शन मोटर तथा गियर केस",
+      "source_section": "7"
+    }
+  ],
+  "fields": [
+    {
+      "field_key": "sec_01_axle_box_temperature",
+      "display_order": 1,
+      "group_key": "sec_01",
+      "label_hi": "एक्सल बॉक्स",
+      "label_en": "Axle Box",
+      "field_type": "number",
+      "required": true,
+      "source_provenance": "Sr. No. 1 / sub-reading 1 - 'Check and record the temperature of following on arrival of loco in shed: 1. Axle Box'"
+    },
+    {
+      "field_key": "sec_01_tm_bearing_temperature",
+      "display_order": 2,
+      "group_key": "sec_01",
+      "label_hi": "TM बेयरिंग",
+      "label_en": "TM bearing",
+      "field_type": "number",
+      "required": true,
+      "source_provenance": "Sr. No. 1 / sub-reading 2 - 'Check and record the temperature of following on arrival of loco in shed: 2. TM bearing'"
+    },
+    {
+      "field_key": "sec_02_visual_damage_cracks",
+      "display_order": 3,
+      "group_key": null,
+      "label_hi": "निम्नांकित को दृष्टि परीक्षण कर जाँचें कि उनमें कोई भी क्षति या क्रैक तो नहीं है: a. एक्सल बॉक्स b. बोगी फ्रेम c. हेलीकल स्प्रिंग (inner & outer)",
+      "label_en": "Visually Examine following for any damage or cracks: a. Axle Boxes b. Bogie frame c. Helical spring (inner & outer)",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 2 - one printed Remarks cell shared by sub-items a, b and c"
+    },
+    {
+      "field_key": "sec_03_wheel_defects",
+      "display_order": 4,
+      "group_key": null,
+      "label_hi": "पहियों में क्रैक, फ्लेट स्पॉट / स्किडिंग जैसी खराबियों की जाँच करें।",
+      "label_en": "Inspection the wheels for defect, such as cracks, Flat spot / skidding etc.",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 3"
+    },
+    {
+      "field_key": "sec_04_couplers",
+      "display_order": 5,
+      "group_key": null,
+      "label_hi": "निम्नांकित की अवस्था तथा ऑपरेशन की जाँच करें: a. CBC कपलर्स b. स्क्रू कपलर्स",
+      "label_en": "Check the condition & operation of following: a. CBC Couplers b. Screw Couplers",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 4 - one printed Remarks cell shared by sub-items a and b"
+    },
+    {
+      "field_key": "sec_05_side_buffer",
+      "display_order": 6,
+      "group_key": "sec_05",
+      "label_hi": "साइड बफर",
+      "label_en": "Side Buffer",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 5a"
+    },
+    {
+      "field_key": "sec_05_cattle_guard",
+      "display_order": 7,
+      "group_key": "sec_05",
+      "label_hi": "कैटल गार्ड",
+      "label_en": "Cattle Guard",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 5b"
+    },
+    {
+      "field_key": "sec_05_rail_guard",
+      "display_order": 8,
+      "group_key": "sec_05",
+      "label_hi": "रेल गार्ड",
+      "label_en": "Rail Guard",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 5c"
+    },
+    {
+      "field_key": "sec_05_foot_steps",
+      "display_order": 9,
+      "group_key": "sec_05",
+      "label_hi": "फुट स्टेप",
+      "label_en": "Foot Steps",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 5d"
+    },
+    {
+      "field_key": "sec_06_strap_assembly",
+      "display_order": 10,
+      "group_key": "sec_06",
+      "label_hi": "स्ट्रैप असेंबली (सुनिश्चित करें कि व्हील्स के साथ रबिंग नहीं हो रही है)",
+      "label_en": "Strap assembly (Ensure that straps are no rubbing with wheels)",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 6e"
+    },
+    {
+      "field_key": "sec_06_brake_hangers",
+      "display_order": 11,
+      "group_key": "sec_06",
+      "label_hi": "ब्रेक हैंगर",
+      "label_en": "Brake hangers",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 6f"
+    },
+    {
+      "field_key": "sec_06_brake_shoe",
+      "display_order": 12,
+      "group_key": "sec_06",
+      "label_hi": "ब्रेक शू",
+      "label_en": "Brake shoe",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 6g"
+    },
+    {
+      "field_key": "sec_06_brake_blocks",
+      "display_order": 13,
+      "group_key": "sec_06",
+      "label_hi": "ब्रेक ब्लॉक्स",
+      "label_en": "Brake blocks",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 6h"
+    },
+    {
+      "field_key": "sec_07_tm_axle_tube_bolts",
+      "display_order": 14,
+      "group_key": "sec_07",
+      "label_hi": "TM एक्सेल ट्यूब बोल्ट",
+      "label_en": "TM axle tube bolts",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 7a"
+    },
+    {
+      "field_key": "sec_07_gear_case_bolts",
+      "display_order": 15,
+      "group_key": "sec_07",
+      "label_hi": "गियर केस बोल्ट",
+      "label_en": "Gear case bolts",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 7b"
+    },
+    {
+      "field_key": "sec_07_tm_lug_gear_case_bosses",
+      "display_order": 16,
+      "group_key": "sec_07",
+      "label_hi": "TM लग तथा गियर केस बॉसेस",
+      "label_en": "TM lug and gear case bosses",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 7c"
+    },
+    {
+      "field_key": "sec_08_power_cables_earthing",
+      "display_order": 17,
+      "group_key": null,
+      "label_hi": "पावर केबलों तथा TM के अर्थिंग शंट की स्थिति की जाँच करें, यह सुनिश्चित करें कि TM केबल बोगी फ्रेम से रगड़ नहीं खानी चाहिए।",
+      "label_en": "Check the condition of power cables. Earthing shunt of traction motors. Ensure that TM cables are not rubbing with bogie frame",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 8"
+    },
+    {
+      "field_key": "sec_09_tm_air_duct_bellows",
+      "display_order": 18,
+      "group_key": null,
+      "label_hi": "TM की एयर डक्ट बेलोज की स्थिति की जाँच करें।",
+      "label_en": "Check the TM air duct bellows condition.",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 9"
+    },
+    {
+      "field_key": "sec_10_tm_bearing_end_cover",
+      "display_order": 19,
+      "group_key": null,
+      "label_hi": "TM बेयरिंग के एंड कवर की जाँच करें कि उस पर ओवरहीटिंग के निशान या डिफॉर्मेशन की अवस्था में तो नहीं है।",
+      "label_en": "Check the end cover of TM bearing for any overheating marks or deformation of the cover.",
+      "field_type": "text",
+      "required": true,
+      "source_provenance": "Sr. No. 10"
+    }
+  ],
+  "runtime_fields": 19
+}

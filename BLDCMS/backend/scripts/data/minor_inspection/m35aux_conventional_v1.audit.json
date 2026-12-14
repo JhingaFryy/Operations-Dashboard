@@ -1,0 +1,299 @@
+{
+  "source": {
+    "document": "M35_AUX_Conventional_Minor_Checksheet_English.pdf",
+    "title_printed": "M3HR-AUX SECTION / CONVENTIONAL LOCO",
+    "page_label_printed": "Page 59",
+    "pages": 1,
+    "transcription_version": 1,
+    "transcribed_on": "2026-09-21",
+    "technology": "CONVENTIONAL",
+    "schema_version": 2,
+    "standard_column_printed": false,
+    "source_nature": "english_rendering_of_filled_register_page",
+    "method": "Printed columns: Sr. No. | Equipment for Inspection | Work to be Done | Remarks - no Standard column, so every result is free text with no Standard. The printed schedule sits in each block's merged Equipment cell ('Auxiliary Motor (IA / IC)') and applies to every row beside it (applicability_source 'printed_on_block_heading'). Rows carry no individual serial.",
+    "notes": [
+      "SOURCE NATURE (user decision D9): this PDF is an English rendering / re-typeset of a FILLED register page (loco 22324, Sch. IC, 12.8.26), not a blank printed performa.",
+      "Only the black printed content is transcribed. Every blue filled entry - Remarks values, loco number, schedule, date, technician and signature names - is excluded and nothing filled in is seeded.",
+      "'IA / IC' is read literally (user decision D1): IA, IA0, IC, IC0 - never IB. 'IC' = IA0, IC, IC0. Every row of this sheet is one or the other, so no Aux equipment applies to IB; the seed is generated with variant-aware applicability, so no empty IB requirement exists.",
+      "Four slots, one per printed numbered block (D3). Auxiliary Motor and ARNO print an '(IA / IC)' and an '(IC)' sub-block under one serial number; the sub-block is a row-level schedule, not a separate slot or group. Codes are derived (the printed identifiers are the numbers 1-4, D4); the numbers are kept as printed_block_number.",
+      "ARNO is REQUIRED (D5): 'ARNO N/A' is a filled entry for loco 22324, not printed source content.",
+      "No dropdowns in this source (D10)."
+    ]
+  },
+  "totals": {
+    "equipment": 4,
+    "optional_equipment": 0,
+    "templates": 4,
+    "template_instance_metadata_fields": 0,
+    "template_checkpoints": 17,
+    "template_common": 0,
+    "template_ic_specific": 17,
+    "held_checkpoints": 0,
+    "held_reading_fields": 0,
+    "held_groups": 0,
+    "derived_blank_cell_rows": 0,
+    "ui_select_controls": 0
+  },
+  "equipment": [
+    {
+      "source_code": "AUXILIARY_MOTOR",
+      "code_is_printed": false,
+      "name": "Auxiliary Motor",
+      "display_order": 1,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 10,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_block_heading"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 10,
+          "resolved_checkpoints_by_variant": {
+            "IA": 7,
+            "IA0": 10,
+            "IB": 0,
+            "IC": 10,
+            "IC0": 10
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "1",
+      "ambiguity_flags": [
+        "M35AUXC-SOURCE-NATURE",
+        "M35AUXC-IA-IC-LITERAL",
+        "M35AUXC-NOTE-PROMPT",
+        "M35AUXC-DUPLICATE-PAGE-LABEL",
+        "M35AUXC-PRINTED-WORDING"
+      ]
+    },
+    {
+      "source_code": "MVMT_AUXILIARY",
+      "code_is_printed": false,
+      "name": "MVMT Auxiliary",
+      "display_order": 2,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_block_heading"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 0,
+            "IC": 2,
+            "IC0": 2
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "2",
+      "ambiguity_flags": [
+        "M35AUXC-SOURCE-NATURE",
+        "M35AUXC-IA-IC-LITERAL",
+        "M35AUXC-NOTE-PROMPT",
+        "M35AUXC-DUPLICATE-PAGE-LABEL",
+        "M35AUXC-PRINTED-WORDING"
+      ]
+    },
+    {
+      "source_code": "ARNO",
+      "code_is_printed": false,
+      "name": "ARNO",
+      "display_order": 3,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 3,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_block_heading"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 3,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 3,
+            "IB": 0,
+            "IC": 3,
+            "IC0": 3
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null,
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "3",
+      "ambiguity_flags": [
+        "M35AUXC-SOURCE-NATURE",
+        "M35AUXC-IA-IC-LITERAL",
+        "M35AUXC-ARNO-NA-FILLED",
+        "M35AUXC-NOTE-PROMPT",
+        "M35AUXC-DUPLICATE-PAGE-LABEL",
+        "M35AUXC-PRINTED-WORDING"
+      ]
+    },
+    {
+      "source_code": "MCPA",
+      "code_is_printed": false,
+      "name": "MCPA",
+      "display_order": 4,
+      "required": true,
+      "alternative_performas": false,
+      "performas": [
+        {
+          "performa_variant": null,
+          "checkpoint_count": 2,
+          "held_from_runtime": [],
+          "held_checkpoint_count": 0,
+          "held_reading_field_count": 0,
+          "held_group_count": 0,
+          "ui_controls": [],
+          "applicability_provenance": [
+            "printed_on_block_heading"
+          ],
+          "derived_applicability": [],
+          "inherited_applicability_rows": [],
+          "group_headings": [],
+          "instance_metadata_fields": [],
+          "common_ia_ib_ic": 0,
+          "ic_specific": 2,
+          "resolved_checkpoints_by_variant": {
+            "IA": 2,
+            "IA0": 2,
+            "IB": 0,
+            "IC": 2,
+            "IC0": 2
+          },
+          "standards": [
+            null
+          ],
+          "source_serial_numbers": [
+            null,
+            null
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "printed_block_number": "4",
+      "ambiguity_flags": [
+        "M35AUXC-SOURCE-NATURE",
+        "M35AUXC-IA-IC-LITERAL",
+        "M35AUXC-NOTE-PROMPT",
+        "M35AUXC-DUPLICATE-PAGE-LABEL",
+        "M35AUXC-PRINTED-WORDING"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "M35AUXC-SOURCE-NATURE",
+      "equipment": "*",
+      "severity": "info",
+      "text": "English rendering of a filled register page (loco 22324, IC, 12.8.26); filled entries excluded."
+    },
+    {
+      "id": "M35AUXC-IA-IC-LITERAL",
+      "equipment": "*",
+      "severity": "info",
+      "text": "'IA / IC' read literally: IA, IA0, IC, IC0 and not IB (D1). No Aux slot applies to IB."
+    },
+    {
+      "id": "M35AUXC-ARNO-NA-FILLED",
+      "equipment": "ARNO",
+      "severity": "info",
+      "text": "The record shows 'ARNO N/A' written in Remarks for loco 22324. That is a filled result, not printed source content; ARNO stays required (D5). A fleet-level ARNO fitment rule would need an explicit applicability decision."
+    },
+    {
+      "id": "M35AUXC-NOTE-PROMPT",
+      "equipment": "*",
+      "severity": "info",
+      "text": "The printed prompt 'NOTE:-' carries the filled entry 'Full greasing.'; neither is seeded."
+    },
+    {
+      "id": "M35AUXC-DUPLICATE-PAGE-LABEL",
+      "equipment": "*",
+      "severity": "info",
+      "text": "The page prints 'Page 59', as does the M35-CP rendering. Preserved as printed."
+    },
+    {
+      "id": "M35AUXC-PRINTED-WORDING",
+      "equipment": "*",
+      "severity": "info",
+      "text": "Printed wording kept: 'Observe MPH working...', '(RR-3)' grease reference on two rows."
+    }
+  ]
+}

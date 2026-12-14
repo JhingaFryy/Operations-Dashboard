@@ -1,0 +1,12 @@
+# Same schedule as the crontab entry it replaces (weekly at 13:00). Persistent=true runs a missed backup
+# at the next boot instead of silently skipping it.
+[Unit]
+Description=BL-DCMS weekly backup timer
+
+[Timer]
+OnCalendar=Sun *-*-* 13:00:00
+Persistent=true
+Unit=bldcms-backup@weekly.service
+
+[Install]
+WantedBy=timers.target

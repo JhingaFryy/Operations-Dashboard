@@ -1,0 +1,409 @@
+{
+ "source": {
+  "document": "M8-HR Minor Checksheet.pdf",
+  "pages_used": "1-2",
+  "title_printed": "ELECTRIC LOCO SHED VALSAD / REVISED INSPECTION PROFORMA M8HR CONVENTIONAL LOCO (WAP-4) DATE: 15.07.26",
+  "pages": 2,
+  "transcription_version": 1,
+  "transcribed_on": "2026-09-22",
+  "technology": "CONVENTIONAL",
+  "schema_version": 2,
+  "standard_column_printed": false,
+  "applicability_mode": "variant_aware",
+  "original_language": "hi",
+  "translation_source": "derived",
+  "source_nature": "filled_register_page",
+  "method": "Visual transcription of the printed Hindi performa (क्र.सं / उपकरण निरीक्षण हेतु / किया जाने वालाकार्य / टिप्पणी). activity_original is the authoritative printed Hindi (source_text_hi); activity is a DERIVED English working translation (display_text_en, translation_source 'derived') - never printed source text. Printed spellings are kept in the Hindi; unclear printed words are quoted, not corrected, in the English.",
+  "notes": [
+   "ONE checkpoint per printed work cell (user decision 5): a cell with several instruction lines is one result, exactly as the paper gives it one Remarks cell. 16 printed cells.",
+   "MAIN TRANSFORMER (decision 6): printed blocks 2 (IA/IC, 1 cell) and 3 (IC/IA0, 2 cells) are ONE slot; each row keeps its own serial and printed schedule.",
+   "'IC/IA0' (decision 8): runtime IC family (IA0, IC, IC0), printed label kept verbatim, rule 'approved_ic_family_interpretation'.",
+   "Block 7 (decision 13): printed title 'SMGR एवं मोम' - the last word is uncertain in the scan. Neutral code SMGR_BLOCK_7 (verified 'SMGR' + printed block number); no English name is invented. Its page-2 cell has no serial or equipment cell and continues block 7 (IC, inherited_from_previous_page_equipment_block).",
+   "No Standard column is printed (standard_column_printed=false). All results are free text; no dropdowns.",
+   "The bottom-of-page-2 running reading log is HELD (decision 7) - see held_tables.",
+   "Filled-record data excluded: Loco No. 22324, SCH IC, Date 12/8/26, every handwritten Remarks entry, the handwritten readings row ('12-8-24', IC, 43/45/46 mm, 53V/34V, 53V/31V, 0.5 mm, 25°, 50°, 62°, 9/9, 83/82) and the handwritten 'GR' above 'Time', the technician's name and the section supervisor's remark and signature."
+  ]
+ },
+ "equipment": [
+  {
+   "code": "CGR",
+   "code_is_printed": false,
+   "name": "CGR",
+   "printed_title": "CGR",
+   "printed_block_number": "1",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "1",
+     "sch": "IA/IC",
+     "activity_original": "CGR एसेंबली के आधार वोल्ट के कसाव की जाँच करे कांटेक्ट साइज बन्द स्थिति मे नया (48 एम एम) कंडम (36 एम एम) अलग पुस्तिका में लिखे कांटेक्ट और होन की स्थिति बैक प्लेट कैम और कैम शाफ़्ट की स्थिति",
+     "activity": "Check the tightness of the CGR assembly base bolts ('वोल्ट', as printed). Contact size in the closed position: new (48 mm), condemn (36 mm) - record in the separate register. Condition of the contacts and horns ('होन', as printed), back plate, cam and cam shaft.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "MAIN_TRANSFORMER",
+   "code_is_printed": false,
+   "name": "Main Transformer",
+   "printed_title": "मेंन ट्रांसफार्मर",
+   "printed_block_number": "2, 3",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "2",
+     "sch": "IA/IC",
+     "activity_original": "a3,a4,a5,a6,a0,a1 फ्लेश मार्क और तेल रिसाव के लिए जाँच करे तेल का स्तर 15 डिग्री सेल्सियस (15°C) के ऊपर हो सिलिका जैल के रिसाव की जाँच करें. जरूरत हो तो बदले पीएचजीआर से तेल के रिसाव की जाँच करे, कागज पोलिथीन की हटाये पी गास्केट की जाँच करे A° बशिंग की जाँच करें।",
+     "activity": "Check a3, a4, a5, a6, a0, a1 for flash marks and oil leakage. The oil level should be above 15 degrees Celsius (15°C). Check the silica gel for leakage ('रिसाव', as printed); replace if required. Check the PHGR for oil leakage; remove the paper/polythene; check the P gasket; check the A° bushing.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": "3",
+     "sch": "IC/IA0",
+     "activity_original": "पेचकस से सभी कनेक्शन के कसाव की जाँच करें.",
+     "activity": "Check the tightness of all connections with a screwdriver.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "runtime_schedule": "IC",
+     "schedule_rule": "approved_ic_family_interpretation",
+     "schedule_rule_note": "M8-HR CONVENTIONAL (user decision 8, 2026-09-22): printed 'IC/IA0' is treated operationally as the IC family (IA0, IC, IC0). The printed label is kept verbatim as provenance."
+    },
+    {
+     "sr": "3",
+     "sch": "IC/IA0",
+     "activity_original": "वी.डी.वी की जाँच करें (ऑइल की ) DGA जाँच करें",
+     "activity": "Check the V.D.V. ('वी.डी.वी', as printed); check the DGA (of the oil).",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block",
+     "runtime_schedule": "IC",
+     "schedule_rule": "approved_ic_family_interpretation",
+     "schedule_rule_note": "M8-HR CONVENTIONAL (user decision 8, 2026-09-22): printed 'IC/IA0' is treated operationally as the IC family (IA0, IC, IC0). The printed label is kept verbatim as provenance."
+    }
+   ]
+  },
+  {
+   "code": "RGR",
+   "code_is_printed": false,
+   "name": "RGR",
+   "printed_title": "RGR",
+   "printed_block_number": "4",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "4",
+     "sch": "IA/IC",
+     "activity_original": "डबल पोल बुशिंग और सीजीआर 1,2,3 के कनेक्शन की जाँच करें . एलिमेन्ट चेक करे.",
+     "activity": "Check the connections of the double-pole bushing and CGR 1, 2, 3. Check the elements.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": "4",
+     "sch": "IA/IC",
+     "activity_original": "सीजीआर,आरजीआर और सीजीआर के शंट कनेक्शन की जाँच करे एलिमेन्ट चैक करे.",
+     "activity": "Check the shunt connections of CGR, RGR and CGR (CGR printed twice). Check the elements.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "GR",
+   "code_is_printed": false,
+   "name": "GR",
+   "printed_title": "GR",
+   "printed_block_number": "5",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "5",
+     "sch": "IA/IC",
+     "activity_original": "जीआर में जाँच करें की गेज़ ग्लास और निचले थ्री –वे कोक से कोई तेल का रिसाव न हो.\nसिलीका जेल की जाँच करें आवश्यक हो तो बदलें.\nडी.जी.ए. का सेम्पल भेजें.\nPHGR की वर्किंग जाँच करें.\nGR को मैन्युवल ऑपरेट करे और CGR के ऑपरेशन के असामान्यता एक्सीस प्ले तथा सही क्रम की जाँच करें.\nPHGR फिल्टर को साफ करे.",
+     "activity": "Check in the GR that there is no oil leakage from the gauge glass and the lower three-way cock.\nCheck the silica gel; replace if necessary.\nSend the DGA sample.\nCheck the working of the PHGR.\nOperate the GR manually and check the CGR operation for abnormality, excess play and correct sequence.\nClean the PHGR filter.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "SMGR",
+   "code_is_printed": false,
+   "name": "SMGR",
+   "printed_title": "SMGR",
+   "printed_block_number": "6",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "6",
+     "sch": "IA/IC",
+     "activity_original": "गियर ट्रेन नोचिंग स्प्रिंग और नोन प्ले चेक करे . हवा के रिसाव कि जाँच करे\nप्रत्येक नॉच के साथ 0.5 दबाव के घटने की जाँच करे.\nप्रोग्रेशन/रिग्रेशन काल 9-13 सेकंड हो.\nएसटीजीआर/एससी कनेक्शन की जाँच करें\nSMGR की मेन्युअली ऑपरेशन की जाँच करे .\nSMGR केवल कनेक्शन तथा महत्वपूर्ण इंटरलोक मार्क रेड डॉट की जाँच करे.\nPRV चेकिंग करे.\nZSMGR स्विच ऑपरेशन की जाँच करे.\nइंटरमीडीएट व्हील व कंट्रोल लीवर के बीच 0.4 से 0.7 मिमी का गैप (अन्तराल) की जाँच करे .\nपुश रॉड प्लंजर का गैप (0.4 से 0.7 मिमी) की जाँच करे.",
+     "activity": "Check the gear train notching spring and non-play. Check for air leakage.\nCheck the pressure drop of 0.5 with each notch.\nProgression/regression time should be 9-13 seconds.\nCheck the STGR/SC connections.\nCheck the manual operation of the SMGR.\nCheck the SMGR 'केवल' (as printed) connections and the important interlock mark (red dot).\nCarry out PRV checking.\nCheck the ZSMGR switch operation.\nCheck the gap (clearance) of 0.4 to 0.7 mm between the intermediate wheel and the control lever.\nCheck the push rod plunger gap (0.4 to 0.7 mm).",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "SMGR_BLOCK_7",
+   "code_is_printed": false,
+   "name": "SMGR एवं मोम",
+   "printed_title": "SMGR एवं मोम",
+   "printed_block_number": "7",
+   "page": 1,
+   "checkpoints": [
+    {
+     "sr": "7",
+     "sch": "IC",
+     "activity_original": "एम जी 4/5 A और 6/6A वाल्व ओवरहोल करें.",
+     "activity": "Overhaul the MG 4/5 A and 6/6A valves.",
+     "standard": null,
+     "page": 1,
+     "applicability_source": "printed_on_equipment_block"
+    },
+    {
+     "sr": null,
+     "sch": "IC",
+     "activity_original": "पुस्तिका में नोट करे लीड एंगल की जाँच करे और सुनिश्चित करे की वह 75° डी हो सिलिंडर और कनेक्टीव रॉड को शाफ करे लुब्रीकेंट और यु सेक्शन रिंग्स बदले कैम स्विच और रोलर साफ करे अथवा बदले.\nइंटरमीडीएट व्हील के गाइड सिग्मेंट की जांच करे की वह ढीला तो नहीं हैं.\nगाइड पिन इंटरमीडीएट व्हील कंट्रोल वाल्व की पुश रोड तथा गीएर में ग्रेफाइट लुब्रीकेटिंग ऑइल लगाये.",
+     "activity": "Check the lead angle, record it in the register and ensure it is 75° D. Clean ('शाफ', as printed) the cylinder and connecting rod; replace the lubricant and U-section rings. Clean or replace the cam switch and rollers.\nCheck that the guide segment of the intermediate wheel is not loose.\nApply graphite lubricating oil to the guide pin, intermediate wheel, control valve push rod and gear.",
+     "standard": null,
+     "page": 2,
+     "applicability_source": "inherited_from_previous_page_equipment_block"
+    }
+   ],
+   "source_title_uncertain": true
+  },
+  {
+   "code": "RPS",
+   "code_is_printed": false,
+   "name": "RPS",
+   "printed_title": "RPS",
+   "printed_block_number": "8",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "8",
+     "sch": "IA/IC",
+     "activity_original": "एस्बस्ट्स की रोप का होना सुनिश्चित करें .\nकनेक्शन का कसाव एव गर्म होना चेक करे.\n(6 nos.)फ्यूज़ की जाँच करें",
+     "activity": "Ensure the asbestos rope is provided.\nCheck the connections for tightness and heating.\nCheck the fuses (6 nos.).",
+     "standard": null,
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "MAIN_BUSHING_CABLE_HEAD",
+   "code_is_printed": false,
+   "name": "Main Bushing and Cable-head Termination",
+   "printed_title": "मेन बुशिंग एवं केवलहेड टर्मिनेशन",
+   "printed_block_number": "9",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "9",
+     "sch": "IA/IC",
+     "activity_original": "सिलिकोन इंसुलेटर को सूखे सूती कपड़े से साफ करे तथा फ्लेश मार्क चैक करे .\nलग कनेक्शन की जाँच करे .\nअर्थिंग का कनेक्शन चैक करे .\nHT-5 में टर्रेट का निरीक्षण करें।",
+     "activity": "Clean the silicone insulator with a dry cotton cloth and check for flash marks.\nCheck the lug connections.\nCheck the earthing connection.\nInspect the turret in HT-5.",
+     "standard": null,
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "SL",
+   "code_is_printed": false,
+   "name": "SL",
+   "printed_title": "SL",
+   "printed_block_number": "10",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "10",
+     "sch": "IA/IC",
+     "activity_original": "एसएल कवर की कंडीशन चैक करे यदि जरूरत हो तो बदले.\nसभी कनेक्शन और इंस्पेक्शन कवर खोलने के बाद ब्लोइंग करें\nएसएल चैक करे कोई ओवर हिटिंग तो नहीं हैं एसएल के अंदर कोई बाहरी चीज़ तो नहीं हैं चैक करें\nएसएल ट्रोली वोल्ट की जाँच करें कि वो ओवर हिट तो नहीं हैं\nSL का मेगर टेस्ट करें।",
+     "activity": "Check the condition of the SL cover; replace if required.\nCheck all connections and carry out blowing after opening the inspection cover.\nCheck the SL for any overheating and check that there is no foreign material inside the SL.\nCheck the SL trolley bolts ('वोल्ट', as printed) for overheating.\nCarry out the megger test of the SL.",
+     "standard": null,
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "SJ",
+   "code_is_printed": false,
+   "name": "SJ",
+   "printed_title": "SJ",
+   "printed_block_number": "11",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "11",
+     "sch": "IA/IC",
+     "activity_original": "कनेक्शन का दबाव चैक करें और सफाई करें देखे कोई फ्लेशिंग तो नहीं हैं\nएसजे बेस प्लेट के क्रेक होने तथा ओवर हिंटिंग होने की जाँच करें.",
+     "activity": "Check the connection pressure and clean; check that there is no flashing.\nCheck the SJ base plate for cracks and overheating.",
+     "standard": null,
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "RS_PANEL",
+   "code_is_printed": false,
+   "name": "RS Panel",
+   "printed_title": "आर एस पैनल",
+   "printed_block_number": "12",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "12",
+     "sch": "IA/IC",
+     "activity_original": "बसबार तथा आर एस के रेजिस्टेंस एलिमेंट तथा बसबार में कोई टूटा या जला हुआ की जाँच करें\nनायलॉन इंसुलेटर को चैक करे .",
+     "activity": "Check the busbar, the RS resistance elements and the busbar for anything broken or burnt.\nCheck the nylon insulators.",
+     "standard": null,
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  },
+  {
+   "code": "ATFX",
+   "code_is_printed": false,
+   "name": "ATFX",
+   "printed_title": "ATFX",
+   "printed_block_number": "13",
+   "page": 2,
+   "checkpoints": [
+    {
+     "sr": "13",
+     "sch": "IA/IC",
+     "activity_original": "फाउंडेशन बोल्ट तथा केबल कनेक्शन की जाँच करें।",
+     "activity": "Check the foundation bolts and cable connections.",
+     "standard": null,
+     "page": 2,
+     "applicability_source": "printed_on_equipment_block"
+    }
+   ]
+  }
+ ],
+ "held_tables": [
+  {
+   "id": "M8HRC-READING-LOG",
+   "page": 2,
+   "held_from_runtime": true,
+   "reason": "Printed running log has no unambiguous Minor equipment ownership or schedule.",
+   "application_owned_columns_excluded": [
+    "Date",
+    "Sch."
+   ],
+   "columns": [
+    {
+     "group": "CGR Tips",
+     "cells": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    {
+     "group": "VE1 Progression",
+     "cells": [
+      "PV",
+      "DV"
+     ]
+    },
+    {
+     "group": "VE2 Regression",
+     "cells": [
+      "PV",
+      "DV"
+     ]
+    },
+    {
+     "group": "Guide pin gap",
+     "cells": [
+      null
+     ]
+    },
+    {
+     "group": "1-2 Interlock",
+     "cells": [
+      null
+     ]
+    },
+    {
+     "group": "61-62",
+     "cells": [
+      null
+     ]
+    },
+    {
+     "group": "83-84",
+     "cells": [
+      null
+     ]
+    },
+    {
+     "group": "Time",
+     "cells": [
+      "P",
+      "R"
+     ]
+    },
+    {
+     "group": "Lead angle",
+     "cells": [
+      "P",
+      "R"
+     ]
+    }
+   ],
+   "value_cells_per_row": 15,
+   "printed_rows": "several blank log rows (running log)",
+   "note": "'GR' written above 'Time' and every unit are handwritten, not printed."
+  }
+ ],
+ "ambiguities": [
+  {
+   "id": "M8HRC-HINDI-ONLY",
+   "equipment": "*",
+   "severity": "info",
+   "text": "The performa is printed in Hindi only; English activity text is a derived working translation."
+  },
+  {
+   "id": "M8HRC-BLOCK7-TITLE",
+   "equipment": "SMGR_BLOCK_7",
+   "severity": "warning",
+   "text": "Printed equipment title transcribes as 'SMGR एवं मोम'; the final word is uncertain/partly unreadable in the scan (source_title_uncertain). Code SMGR_BLOCK_7 is neutral and does not interpret it."
+  },
+  {
+   "id": "M8HRC-IC-IA0",
+   "equipment": "MAIN_TRANSFORMER",
+   "severity": "info",
+   "text": "Block 3 prints 'IC/IA0' - not a resolver label; runtime IC family by approved interpretation."
+  },
+  {
+   "id": "M8HRC-PRINTED-WORDING",
+   "equipment": "*",
+   "severity": "info",
+   "text": "Printed words kept as printed and quoted in the English, not corrected: 'वोल्ट' (bolt, blocks 1 and 10), 'होन' (block 1), 'वी.डी.वी' (block 3), 'केवल' (SMGR connections, block 6), 'केवलहेड' (block 9 title), 'शाफ' (block 7), 'सिलिका जैल के रिसाव' (block 2); CGR printed twice in block 4 row 2."
+  },
+  {
+   "id": "M8HRC-TITLE-ATFX",
+   "equipment": "ATFX",
+   "severity": "info",
+   "text": "Block 13 prints 'ATFX' (not 'ATEX')."
+  }
+ ]
+}
